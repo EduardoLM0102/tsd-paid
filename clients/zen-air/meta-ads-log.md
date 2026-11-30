@@ -2,6 +2,31 @@
 
 Account `381256660973192` ("Zen Air - Third Ad account ( Active Account)").
 
+## 2026-11-27 — AT tasks (Gui, via Claude)
+
+7-day Meta, AT task https://app.agencytitan.com/tasks/instance/a4821844-b757-4800-b87a-53034a13fc93 (completed). Read-only, nothing changed. Week 11-20..11-26 vs 11-13..11-19.
+
+**Account $1,685.47**, CPM $15.82, CTR 0.69%, reach 45,582. KPI 22 form leads / $76.61 on total spend (prior 29 / $41.66); 119 Now Hiring pixel leads excluded.
+- Winter Ready (only live lead ad set): $1,095.59 / 22 / **$49.80**, CPM $55.78, freq 1.94. Daily CPL $24-$162; the ~$35 of 11-22..11-24 did not hold (11-22..11-26 $46.98). Not fatigue, CPM is the driver since the 11-13 form swap.
+- **GHL (AT HighLevel, 11-20..11-26 ET): 19 FB contacts vs 22 Meta leads**, sync gap mostly closed (was 9 of 24). Form answer 'What do you need?': Something else 13 / Furnace tune-up 5 / Free estimate 1 / No heat 0 (+1 spam pitch) = the question doesn't qualify. City: 10 of 19 in targeted area (6 Atlanta), 9 outside.
+- Awareness (Cold Weather v2): $555.28, reach 32,983, 2.53/wk, CPM $6.65, hook 8.47%, ThruPlay/3s 9.81%. **11-26 19:21 Edu's login (ads MCP) widened the fence 1 mi -> 2 mi + renamed FENCE-2MI**, ads re-reviewed, v2 Active. Not logged before: Edu confirm.
+- Meta ~$7.2k/mo pace vs $2k approved: still flag. Lead Quality Mixed.
+**Staged, not applied:** second instant form as a new ad (rework/remove the 'What do you need?' question) or ask client about the $49 tune-up; GHL vs Meta weekly; ask Angela if Atlanta/outside leads book; ARL rebuild (no cap); watch freq on the 2-mile fence; CN211593 on new ads.
+KPI - Meta `0a18aed8` (new 11-27 row).
+
+## 2026-11-25 — AT tasks (Gui, via Claude)
+
+30-day Meta, AT task https://app.agencytitan.com/tasks/instance/3028445a-50f5-48b9-adc7-7a4b97904789 (completed). Read-only, nothing changed. 30 days 10-26..11-24 vs 09-26..10-25.
+
+**Account $6,352.36** (prior $6,467.57). Lead CBO $4,521.82 / 241 / **$18.76** (prior $4,506.43 / 271 / $16.63), CPM $17.11. Awareness $1,722.41, reach 118,495, freq 3.74, CPM $3.88. Now Hiring $108.13 / 399 pixel "leads" (careers page, excluded).
+- Ad sets 30d: 09/22 Ad 02 ($49 form, paused 11-10) $2,306.51 / 164 / $14.06; Winter Ready $1,395.12 / 56 / $24.91; Rated & Guaranteed (paused 11-19) $820.19 / 21 / $39.06.
+- **Form swap effect:** WR + R&G 11-10..11-13 $442.38 / 37 / $11.96 → 11-14..11-24 $1,772.93 / 40 / $44.32. Last 7d WR $886.45 / 20 / $44.32 at CPM $54.70 (was $10.69-16.99), freq 1.90 = not fatigue. 11-22..11-24 $495.96 / 14 / $35.43 (slightly better).
+- Awareness since 11-18 (Cold Weather v2, 1-mile Duluth pin): 7d $548.08, reach 41,831, 2.17/wk (under 3x), CPM $6.03, hook 10.43%, ThruPlay/3s 8.67%. 30d hook 15.79%, retention 10.81%. Still REACH + cap 4/7d.
+- Activity log since 11-19: only the 11-19 fence + R&G pause (Edu) and Cold Weather v2 approval; billing $900 on 11-21 and 11-25.
+- Lead Quality = **Mixed**. Spend ~$6.35k/30d vs $2k/mo approved: still flag. GHL sync gap (9 of 24 on 11-20) still with Mo.
+**Staged, not applied:** test a second instant form (no qualifying question or a client-approved non-price offer) as a new ad in Winter Ready, or ask the client whether the $49 tune-up can return; ARL awareness rebuild (no cap) + August video library (fu-188); 1-mile fence = 2.17/wk under the 3x rule (Edu's look); Now Hiring approval check; CN211593 on any new ad.
+KPI - Meta `ae4bfc7e` (11-20 row) updated with 30-day keys: hook 15.79, retention 10.81, reach 118,495, frequency 3.74, ARL empty (no ARL campaign).
+
 ## 2026-11-20 (later) — 11-19 changes confirmed as Edu's + new-form leads vs GHL (read-only)
 
 - **Edu 11-20: the 11-19 changes were intentional** (awareness → 1-mile weighted pin on Duluth, Rated & Guaranteed ad set paused). Nothing to undo.

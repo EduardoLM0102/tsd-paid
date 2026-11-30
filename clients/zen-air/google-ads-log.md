@@ -948,3 +948,29 @@ Toggles to set in UI (14-Day): High-CPC Keywords Reviewed = Yes, Keyword Warning
 - **Client Strategy Review e83dc467** (cycle 10-12..11-10, call 11-12): Edu's original review task c29ad0c8 was deleted; KPI row 53ecca81 is still on the client, so NO new row. Edu's 11-12 AM notes copied into `additional_paid_ads_notes` (intro line + 5 bullets from strategy-review-octnov-2026.md; 'For Angela to raise' relabelled 'Open asks from this review', wording otherwise unchanged). Field was empty before writing. Stage Performance Reporting NOT completed.
 
 AT tasks: 7-Day Google https://app.agencytitan.com/tasks/instance/69ed0672-d0cc-4f0c-8a08-b7e70c0655e6 (completed, KPI `ffac5cef`), LSA https://app.agencytitan.com/tasks/instance/f41a8d72-52b4-496a-9341-547c0323d0f4 (completed, KPI `13c77019`), Review https://app.agencytitan.com/tasks/instance/e83dc467-e86c-4e77-87aa-0de9e9458718 (notes only, stage open). Read script: zen_extra_1120.py in the session scratchpad.
+
+## 2026-11-25 — AT tasks (Gui, via Claude)
+
+30-day Google Search + 30-day LSA. 30 days 10-26..11-24 vs 09-26..10-25. Read-only, nothing changed in the accounts.
+
+**PPC 4360840956 (LSA excluded):** $532.68 / 59 clicks / 5 conv / $106.54 / $9.03 CPC (prior 30 $2,377.66 / 177 / 10). Branded $177.58 / 31 clk / 5 conv, IS 89.7% (10.3% rank-lost, 0 budget-lost), $8 ceiling holds. Nonbranded $355.10 / 28 clk / 0 conv on 10-26..10-29, paused since 10-29 (client request).
+- Conversions: 4 '[TSD] Click to call' taps (11-03, 11-04 x2, 11-19) + 1 'Submit lead form - web' 11-17; 2 Peach AI booked calls (all-conv, 11-03/11-04); 0 call_view ad calls all window.
+- RSA labels all NOT_APPLICABLE; all 3 ads APPROVED (Branded EXCELLENT). Account call asset 678-606-8817 vs pages 678-853-7440 (still). 9 account sitelinks still on old city pages. NB QS 1 on ac service / furnace installation.
+- Geo: 0 non-targeted spend. NB pre-pause DeKalb (Doraville/Dunwoody/Chamblee) $51.42.
+- change_event since 10-27: 10-29 NB pause, 11-02 eddie@ 2 assets. Nothing else.
+- Staged, not applied: keep $8 ceiling; new brand RSA line must carry CN211593; one phone number; match the 11-17 form in GHL; NB relaunch only on the client's call, from the 11-03 list; ENDED trial campaigns UI cleanup.
+
+**LSA 3740502923 (classic, not migrated):** $187.20, 10 phone leads, 0 messages, 3 charged ($62.40 each: 10-28, 11-16 x2), 0 credits → true CPL after credits $62.40, $18.72 per lead. 321 impr, 99.6% top / 88.7% abs top. Underspending (budget field $642.86/d, ~$6/d real). 0 BOOKED / 2 DECLINED / 8 unmarked (office stopped marking after 11-05, so booking rate left empty). Office notes: 10-28 wrong number (charged, rate bad, fu-161), 11-04 existing customer payment, 11-05 existing customer referral. 11-16 14:10 charged lead called 5 more times through 11-18 incl. a 27-min call (looks like a real job, not transcribed). 11-19 3s hang-up. No leads 11-20..11-24. No LSA changes since 10-27.
+- Staged: rate 10-28 bad (fu-161); transcribe the 7 calls 11-10..11-19; 8 of 10 leads unmarked, TSD will rate/mark leads under fu-161; add Flowery Branch / Hoschton / Peachtree Corners + Sunday hours (client OK); fu-051 $12 target.
+
+AT tasks completed: 30-Day Google https://app.agencytitan.com/tasks/instance/ce8f2d23-1d9a-43fa-a65f-b270cf691eb7, 30-Day LSA https://app.agencytitan.com/tasks/instance/97af4ddf-c8b9-4616-8b9e-23236d99df2d. KPI - LSA `13c77019` (11-20 row) updated with 30-day keys (true CPL $62.40, credits 0, credited 0, filed 0; booking rate empty). No KPI row for 30-Day Google (none exists for that process). Scripts: zen_deep_digest.py, zen_extra_1125.py, zen_lsa_leads.py in the session scratchpad r1125.
+
+## 2026-11-27 — AT tasks (Gui, via Claude)
+
+7-day Google Search + 7-day LSA. Week 11-20..11-26 vs 11-13..11-19 (11-26 = Thanksgiving). Read-only, nothing changed in the accounts.
+
+**PPC 4360840956 (LSA excluded):** Branded only, $55.60 / 35 impr / 11 clk / 0 conv (0 all-conv, 0 call_view calls), CPC $5.05, IS 95.2% (4.8% rank-lost, 0 budget-lost), $8 ceiling. Prior $45.51 / 7 clk / 2 conv, IS 86.2%. Terms all brand ('zen air' $24.78, 'callzenair.com' phrase $16.00 hidden term, 'zen air heating and cooling' $11.77). NB still paused since 10-29. change_event 11-13..11-27 empty on PPC and LSA. Health Mixed.
+- Staged, not applied: keep $8 ceiling; no negatives needed; unify call asset 678-606-8817 vs pages 678-853-7440; CN211593 on any new RSA line; NB stays paused (client's call); ENDED trial campaigns UI cleanup.
+- **LSA 3740502923 (classic):** $0 / 0 leads, 168 impr (11-25 54, 11-26 75), 15 clk, 100% top / 98.6% abs top. Prior $124.80 / 6 calls / 2 charged. 0 impressions Sat 11-21 (Sat 11-14 had 17): check Saturday hours. 7 leads since 11-10 unmarked; TSD will rate/mark leads under fu-161. Underspending (budget not the limiter). Staged: rate 10-28 wrong number bad (fu-161); area/Sunday adds need client OK.
+
+AT tasks completed: 7-Day Google https://app.agencytitan.com/tasks/instance/a5b7d8f9-8cf9-4adc-9b5b-5b06751a469d (KPI - Google `0da953aa`), 7-Day LSA https://app.agencytitan.com/tasks/instance/c1eefe18-184c-4b1a-81c0-2148242b443f (KPI - LSA `baa8246f`). Script: zen_extra_1127.py in the session scratchpad r1127.

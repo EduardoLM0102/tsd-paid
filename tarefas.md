@@ -109,6 +109,24 @@ Conta 1854100356 nunca tinha sido checada (sem pasta, sem task 7-day no AT, 0 mu
 - [x] **(10-14 aplicado; recheck ~10-21, fu-050) Hawkins:** aprovar PMax $18→$23 / NB $75→$70 + correção da marca (negativa 'hawkins' na NB + Branded em Manual CPC ~$5). fu-044.
 - [ ] **Resto (fu-045):** Lilypad $3/d NB→Branded; Napps (Branded com teto, AC Summer → aquecimento, negativas); C&S negativas 'airlines'/'car' (feito 10-20); Spencer Meta rebuild ARL/CBO.
 
+## Tasks AT — rodada de 2026-11-27 (Gui; 26 de 26 rotinas completas: Proud Pops 8, Zen 3, Spencer 3, C&S 3, Napps 3, Watt's 3, MA 3; detalhe e recs staged no log de cada cliente, entrada 11-27)
+- [ ] **URGENTE Watt's:** conta Meta "In grace period" desde 11-26 22:27 (pagamento). AM fala com o cliente, senão todo o Meta para (inclusive nosso awareness).
+- [ ] **URGENTE Proud Pops:** prazo da verificação de anunciante do LSA HVAC 6621969129 era 11-27 (Admin > Policy > Account). Edu pausou Search HVAC + Plumbing em 11-23 (não logado). 6 mensagens LSA 11-21..24 sem resposta. Upload First Time Phone Call parado desde 11-23 (rever 11-28).
+- [ ] **Zen:** Edu ampliou a cerca do awareness de 1 → 2 mi em 11-26 (não logado, confirmar). Winter Ready $49.80/lead; a pergunta "What do you need?" do form não qualifica (13/19 "Something else"). Meta ~$7.2k/mês vs $2k aprovado.
+- [ ] **C&S (12-01):** créditos Lennox ainda pendentes, 353050671 sem credit state → escalar na UI. 2 mensagens LSA cobradas ainda NEW. C&S e PP Meta = N/A (Edu: montar ou desligar a task recorrente).
+- [ ] **Napps:** LSA 27 de 32 leads cobrados = encanamento (HVAC 6% vs split 65%) → checar job types de aquecimento/perfil HVAC. 'GHL Form Fill' primária parada desde 08-25 (task de tracking).
+- [ ] **MA (12-01):** Replacement $141/lead vs TuneUp $48; Nov ~$1,570 vs $1,500; dezembro $100/d precisa OK escrito do Brian.
+- [ ] **Rating/marcação LSA (fu-161, é nosso):** Spencer (nenhum lead marcado em 30d; Columbus OH / New York + par duplicado 11-15), Watt's ~88 leads 11-18+, MA 7 Active, Napps 11-07 + 2 DECLINED, Zen 10-28 + 7 sem marcação, C&S cobrados fora do glitch.
+- [ ] **Staged pro Edu:** PP 'local electrician near me' + [electrician] + concorrentes de 11-20 nunca adicionados; Watt's concorrentes (+freedom electric) + 'electrical repair' QS3; Napps 'plumber near me' QS1 + negativas heating; Spencer um sinal só por ligação.
+- [ ] **Toggles na UI (opcionais):** listados no log 11-27 de cada cliente (Spencer Meta 6 Yes; MA Meta awareness/hook/core declined; Napps Google LP issues + blockers, Meta awareness/hook/60d; C&S Google + LSA blockers = Yes; PP 30-Day Google blockers/LP, 90-Day stalled, 7-Day tracking).
+
+## Tasks AT — rodada de 2026-11-25 (Gui; 6 de 6 rotinas completas: King's 30-Day Google/LSA/Meta, Zen 30-Day Google/LSA/Meta; detalhe e recs staged no log de cada cliente, entrada 11-25)
+- [ ] **Zen Meta (11-28):** CPL $11.96 → $44.32 desde a troca do form em 11-13; testar um 2º instant form ou perguntar ao cliente sobre voltar o $49; contar leads no GHL vs Meta (gap com o Mo). Meta ~$6.35k/30d vs $2k aprovado.
+- [ ] **Zen LSA (12-02):** escritório parou de marcar leads depois de 11-05; 10-28 cobrado = número errado (rating fu-161); transcrever as ligações de 11-10..11-19; 0 leads 11-20..24.
+- [ ] **Zen Google:** telefone dos anúncios 678-606-8817 ≠ das páginas 678-853-7440; casar o form de 11-17 com um contato no GHL.
+- [ ] **King's (12-01):** leads reais de Search ~8.5 na semana vs ~21 (2ª semana fraca), forms 0 desde 11-12; agenda NB seg-sáb 6-17h staged pro Edu; ratear os 11 leads LSA cobrados desde 11-09 (fu-161) + 2 créditos pendentes de 11-06; perguntar à AM como foram os 20 leads do form Meta.
+- [ ] **Toggles na UI (opcionais):** King's e Zen 30-Day Google: Landing Page Issues = Yes (resto No). Zen 30-Day Meta: Awareness Reviewed, Core Results Declined, Hook-Rate Checked, Last 60 Days, Winning Post IDs, Underperformers Found, Blockers = Yes. King's 30-Day Meta: Awareness Reviewed, Hook-Rate Checked, Last 60 Days, Results Good Held Steady, Isolated To Control, Winning Post IDs = Yes.
+
 ## Tasks AT — rodada de 2026-11-24 (Gui; 34 de 34 rotinas completas: C&S 3, Spencer 3, Lilypad 6, All Seasons 6, Watt's 3, MA 3, Napps 3, King's 3, Hawkins 4; detalhe e recs staged no log de cada cliente, entrada 11-24)
 - [ ] **Ficaram abertos de propósito (7):** reviews Climate 288a15df, Watt's e2239252 (gêmea), Zen e83dc467 (Edu submete); alinhamentos King's 9f657ee7, Spencer 5a7202d9, Watt's df7c0bbf, Napps 73c502b8 (falta o resultado da call do AM). King's: Angela mandou o media plan pro Edu hoje (IR e4dc9880).
 - [ ] **C&S (11-26):** créditos dos 7 leads LSA do glitch Lennox de 11-18 ($455); o 353050671 está sem credit state.

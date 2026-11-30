@@ -51,3 +51,15 @@ Read-only; nothing changed. 7-Day Meta task completed, KPI - Meta row 09bba895 (
 - **Staged:** heating-season video (open since 11-03); Edu to decide on turning off the empty lead/giveaway campaigns. Revisit 2026-11-30 (full week on the fence).
 
 Task: [7d Meta](https://app.agencytitan.com/tasks/instance/b81fb345-9e8d-4d47-9ec4-fc2f6616a633)
+
+## 2026-11-27 — AT tasks (Gui, via Claude)
+
+Read-only; nothing changed. 30-Day Meta task completed (notes in task fields). KPI - Meta 09bba895 (11-24 row) updated with 30-day keys: hook 14.07%, retention 10.78%, ARL 5.59%, reach 8,047, frequency 3.89.
+
+- **30d (10-28..11-26):** ARL campaign only, $149.14, 31,324 impr, reach 8,047, freq 3.89, CPM $4.76, CTR 0.24%, 450 recallers ($0.33), 0 leads (prior 30: ARL $149.73 / reach 7,647 / CPM $5.00, plus TSD_04.24 lead campaign $71.73 / 1 lead, now $0).
+- **First full week on Edu's 1-mile fence (11-20..11-26):** $35.19, reach 2,991, freq 2.28, CPM $5.16, 140 recallers. Correction to the 11-24 entry: the 4-day ~3.6x/wk pace did not hold, the full week is 2.28x (Thanksgiving in the window), still under 3x. ~3x would take roughly $6.60/d (estimate) = budget change, client OK needed.
+- Ads (30d): TrustedPlumbing $52.31 / 260 recallers, NewSystem $40.17 / 190, ComfortOurPromise $37.22 / 200, HVACAwareness $19.44 / 100 (best CTR 0.35%); $0.19-0.21 per recaller each, ad freq 2.1-2.5, no fatigue. PL-named videos 48% of spend.
+- Activity log since 11-21: billing only.
+- **Staged:** heating-season video (open since 11-03); one more full fence week before any frequency/budget ask (Edu); Edu to decide on the $0 TSD_04.24 + 2022 giveaway campaigns. Revisit 2026-12-01.
+
+Task: [30d Meta](https://app.agencytitan.com/tasks/instance/da4d9dfa-5703-406a-b514-32fb0bd472df)

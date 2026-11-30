@@ -984,3 +984,22 @@ Read-only on all accounts; everything below is staged. 3 AT tasks completed (7d 
 **Staged, not applied (inputs for Edu's fu-176 today):** hold budgets + $25 cap (Heating underspends after the Tyler cut); Heating PHRASE negs tankless + 'how much to replace' (+ the 11-16 fireplace/reviews/jacks/evans, still unapplied); 'TSD - Lead form' goal on both NB (11-16, still unapplied); watch 'plumber near me' EXACT QS 1 one more week; AM items from the 11-20 alignment still open. Revisit 2026-11-30.
 
 Tasks: [7d Google](https://app.agencytitan.com/tasks/instance/5edaba87-a7cb-4ab6-ae5d-f4b15a015fcd) · [7d LSA](https://app.agencytitan.com/tasks/instance/14c666e2-3ba4-405f-9de8-2e1c68ea4f84). Meta in meta-ads-log.md.
+
+## 2026-11-27 — AT tasks (Gui, via Claude)
+
+Read-only on all accounts; everything below is staged. 30-Day Google + 30-Day LSA completed (notes in task fields). 30 days 10-28..11-26 vs 09-28..10-27. Scripts in the run scratchpad r1127: `np_deep_digest.py`, `np_extra_1127.py`, `np_extra2_1127.py`. CallRail not checked (agency key HTTP 429).
+
+**Changes since 11-24 entry (change_event since 10-29):** none after Edu's 11-17 Tyler 0.5 modifier, so fu-176 (11-24) changed nothing.
+
+**30-day Google (PPC, LSA excluded):** $2,275.64 / 119 clk / 3 primary conv / CPC $19.12 (prior $3,483.28 / 115 / 12.98). NB Heating $1,450.14 / 72 (IS 41.6%, rank-lost 56.6%), NB Plumbing $729.49 / 33 (IS 41.4%, rank-lost 55.5%), Branded $96.01 / 14 (IS 92.3%). 47% of the $160/d budgets; Nov 1-26 NB split 66/34. Verified: 1 booked new customer (11-16 heating call). Week 11-20..11-26: $416.32 / 21 clk / 0 conv (Thanksgiving 11-26).
+- Assets: NB Heating has no campaign sitelinks (only account 'Contact Us'); Plumbing carries 'Commercial AC Repair' sitelink; no promotion asset; RSA labels all NOT_APPLICABLE; Heating ad strength AVERAGE.
+- Geo: 0 non-targeted spend; Tyler $694.55 / 38 clk / 0 conv (31%); fringe Henderson-County towns $0 since 11-11 (fix held).
+- QS: LP experience below average on all rated heating kws; 'plumber near me' EXACT QS 1, $163.12 / 8 / 0.
+- Tracking: 'GHL Form Fill' primary, 0 in 30 days = stalled (needs a tracking task, Gui to create).
+- Staged: heating sitelinks/callouts on NB Heating; swap Plumbing's 'Commercial AC Repair' sitelink; Heating PHRASE negs (tankless, pilot light, fireplace, reviews, evans, jacks, how much); pause 'plumber near me' EXACT; promotion asset + page offer only after the AM confirms $89 vs $79; Tyler answer still with the AM.
+
+**30-day LSA 9239407401 (classic):** $2,094.66 (prior $1,132.67), 45 leads = 37 calls + 8 msgs, 32 charged ($65.46 each, prior $62.93), 13 uncharged (11 bathroom remodeling). 0 credits → true CPL $65.46. Charged by category: plumbing 27 / bath remodel 3 / HVAC 2 (6% HVAC vs the 65% split). Only 3 BOOKED (last 11-03), 37 ACTIVE, 2 NEW (11-19, 11-20 messages still NEW per API, may be unanswered). Lead statuses not maintained, so booking rate is not measurable (left empty); TSD will rate/mark leads under fu-161. Top 93.17%, 45% of the $154.29/d budget field. KPI - LSA 1b2547ef (11-24 row) updated with 30-day keys (true CPL 65.46, credits 0, filed 0, credited 0; booking rate empty).
+- Staged: LSA dashboard check of heating job types / HVAC profile; TSD to rate/mark the 30-day leads under fu-161, starting with 11-07 11:37 + the 2 charged DECLINED (10-28 msg, 11-03 call) after listening.
+
+Revisit 2026-11-30 (7-day): Heating spend vs $65, any NB call/form, Tyler answer; LSA HVAC share + NEW messages.
+Tasks: [30d Google](https://app.agencytitan.com/tasks/instance/ce1117c4-8b80-4cd6-bafa-e376e797a9b8) · [30d LSA](https://app.agencytitan.com/tasks/instance/faa9ae1f-712b-49fd-a2de-937c18aa8fa7). Meta in meta-ads-log.md.

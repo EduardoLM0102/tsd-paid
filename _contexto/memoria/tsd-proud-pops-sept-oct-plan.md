@@ -8,6 +8,7 @@ metadata:
   modified: 2026-09-03T15:07:15.545Z
 ---
 
+⚑ 11-27 AT pass (Gui): ⚠ 11-23 05:34 Edu PAUSED Search HVAC 23848895678 + Plumbing 23853484024 via API (unlogged), Search live = Branded $50 + Electrical $375; wk Search $3,038 / 16 / $190, Nov $18,536 thru 11-26 → lands ~$21.5-22k vs $25k; ⚠ HVAC LSA 6621969129 advertiser verification deadline 11-27 (check Admin > Policy); 6 LSA msgs 11-21..24 no business reply; First Time Phone Call upload last 11-23 (recheck 11-28); YouTube 83-86% CTV inventory; 11-20 competitor negs never added; KPI rows G 546d3e73 / LSA e1092635 / Meta 448603c6 (N/A, no PP Meta acct shared);
 ⚑ 11-16 fu-137 read + APPLIED (Edu): Electrical $455→$375 (the 11-09 +$80/d bought looser matches, 0 extra leads, ~$317/lead; 3 of 4 callers wanted same-day and didn't get it), Plumbing $145→$75 ($1,661 / 2 leads since 11-04, General kept = the group that produces), 8 negatives (mechanic/circuit board/gate opener/independent/cheap on Elec; pops/corporation on HVAC; pops on Plumb). Lesson: pausing a bare keyword on a no-target Max Conv campaign just moves the leak (Services→Repair on 11-09); the lever is budget/tCPA. Search caps $730/d. Next read fu-172 11-23.
 
 

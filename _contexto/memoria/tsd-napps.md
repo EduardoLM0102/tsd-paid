@@ -8,6 +8,7 @@ metadata:
   modified: 2026-09-30T11:37:20.243Z
 ---
 
+⚑ 11-27 30-Day (Gui): no Edu change after 11-17 (fu-176 read changed nothing); Google 30d $2,276 / 1 verified new customer, Tyler $695/0 conv, LP below avg all heating kws, 'plumber near me' EXACT QS1 $163/0, GHL Form Fill primary 0 since 08-25 (tracking task); LSA 30d $2,095 / 32 charged ($65.46) BUT 27 plumbing / 2 HVAC (6% vs 65% split) → check heating job types/HVAC profile; Meta fence wk1 = 2.28x/wk (not 3.6), ~$6.60/d for 3x (budget = client OK);
 Napps Cooling, Heating & Plumbing, Longview TX. Google PPC `9509605037`, LSA `9239407401` (separate, not in contas.yaml), Meta `438790276573563`, GA4 `383876275`. Log in `clients/napps/google-ads-log.md`; 6-month review and investigation in `paid/relatorios/napps/`.
 
 **Service focus, in the client's own words (comments on the 6-mo review, 2026-09-29):** they asked for plumbing only on 6/30, then on 9/8 asked to split HVAC and plumbing **equally**. The 50/50 split went live 09-15 (AC Summer $50/d + TSD_06.05 Plumbing $50/d, Branded $60/d separate). Checked 09-29: still live, spend since 09-15 was even ($801 HVAC / $720 plumbing). AC Summer ran HVAC from 07-21 to 09-08, during the plumbing-only period, with no client re-approval found.

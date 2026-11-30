@@ -5,6 +5,17 @@ Google Ads, LSA and GTM history lives in `google-ads-log.md` in this folder.
 
 ---
 
+## 2026-11-27 — AT tasks (Gui, via Claude)
+
+**Scope:** TSD does NOT manage WR Meta except ARL; numbers only. Read-only.
+**30d 10-28..11-26 (vs 09-28..10-27):** $8,410.00 / 120 leads / $70.08 (prev $8,374.80 / 151 / $55.46). CPM $37.58 ($30.00), CTR 5.29% (5.90%), reach 89,982, freq 2.49. TOF $3,704.12 / 67 / $55.29 (Broad-2 'electrical fires' $49.96 best; control Broad-10 panel video $59.35, was $39.95 on 10-26 = creative wear at freq 1.99), MOF $2,005.02 / 23 / $87.17 (Broad-9 'mess-free panel' $136.39), BOF $610.14 / 12 / $50.85, FourMode $1,790.97 / 18 / $99.50 (01-MAIN Winter-LP $118.81). Hook/retention all video ad sets 27.26% / 42.10%.
+**ARL (TSD):** 30d $299.75, reach 19,898, freq 3.00/30d, 340 recallers ($0.88), lift 1.71%. Last 7d after the 1-mile fence: $73.02, reach 6,420, freq 1.98/wk (under 3x) → for Edu's 11-30 read.
+**7d 11-20..11-26:** $1,987.93 / 31 / $64.13.
+**Activity log since 11-24:** Clay Manus token Broad-2 $45→$60, FourMode 01-MAIN $61→$46 (11-24); Austin Ensz 2 FourMode ads inactive (11-24); Meta 'Update Required' on 3 old $0 test ad sets. ⚠ **11-26 10:27 PM account 'In grace period'** (charges $934 11-23, $26.10 11-25): likely failed/pending payment; if not cleared all ads stop incl. ARL. Client billing → AM.
+KPI - Meta row 1358eed2 (11-24) updated with 30-day keys (hook 27.26, retention 42.1, ARL lift 1.71, reach 19,898, freq 3.0). Task completed: https://app.agencytitan.com/tasks/instance/c72623ce-aace-4541-8c65-063a3a8325cd
+
+---
+
 ## 2026-11-24 — AT tasks (Gui, via Claude)
 
 **Scope:** TSD does NOT manage WR Meta except ARL; numbers only.

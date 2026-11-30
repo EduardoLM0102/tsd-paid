@@ -8,6 +8,7 @@ metadata:
   modified: 2026-09-08T01:44:18.707Z
 ---
 
+⚑ 11-27 30-Day (Gui): Lennox glitch credits: 6 still PENDING, 353050671 still NO credit state (escalate in UI if still none 12-01), 353131002 also pending; LSA 30d $1,257 / 16 charged ($78.59), 2 charged msgs NEW (11-15 duct cleaning, 11-23 maintenance), duct jobs = ask if wanted; Google 30d $1,435 (Branded $868 / 11 conv, IS 96%, ~$29/d of $80), $2.7k/30d vs $5,500/mo AT record; still no Meta acct (task N/A, asks Edu build or switch off);
 ⚑ 11-16 Heating Search 24383234148 PAUSED (fu-141: $582 / 67 clicks / 0 leads over its life; repair-only last week 16 clicks / 0). Live = Branded + LSA only. Nonbranded failed 5x: don't rebuild without a client offer. Review row 4387c0fc final = $2,343.85 / 18 / $130.21.
 
 

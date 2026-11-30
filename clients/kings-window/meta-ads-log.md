@@ -70,3 +70,13 @@ Read-only, nothing changed in Meta.
 **Staged, not applied:** keep lead ad set as is; awareness ARL no cap + creative refresh folds into the Growth Engine brand build (1496977c, fu-196); lead campaign to CBO + 2nd angle DCT rebuilt without Willis pin; ask AM how the Meta form leads since 11-10 turned out.
 
 Task (completed): [7-Day Meta](https://app.agencytitan.com/tasks/instance/943187a2-dbee-4326-b490-ee63ec35bd21). KPI - Meta 8ee752bb.
+
+## 2026-11-25 — AT tasks (Gui, via Claude)
+
+Read-only, nothing changed in Meta.
+
+**30d 10-26..11-24 vs 09-26..10-25:** account $820.00 / 20 leads (prior $1,246.92 / 28). Lead ad set Richlandtx_Broad_18.65_M.F (ABO $30/d, only spent from the 11-10 re-enable): $521.47 / 20 / $26.07 CPL, CTR 1.47%, freq 2.15 (prior 30 same ad $627.38 / 24 / $26.14); 7d 11-18..11-24 $214.23 / 9 / $23.80. Awareness TX_Broad_Homeowners_18.65_M.F (REACH, cap 3/7d): $298.53, reach 28,259, freq 3.33/30d (~2/wk, 7d 2.06), CPM $3.17, hook 14.80% (was 16.81%), retention 6.90% (was 6.72%), V3 = 73% of spend, creatives since 02-26. No ARL campaign. Activity since 10-26: only the 11-10 re-enable (Edu), 11-16 DCT pause (Gui), billing.
+
+**Staged, not applied:** ask AM how the 20 form leads since 11-10 turned out; lead campaign to CBO + same-day broken glass DCT ad set rebuilt without the Willis pin; awareness → ARL no cap 3x+/wk with the Oct 13 videos inside the Growth Engine build (1496977c, fu-196, approval fu-187); backup static for the control.
+
+Task (completed): [30-Day Meta](https://app.agencytitan.com/tasks/instance/5082fc65-b15f-40b5-9242-75ed0e0a12da). 30-day keys added to KPI - Meta 8ee752bb (hook 14.8, retention 6.9, reach 28,259, freq 3.33, no ARL).

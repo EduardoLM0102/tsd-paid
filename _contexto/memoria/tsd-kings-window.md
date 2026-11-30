@@ -8,6 +8,8 @@ metadata:
   modified: 2026-08-31T14:24:52.151Z
 ---
 
+⚑ 11-25 30-Day pass (Gui): PPC 10-26..11-24 $1,626 / 80 conv but 23.6 = taps → ~57 real (~$28.70); real Search conv ~8.5 last wk vs ~21 (2nd soft wk), web forms 0 conv since 11-12; NB IS 21% (41% budget-lost), 'glass company near me' = 76% of NB spend; Sundays $150/0 conv + 5pm-6am $150/1 → Mon-Sat 6-17h schedule STAGED for Edu; LSA 30d $2,496 (old LSA to 11-04 + PPL PMax), 28 charged @ $89.15, 1 credited + 2 pending (11-06), status field not kept (32 'active'); Meta lead ad set $26.07/lead (20 leads), awareness ~2x/wk on cap; KPI rows ffbf0701/8ee752bb got the 30-day keys; recheck 12-01;
+
 King's Window Services — not in contas.yaml (glass/window repair, North Richland Hills TX). Found via `customer_client` GAQL query under TopServ MCC 4155514468 (`list_accessible_customers` only shows directly-linked accounts, not the full MCC hierarchy — use `customer_client` instead when a client is missing from contas.yaml). Customer ID **6769493219**, name "King's Window Services - PPC & LSA" (PPC and LSA live in the SAME customer id here, unlike most TSD clients that split them into separate accounts). GA4 property **389493105**. GTM container **GTM-MNF2N73B** (account 6312090769, container 229462951, workspace 7), site kingswindowservices.com.
 
 ## Root cause of the mid-July impressions/calls drop

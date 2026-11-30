@@ -8,6 +8,7 @@ metadata:
   modified: 2026-09-29T15:52:46.763Z
 ---
 
+⚑ 11-27 30-Day (Gui): Meta 30d $1,170 lead gen / 12 leads ($97.49): TuneUp $48 (7d $40), Replacement $141 (7d $150, 162 clicks → 5 leads, heavy form?), hold to 12-01 then lighter form or shift to TuneUp at same total (Edu); Nov lands ~$1,570 vs $1,500 approved, Dec $100/d needs Brian's written OK; LSA 30d $858 / 13 charged ($66), 11-11 declined msg credit PENDING, 11-19 msgs got no human follow-up after the bot;
 ⚑ 11-19 check: delivery back since 11-17 ($350 added to balance 8:21 AM); Brian DOUBLED budgets himself 11-17 4:58 PM ($30/$12.50/$7.50 → $60/$25/$15 = $100/d ≈ $3k/mo; TuneUp briefly typo'd $2,525/d, fixed in 1 min); $315 / 3 leads (~$105 CPL) lifetime; retargeting $15/d on ~200 people = ~15 impr/person/week, suggest lowering; if prepaid, balance runs out ~11-20; leads may sit only in Leads Center (GHL hand-off open); fu-177 11-24.
 
 Mission Accomplished Meta ad account `79203382` (Topservdigital BM, USD). Google PPC fully paused since 2026-07-07 (see [[tsd-servicetitan-marketing-pro]]); LSA still live.

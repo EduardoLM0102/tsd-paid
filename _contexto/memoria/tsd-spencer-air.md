@@ -8,6 +8,7 @@ metadata:
   modified: 2026-09-25T13:38:39.834Z
 ---
 
+⚑ 11-27 30-Day (Gui): Branded $508 / ~16 real 60s+ calls (~$32), conv inflated by CallRail upload + call-ext double count; LSA 30d $1,934 / 19 charged ($101.79), 2 credited, NO lead marked booked/declined in 30d (TSD marks, fu-161), 6 msgs NEW (11-14..11-18), Columbus OH + New York charges (rate, fu-161); Meta 1-mile fence wk1 freq 2.14/wk, $0.36/recaller (~4x wide geo), Edu reads 12-01;
 Spencer Air Conditioning — TSD client, HVAC in the **Dallas–Fort Worth metroplex** (Dallas, Plano, Arlington, Irving, Grand Prairie, Carrollton, Coppell, Flower Mound, Grapevine, Southlake, Lewisville, Addison, Allen, Bedford, Farmers Branch, Highland Village, The Colony). Client folder now exists at topserv-workspace/clients/spencer-air/ (google-ads-log.md, Q1 2027 strategy + marketing calendar), but it's still **NOT in the google-ads-ratos contas.yaml** (found it by listing children under the TSD MCC 4155514468). See [[topserv-google-ads-location]].
 
 **Accounts**

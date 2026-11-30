@@ -2,6 +2,25 @@
 
 ---
 
+## 2026-11-27 — AT tasks (Gui, via Claude)
+
+Read-only, nothing applied. Week 11-20..11-26 vs 11-13..11-19; 30 days 10-28..11-26; 90 days 08-29..11-26. 11-26 = Thanksgiving. Extra pulls: scratchpad `r1127/pp_x1127*.py`, `pp_geo.py`, digests `pp_g30_digest.txt`, `pp_g90_digest.txt`, `pp_xdig.txt`. All 8 stages completed.
+- **Unlogged change found:** change_event 11-23 05:34 (account time) eduardo@ via API PAUSED Search HVAC 23848895678 + Search Plumbing 23853484024. Live Search = Branded $50 + Electrical $375. (11-20 Gui sitelink swap + RSA pause and Edu's 11-20 NB YouTube content-network off are the only other changes.)
+
+**7-Day Google (https://app.agencytitan.com/tasks/instance/deb45303-88f4-4322-82ec-e8de7303c260), completed.** Search only: $3,037.96 / 161 clk / 16 conv / $189.87 CPL / $18.87 CPC / 9.94% (prior $4,403.22 / 21 / $209.68). Electrical $2,374.39 / 11 = $216.53 (IS 49.1%, budget-lost 9.0%, rank 41.9%); Branded $370.78 / 5 = $74.21 (IS 88.3%, 11.7% budget-lost); Plumbing $227.10 / 0 and HVAC $65.69 / 0 before the pause. 14 call-button calls (8 of 60s+), not transcribed (no PP CallRail key here). First Time Phone Call last upload 11-23 (recheck 11-28). Nov 1-26 $18,536.22 (PPC acct $17,882.81 incl. LSA $2,142.48 + YT $1,839.55; SA[1] $314.96; SA[2] $338.45) → lands ~$21.5-22k vs $25k. Staged: pause EXACT 'local electrician near me' (QS 3, $52.93 CPC, $138 for 1 click this week) + [electrician] EXACT neg; list 12263521315 += corbo electric, team enoch, frank the plumber (+ cobalt/ross/lentz from 11-20, still not added); 'generator' neg if not a service; Branded form goal; unspent ~$3k = Edu/AM call. KPI Google row `546d3e73` (Mixed).
+
+**30-Day Google (https://app.agencytitan.com/tasks/instance/3fc855fb-7c02-4559-8a9c-2a0c3b7b8456), completed.** Search $14,340.53 / 738 clk / 68.9 conv ($208). No RSA asset labels via API (all NOT_APPLICABLE); ad level: repair RSA 827482059116 $199/conv beats old 809490671193 $247; Electrician_NearMe old AVERAGE RSA 809528123698 still carries ($193). LPs: /services/electrical/repair $152/conv best, /pricing $445 (still on Branded). Search 100% in targeted geo; "non-targeted" $2,108.84 rows are LSA. Legacy primary actions (Local actions x4, Clicks to call, Store visits, 4 Smart) 0 in 30d. 8 of 9 items ticked (recordings = no access).
+
+**90-Day Google (https://app.agencytitan.com/tasks/instance/c0c01098-2908-4ab4-b431-8acf8a4851c3), completed.** Search $73,469 / 195 real leads (calls from ads + First Time + Repeat + forms; taps excluded) ≈ $377. Hours: evenings/early mornings cheapest ($243-$306), 15-17h worst ($532); days Thu $249 best, Fri $511 worst; age 55-64 weakest ($510), no exclusions (smart bidding ignores modifiers). 0 audiences (staged observation segments). 77 open recs (reject partners/display/broad/PMax). Stalled: 10 legacy primaries → tracking task (Gui to create). bidding_type Automated.
+
+**LSA 7-Day (https://app.agencytitan.com/tasks/instance/9c66079f-fd6c-45f7-89e4-7c992eed06b5) + 30-Day (https://app.agencytitan.com/tasks/instance/88ac2b8f-fc6d-4e4c-9814-75c8d846e9a6), completed.** 3 profiles: week $874.24 / 13 leads / 10 charged (4 calls, 6 msgs) = $87.42 (prior $74.49), top impr 87.39% (prior 96.03%). 30d $2,969.19 / 47 leads / 38 charged = $78.14, 0 credits, 2 BOOKED (4.3%, understated, 21 leads still NEW). **None of the 6 message leads 11-21..11-24 has an inbox reply** (same as 11-09..11-12); 4 more messages 11-27. No PPL-PMax migration. ⚠ HVAC profile 6621969129 verification deadline was 11-27: confirm in Admin > Policy > Account. KPI LSA row `e1092635` (weekly + 30-day keys).
+
+**YouTube 7-Day (https://app.agencytitan.com/tasks/instance/0f687f08-4ca7-4d72-9996-6cbad8d77975), completed (all 7 ticked, task has no notes field).** First full week since the 11-18 restart. SA $711.64 / 72,337 impr / 45,336 views (62.7% view rate, CPV $0.016, completion 60.8%); NB $732.10 / 52,489 / 34,845 (66.4%, $0.021, 65.2%). Content network now ~$0 after Edu's 11-20 fix (NB $35.33 on 11-20 only), but **83-86% of both campaigns' spend is CONNECTED_TV** (TV screens on YouTube, e.g. full movies Titanic / Geostorm / Truman Show, GTA 6 live streams, an SML kids-style video). Ads: Breaker Tripping best (71-72% completion), Repair vs Replace weakest (30-36%, low spend). Both ~$100/day on budget, 0 conv (awareness, Target CPV). Staged: decide whether CTV is wanted (device exclusion if not); pause Repair vs Replace if it keeps under 40% completion; exclude gaming live streams / kids channels if they grow.
+
+**Meta 7-Day + 30-Day:** N/A, see meta-ads-log.md (KPI Meta row `448603c6`).
+
+---
+
 ## 2026-11-20 (later) — APPLIED: pricing sitelink swap + Elec AG2 RSA pause (Edu's go on the AT read)
 
 Edu's answers 11-20: "segura plumbing por agr / pode trocar o sitelink / pode pausar mas coloca isso no log / hj ajustei isso ai e tirei o youtube partners, tudo certo / o budget planejado e 25k, entao ta no range". Script `clients/proud-pops/pp_apply_1120.py` (validated, then applied 2026-11-20 23:27 UTC, Gui via Claude). **Do not re-run --apply** (would create the sitelinks again).

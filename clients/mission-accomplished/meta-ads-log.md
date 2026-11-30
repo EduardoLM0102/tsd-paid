@@ -8,6 +8,21 @@
 
 ---
 
+## 2026-11-27 — AT tasks (Gui, via Claude)
+
+**Scope:** read-only (Meta MCP + activity log), no account changes. 30-Day Meta task completed.
+
+- **30 days 10-28..11-26 vs 09-28..10-27:** $1,232.69 = $1,169.86 lead gen in 2671066020034494 (since 11-11) + $62.83 old awareness ARL 52605605054542 (10-28..10-30). Prior 30: $899.05 awareness only, 0 leads.
+- **Lead gen since launch:** $1,169.86 / 12 leads / $97.49 CPL, 17,532 impr, reach 6,331, CPM $66.73, CTR 2.22%. TuneUp-35 $338.56 / 7 / **$48.37**; Replacement $703.14 / 5 / **$140.63** (CTR 2.78% but 162 clicks → 5 leads vs TuneUp 50 → 7); Retargeting $128.16 / 0, freq 5.18 (paused 11-24).
+- **Week 11-20..11-26:** $763.97 / 9 / $84.89. TuneUp $239.84 / 6 / $39.97; Replacement $450.37 / 3 / $150.12 (was $118.70); Retargeting $73.76 / 0. Since Edu's 11-24 change (3 days): TuneUp $121.84 / 2, Replacement $182.02 / 1. Thanksgiving delivered ($100.67, 2 leads).
+- No new changes since Edu's 11-24 6:16 AM edits; billing stable ($76 charges 11-22..11-26, no Payment Needed). No fatigue (7d freq TuneUp 2.38, Replacement 1.85).
+- **Pacing:** at $100/d to 11-30 ≈ $1,570 vs $1,500 Nov approval (~$70 over); December at $100/d needs written OK.
+- **Video (30d):** Retargeting video 10.40% hook / 16.41% retention; old ARL 10-28..10-30 20.07% / 10.75%; combined 18.71% / 11.19% → KPI row. No ARL running in the window beyond 10-30, so ARL/reach/frequency 30-day keys left empty.
+- **Staged, not applied:** hold Replacement to 12-01; if CPL still >~$100, test a lighter Replacement form (fewer questions) or shift part of it to TuneUp at the same total (Edu decides); AM: restart awareness ARL (no cap, ≥3x/wk) with the Sep testimonials once Brian OKs it + budget in writing; Financing ad set still waits on Hector's winter $125/mo static; ST dataset still missing.
+- KPI - Meta row 122207c0 (11-24) UPDATED with hook 18.71 / retention 11.19 (weekly keys untouched). Task: https://app.agencytitan.com/tasks/instance/adb7810e-d92a-445d-b496-41596d867be2
+
+---
+
 ## 2026-11-24 — AT tasks (Gui, via Claude)
 
 **Scope:** read-only (Meta MCP + activity log), no account changes. 7-Day Meta task completed.

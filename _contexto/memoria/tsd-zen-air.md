@@ -8,6 +8,8 @@ metadata:
   modified: 2026-09-15T09:02:59.874Z
 ---
 
+⚑ 11-27 7-Day (Gui): ⚠ 11-26 19:21 Edu's login widened the awareness fence 1 → 2 mi (ad set renamed FENCE-2MI, ads re-reviewed, Cold Weather v2 active again), unlogged, Edu confirm; Winter Ready $49.80/lead (CPM $55.78, freq 1.94), the ~$35 trend did NOT hold; GHL 19 FB contacts vs 22 Meta leads (sync gap mostly closed), form question 'What do you need?' = 'Something else' 13/19 (doesn't qualify); Meta ~$7.2k/mo pace vs $2k approved; LSA $0 / 0 leads wk (impr up, Sat 11-21 0 impr); Branded $55.60 IS 95%; KPI rows 0da953aa/baa8246f/0a18aed8;
+⚑ 11-25 30-Day pass (Gui): Meta 11-13 form swap = CPL $11.96 → $44.32 on the 2 live lead ad sets (Winter Ready CPM $11-17 → $47-62 at freq <2, not fatigue; last 3d $35), test 2nd instant form or bring the $49 back (client), recheck 11-28 w/ GHL count; Meta ~$6.35k/30d vs $2k approved; awareness 1-mile fence 2.17x/wk (<3x); PPC $533/30d, Branded IS 90%, 0 ad calls in 30d, ads number 678-606-8817 vs pages 678-853-7440; LSA $187 / 10 leads / 3 charged, ~$6/d real spend, office stopped marking leads after 11-05, 10-28 charged = wrong number (rate bad, fu-161), 0 leads 11-20..24; KPI rows LSA 13c77019 + Meta ae4bfc7e (dated 11-20) got the 30-day keys;
 ⚑ 11-10 fu-069 CLOSED: after 'people living in' Meta lead city mix outside 52%→30%, workable 24%→31% (~$45/workable lead), but Atlanta 23%→37% (whole Fulton still in ZIPs); ZIP question NOT needed; next = ask Angela if Atlanta leads book, else trim south Fulton;
 **Zen Air Heating and Cooling** — HVAC, Gwinnett / North Atlanta GA. Client: Eddie (eddie@callzenair.com). AM/analyst: Andrea.
 

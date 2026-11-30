@@ -1701,3 +1701,23 @@ Read-only, nothing changed. Week 11-17..11-23 vs 11-10..11-16 (first full week o
 KPI rows 2026-11-24: Google 03e307c5, LSA 5b0e5ae1. Tasks completed:
 https://app.agencytitan.com/tasks/instance/51e1bf1b-90ba-4cfa-93cf-c38180f20791 (7-day Google),
 https://app.agencytitan.com/tasks/instance/72b27160-36cf-4808-ad17-92c3417528f8 (7-day LSA).
+
+## 2026-11-27 — AT tasks (Gui, via Claude)
+
+Read-only, nothing changed. 30 days 10-28..11-26 vs 09-28..10-27, + last 7 days 11-20..11-26 (11-26 Thanksgiving). Calls checked with CallRail's own transcripts (WR acct 537241053, Call Extension PPC matched to call_view within 2 min, website calls by gclid/utm_campaign); pull kept in session scratch only (PII). See 11-24 entry for the prior week.
+
+**30-day Google (PPC only):** Search + PMax $12,670.79 (prev $7,180.78). Branded $1,206.76 / 70 conv ($17.24), IS 71% (90-100% most days since 11-13). NB $10,188.99 / 91 conv ($111.97), CPC $17.51, IS 29%, budget-lost 38%, rank-lost 33%. PMax (paused 11-10) $1,275.04, 176/181 conv = taps pre-11-03. Search $11,395.75 / 161 = $70.78. Nov to 11-26 Search + PMax $11,767.59, on track for ~$13.3k.
+- Last 7d NB $2,971.54 / 21 Google conv. Transcribed: 10 real NB calls (3 new booked: fixtures 11-23, chandelier 11-25, Stillwater panel/inspection 11-24 via website; 3 lost: price shopper 11-22, handyman job referred out 11-23, mobile-home half power on price 11-26; 4 open: generator-wiring VM 11-24, generator estimate 11-25, power-to-meter 11-26, Broken Arrow same-day 11-26) + 6 forms unverified = **~$186 real CPL**, under the $200 stop rule but only 3 new booked (~$990 each, 6 last week). Not leads: Generac of Oklahoma wrong co, job seeker x2, 4 no conversation.
+- Branded $190.01 / 14 conv: 4 new booked (~$48 each), rest existing customers + 1 commercial ask. One booked repeat call 11-22 came on an old paused-PMax click.
+- change_event: Edu 11-24 07:15 UTC 3 PHRASE negs on NB (brand variants incl. 'watts electric tulsa', "what's right electric"); budgets unchanged. The 11-24 competitor negs NOT added; this week hughes electric $62.06, vision electric $60.57, freedom electric $70.91 (new), prism $9.60, skyline $5.40, generac supercenter $28.38, okgen $7.53.
+- RSAs: no performance labels from Google (all NOT_APPLICABLE), ranked by CTR. EV RSA 826560998582 POOR ($171.93 / 1.5 conv). Weak descriptions: 'Breakers tripping, lights dimming...' 1.8%, 'Breaker keeps tripping...' 2.3%. Strong: EV free-estimate description 10.9%.
+- QS: 'electrical repair' PHRASE QS 3 $1,407.66 / 9 conv at $34.33 CPC (30d). Expected CTR below avg on most generic kws.
+- Tracking: Form Submission [Landing Page] upload primary with 0 in 30d (stalled/unused?); YouTube actions + Directions still primary (cleanup).
+- Geo: Search 100% in targeted locations; the $7,758 "outside" is LSA.
+- Staged: EV RSA pause/rewrite; 2 weak NB descriptions; competitor PHRASE negs (list above + c b/kc/hummingbird electric); 'electrical repair' pause or CPC ceiling; EV group trim (Edu); YouTube/Directions → secondary.
+
+**30-day LSA:** $14,684.76 (old $4,276.66 to 11-04 + '[LSA]' PPL $10,408.10) / 286 leads (232 calls, 54 msg) / 244 charged / $60.18 per charged (prev $13,533.46 / 235 / $57.59). True CPL after credits $60.43. Credits: 1 CREDITED (10-28), 5 PENDING since the 11-17 rating (349981818, 349656356, 349666631, 349845929, 350622551). Booking status not maintained after the migration (all leads from 11-05 ACTIVE/NEW), proxy 35/117 booked from the 11-17 rating. $489/d avg vs $1,714/d API budget (demand-limited). 7d $3,302.37 / 53 charged / $62.31. Leads 11-18..11-26 (~88) still unrated (fu-161).
+
+KPI rows updated (30-day keys added, weekly keys untouched): LSA 5b0e5ae1 (true CPL 60.43, credits 60.18, filed 6, credited 1, booking rate left empty). 30-Day Google has no KPI keys. Tasks completed:
+https://app.agencytitan.com/tasks/instance/370b152d-399c-44f7-9727-2edb758c7997 (30-day Google),
+https://app.agencytitan.com/tasks/instance/f912edb8-bd20-4558-9c5c-84f1ac871a29 (30-day LSA).
