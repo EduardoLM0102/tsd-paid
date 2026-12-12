@@ -8,6 +8,8 @@ metadata:
   modified: 2026-08-31T14:09:13.235Z
 ---
 
+⚑ 12-03 (Gui): 30-Day Google/LSA/Meta completed as N/A (MCC link still INACTIVE, Meta not found); notice ended ~12-02, client gone; no KPI rows or 30-day keys added (11-30 rows stay blank); notes ask AM/Edu to switch off the recurring Hawkins AT tasks (offboarding).
+⚑ 11-30 (Gui): TSD's MCC link to 2198608170 is INACTIVE (client removed our access; PPC + LSA return USER_PERMISSION_DENIED), Meta 10086442468052740 still inaccessible; all 3 weekly tasks completed as N/A, KPI rows 51dbf550 / e5b1e359 / ae166c98 = date + Unclear only (blank = no data, not $0); 11-24 staged items + LSA rating now out of reach; recurring AT tasks should stop (AM/offboarding).
 **Client:** Hawkins Siding and Exterior (TopServ Digital, Dallas metro/Lewisville TX, siding/exterior only — window/door discontinued 2026-07). Full history in `topserv-workspace/clients/hawkins-siding/`.
 
 **Accounts:**

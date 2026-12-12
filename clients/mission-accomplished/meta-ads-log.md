@@ -8,6 +8,19 @@
 
 ---
 
+## 2026-11-30 — AT tasks (Gui, via Claude)
+
+**Scope:** read-only (Meta MCP + activity log), no account changes. 7-Day Meta task completed.
+
+- **Week 11-23..11-29 vs 11-16..11-22 (2671066020034494; old 79203382 $0 all November):** $713.38 (prior $654.45), 12,629 impr, reach 5,134, freq 2.46, CPM $56.49, CTR 1.62%, 131 link clicks, **6 form leads (prior 6), CPL $118.90 (prior $109.08)**. Daily $148.05 (3 leads) / $106.44 / $100.21 (1) / $100.67 (2) / $78.29 / $55.36 / $124.36; 0 leads 11-27..11-29 on $258 (Black Friday weekend).
+- **By campaign:** TuneUp-35 ($40/d) $280.37 / 3 / **$93.46** (prior $39.71 at $25/d), CPM $39.72, CTR 1.16%, freq 2.43; Replacement ($60/d) $407.55 / 3 / **$135.85** (prior $197.10), CPM $78.06, CTR 2.20%, 87 clicks, freq 1.98; Retargeting $25.46 / 0 (11-23 + early 11-24, then paused).
+- No changes since Edu's 11-24 6:16 AM edits. Billing stable: $76 charges 11-24/25/26, threshold now $148 (11-27, 11-29), no Payment Needed. No fatigue.
+- **November:** $1,427.87 / 12 leads / $118.99 through 11-29 + $65.77 on 11-30 so far → lands ~$1,530 vs $1,500 approved (11-27's ~$1,570 projection was high: 11-27/28 under-delivered).
+- **Staged, not applied:** 12-01 Replacement decision is Edu's: still >$100 CPL, but TuneUp also slipped to $93 at $40/d, so shifting to TuneUp is no longer clearly better; lighter Replacement form at same total is the cleaner test. December $100/d has no written approval past November (Brian via Angela). Open: Financing ad set (Hector winter $125/mo static), ST dataset.
+- KPI - Meta row 641d711d ($713.38 / 6 / $118.90 / CPM 56.49 / CTR 1.62 / Mixed). Task: https://app.agencytitan.com/tasks/instance/fd0bdec2-60f5-44af-8f1f-99349edfbbda
+
+---
+
 ## 2026-11-27 — AT tasks (Gui, via Claude)
 
 **Scope:** read-only (Meta MCP + activity log), no account changes. 30-Day Meta task completed.

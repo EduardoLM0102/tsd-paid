@@ -276,3 +276,22 @@ AT tasks 2fede09e / d3bdc8d9 / b2ec4bf7 / eb99461d left open for Gui's review.
 - **LSA week 11-20..11-26:** $236.27 (all on 11-24 $205.72 + 11-25 $30.55), 3 charged calls (11-24 x2 AC repair 149s/114s, 27 min apart, maybe one caller; 11-25 HVAC maint 290s), all Active; + 2 uncharged 45s calls 11-23. The two 11-19 message leads: AI bot asked for a phone 3-4x through 11-21, no reply. Rating = fu-161, not done; calls not transcribed.
 - KPI - LSA row 8b41648c (11-24) UPDATED with 30-day keys: true CPL 66, credits 0, booking 31.25, credit requests 1, credited 0 (weekly keys untouched). Task: https://app.agencytitan.com/tasks/instance/363ca181-b6d4-440f-90dd-6f9688e5edc5
 - 7 leads still Active; TSD will rate/mark leads under fu-161. Staged, not applied: TSD rates + marks the 7 Active leads 11-19..11-25 (fu-161); AM confirm weekday-only schedule. (Corrected 11-27: removed an ask for the office to keep LSA statuses current; marking is TSD's job.) Read-only, no account changes. All 3 MA stages completed (Meta in meta-ads-log.md).
+
+## 2026-11-30 — AT tasks (Gui, via Claude)
+
+**PPC 8634274092:** still 100% off. $0 / 0 impr 11-23..11-29 and 11-16..11-22, 0 enabled campaigns, no change_event since the 11-24 pass. 7-Day Google = N/A. KPI - Google Search row 6a6d7cd4 (Unclear, N/A note). Task: https://app.agencytitan.com/tasks/instance/080fa63f-f948-4f9b-917a-bf2935c953fc
+- **LSA 4904262993, week 11-23..11-29 vs 11-16..11-22:** $236.27 (prior $164.67), 3 charged calls (prior 3 messages), CPL $78.76 (prior $54.89), + 2 uncharged 45s calls 11-23. Same 11-24/11-25 leads as the 11-27 entry (11-24 AC repair 149s + 114s, 11-25 HVAC maint 290s), all Active. Spend only 11-24 ($205.72) + 11-25 ($30.55); 11-26 Thanksgiving / 11-27 Black Friday $0; no Sat/Sun impressions. Impr 198 (prior 237), clicks 21, top 94.59%, abs top 29.73%. Underspending vs the $1,142.86/d API figure (~3%), not budget-limited.
+- **LSA November 11-01..11-29:** $673.42, 13 leads (9 calls / 4 msg), 10 charged ($67.34), 3 Booked / 3 Declined / 7 Active (all 7 since 11-19 unmarked); 11-11 declined msg credit still PENDING.
+- ⚠ For fu-161: 11-30 charged message (outside window) = hotel asking about commercial kitchen refrigeration, same type as the 10-20 refrigeration non-lead; AI bot "Tina" asked for a phone. Rating = TSD's job, not done here; calls not transcribed.
+- KPI - LSA row 93e5f8bf ($236.27 / 3 calls / $78.76 / Underspending / top 94.59 / Good). Task: https://app.agencytitan.com/tasks/instance/fa927e83-13c4-43bf-8e5b-18ee2fd41d46
+- Read-only, no account changes. All 3 MA stages completed (Meta in meta-ads-log.md).
+
+
+## 2026-11-30 — November Review DRAFT (local only, Gui via Claude)
+
+AT Client Strategy Review e7b88ae9 "November Review" (cycle 11-13..12-12, call 12-14 13:30 UTC, Performance Reporting on Gui). Cycle half done, so NO KPI row and nothing written to AT. Local draft `strategy-review-nov-2026-DRAFT.md` with data through 11-29: Meta (Brian's 2671066020034494) $1,406.40 / 12 form leads (TuneUp $451.30 / 7 / $64.47, Replacement $827.87 / 5 / $165.57, Retargeting $127.23 / 0, paused 11-24) + LSA $400.94 / 6 charged (3 messages + 3 calls, not transcribed; + 2 uncharged 45s calls 11-23) + PPC $0 = **$1,807.34 / 18 provisional / $100.41**. Refresh on 12-13 (data through 12-12) with the LSA transcript pass + GHL lead outcomes, then the row + notes. Open: Brian's written December budget (from 12-01 the $100/d runs unapproved), Edu's 12-01 Replacement decision. Read-only, no account changes.
+
+## 2026-12-07 — AT tasks (Gui, via Claude)
+
+**PPC 8634274092:** still 100% off. $0 / 0 impr 11-30..12-06 and 11-23..11-29, 0 enabled campaigns, no change_event. 7-Day Google = N/A. KPI - Google Search row 8cb108fc (Unclear, N/A note). Task: https://app.agencytitan.com/tasks/instance/7e26b5d5-a660-458f-8d29-bc3e0a548744
+- Context only (no LSA/Meta task today): LSA 4904262993 wk $193.81 / 3 charged (11-30 msg, 12-02 call, 12-02 msg) = $64.60 (prior $236.27 / 3), all Active; the 11-11 declined message credit is now CREDITED. Meta (Brian's 2671066020034494) wk $705.00 / 7 leads ($100.71): TuneUp $279.11 / 4 ($69.78) at $40/d, Replacement $425.89 / 3 ($141.96) at $60/d, still $100/d total in December. Lead statuses: TSD rates/marks under fu-161. Read-only, no account changes.

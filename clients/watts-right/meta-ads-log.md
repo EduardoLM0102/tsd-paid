@@ -5,6 +5,17 @@ Google Ads, LSA and GTM history lives in `google-ads-log.md` in this folder.
 
 ---
 
+## 2026-11-30 — AT tasks (Gui, via Claude)
+
+**Scope:** TSD does NOT manage WR Meta except ARL; numbers only. Read-only.
+**Grace period RESOLVED:** 11-29 3:49 PM (acct time) Meta billed $1,363.69 + $255.54, status 'In grace period' → Active; same minute Luke Erickson removed a credit card (remaining payment method not visible via API → AM to confirm a valid card). Ads delivered every day 11-23..11-29 (11-27 $244.24, 11-28 $162.66, 11-29 $402.68).
+**7d 11-23..11-29 (vs 11-16..11-22):** $2,016.36 / 28 leads / $72.01 (prior $1,972.55 / 33 / $59.77). CPM $52.67 ($43.15), CTR 5.86%, reach 23,435, freq 1.63. TOF $969.01 / 16 / $60.56 (Broad-10 $534.53 / 8 / $66.82, Broad-2 $434.48 / 8 / $54.31), MOF $469.16 / 8 / $58.65 (Broad-5 $55.27, Broad-9 $64.28), BOF $139.76 / 1, FourMode $365.44 / 3 / $121.81. Max ad-set freq 1.65.
+**ARL (TSD):** $72.99, reach 6,456, freq 1.89/wk at the 1-mile S Tulsa fence (prior 1.64), 60 recallers ($1.22). Still under 3x/wk → widen pin slightly or more budget (Edu; budget needs client OK).
+**Activity log:** 11-30 Clay Manus token built 'LP | TOF videos' ($40/d, 4 ads) + 'LP | MOF videos | TOF 3s viewers' ($20/d, 3 ads) website-lead ad sets, cut Broad-10 $75→$35 and Broad-9 $27→$7; delivering 11-30. 11-25/11-27 Meta 'Update Required' on 3 old test ad sets.
+KPI - Meta row 2026-11-30 = a298a0b5. Task completed: https://app.agencytitan.com/tasks/instance/981026a1-df65-4c83-9433-fa829e1a8356
+
+---
+
 ## 2026-11-27 — AT tasks (Gui, via Claude)
 
 **Scope:** TSD does NOT manage WR Meta except ARL; numbers only. Read-only.

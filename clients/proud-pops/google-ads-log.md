@@ -2,6 +2,24 @@
 
 ---
 
+## 2026-12-04 — AT tasks (Gui, via Claude)
+
+Read-only, nothing applied. Week 11-27..12-03 vs 11-20..11-26 (Black Friday + post-Thanksgiving weekend in this week); 14 days 11-20..12-03. Extra pulls: scratchpad `r1204/pp_x1204*.py`, digests `pp_g14_digest.txt`, `pp_xdig1204.txt`. All 5 stages completed.
+- **Changes since 11-27 pass:** only Edu 11-30 06:55 (Electrical tCPA $200 + PHRASE negs tesla, generator; already noted 11-30). Nothing newer through 12-04.
+- **November final (3 Google accts): $21,517.93 vs $25k** (Search $15,855.58: Elec $10,537.35 / Plumbing $2,285.68 / HVAC $1,601.19 / Branded $1,431.36; LSA $3,062.43: main $2,409.02 + elec $314.96 + HVAC $338.45; YouTube $2,599.93). **Dec 1-3 $2,426.34** ($809/d, straight line ~$25.1k; at current caps Search $425 + YT $200 + LSA ≈ ~$22k).
+
+**7-Day Google (https://app.agencytitan.com/tasks/instance/1882b662-8d6c-4c5e-b80e-30710fb90183), completed.** Search $3,311.80 / 155 clk / 14 / $236.56 CPL / $21.37 CPC / 9.03% (prior $3,037.96 / 16 / $189.87). Electrical $2,974.09 / 11 = $270.37 (IS 50.1%, budget-lost 14.2%, rank 35.8%); since the 11-30 tCPA $1,749.53 / ~9 (~$195). Branded $337.71 / 3 = $112.57 (IS 89.4%), $0 on 11-27. First Time Phone Call uploads daily through 12-03. 10 call-button calls, not transcribed (PP CallRail key). Competitor 'bolt electric san antonio tx' $108.56 / 0. Staged: account negs bolt electric + corbo electric, team enoch, frank the plumber, cobalt electrical, ross electric, lentz plumbing (still not added); pause 'electrical work near me' PHRASE (QS3); 'home electrical services' PHRASE → EXACT or pause; Branded form goal. KPI Google row `f2ba24f0` (Mixed). Task: lost IS Both, bid health Learning, pacing On Pace.
+
+**14-Day Google (https://app.agencytitan.com/tasks/instance/10c4f4bc-4f59-421f-83e5-803f12a207ca), completed (all 8 ticked).** Search $6,349.75 / 316 clk / ~30 (~$212) vs prior $9,010.05 / ~38 (~$237). New repair RSA 827482059116 $1,487 / 8 (~$187) vs old AG3 RSA 809490671193 $724 / 1 → pause old staged. LP experience BELOW AVG on nearly all nonbranded kws (re-check after the new site). 22 Branded kws RARELY_SERVED (harmless). All Search spend in targeted geo (the $1,277.64 outside rows = LSA). 0 audiences (observation staged). 40 open recs (reject partners/display/PMax/broad).
+
+**LSA 7-Day (https://app.agencytitan.com/tasks/instance/f25708ab-34a2-4f86-9a8d-7c1d7b4c4dbf), completed.** 3 profiles $729.32 (main $664.76, elec $64.56, HVAC $0) / 10 leads / 9 charged (7 msgs, 2 calls) = $81.04 (prior $87.42); impr 958, top 89.55%. Main $0 on 11-28..11-30. **HVAC 6621969129 still serving after the 11-27 deadline** (impressions daily, 92% top, $0 / 0 leads; API: license PASSED 10-07, insurance PASSED 10-26, nothing failed/pending). **None of the 7 message leads has a business reply in the LSA inbox** (+1 more message 12-04). Statuses all NEW/ACTIVE; TSD rates/marks under fu-161. No PPL-PMax migration. KPI LSA row `687666f7`.
+
+**YouTube 7-Day (https://app.agencytitan.com/tasks/instance/5c044798-13c6-4d9b-8d96-0eb086ffe968), completed (all 7 ticked, no notes field).** SA $684.04 / 70,582 impr / 47,116 views (66.8%, CPV $0.0145, completion 65.4%); NB $684.17 / 52,474 / 34,062 (64.9%, $0.0201, 63.7%). Prior SA $711.05 / CPV $0.0157 / 60.8%; NB $731.41 / $0.021 / 65.1%. CONNECTED_TV still 83% (SA) / 86% (NB) of spend (full movies: Titanic, Tremors, Shawshank; winter-jazz ambience; a Spanish reality live stream). Breaker Tripping best (69-74% completion), Repair vs Replace worst (30-33%, $110). Content network ~$0. 0 conv (awareness). Staged: CTV yes/no decision (device exclusion if not); pause Repair vs Replace.
+
+**Meta 7-Day:** N/A, see meta-ads-log.md (KPI Meta row `56e71263`).
+
+---
+
 ## 2026-11-27 — AT tasks (Gui, via Claude)
 
 Read-only, nothing applied. Week 11-20..11-26 vs 11-13..11-19; 30 days 10-28..11-26; 90 days 08-29..11-26. 11-26 = Thanksgiving. Extra pulls: scratchpad `r1127/pp_x1127*.py`, `pp_geo.py`, digests `pp_g30_digest.txt`, `pp_g90_digest.txt`, `pp_xdig.txt`. All 8 stages completed.
@@ -2085,3 +2103,11 @@ Edu: run both the $9,797 price and "as low as $135/mo" (+ $165 Comfort Plan firs
 
 ## 2026-11-19 — New-site launch check (read-only, fu-178/179)
 Switch NOT done: proudpops.com still serves the Lovable build (twitter:site @Lovable, gpt-engineer assets, /__l5e/ events, consent default denied, IP 185.158.133.1). GTM-WBFDB6L8 live = v43 (2026-10-08); launch draft = Default Workspace 45, 15 changes, unpublished, 0 conflicts. Johnny 11-18 15:41 BRT: staging lock comes off at the switch. fu-178 (publish at switch) moved to 11-20, fu-179 (CAPI token rotation) waits on it. fu-157 + fu-164 closed per Edu (asks went via the Oct Review / 11-16 notes; Original 97 now on AT a85b34ca + f7a74115).
+
+## 2026-11-30 — November Review (AT f2fde363, cycle 11-06..12-05): provisional KPI row + notes WRITTEN (Gui, via Claude)
+
+Read-only on Google Ads. Data 11-06..11-29. KPI row **2dd37edd-9878-44e0-b511-73f3e06fe32f** (18709.36 / fee 5000 / 23709.36 / 93 / 201.18 / rec 25000) + `additional_paid_ads_notes` to Angela. Stage NOT submitted. Detail: strategy-review-nov-2026.md.
+- Spend: Search $13,380.37 (Elec $9,147.64, Plumbing $1,982.99, HVAC $1,151.81, Branded $1,097.93), LSA $2,909.13, YouTube $2,419.86. Nov 1-29 $20,715.43 → ~$21.5k.
+- Leads: Search 57 (forms 14 + 11-06..11-14 calls as reviewed in October + 11-15..11-29 calls as tracked, NOT transcribed: Gui's CallRail key 403 on 533681324), LSA 36 of 44 (all transcribed/read, see lsa-call-wins-log.md).
+- Changes found: Edu 11-30 06:55 Electrical tCPA $200 + PHRASE negs tesla, generator (unlogged until now). 11-23 HVAC + Plumbing pause already noted 11-27.
+- ⚑ Refresh 2026-12-06 with 11-06..12-05 + Search transcripts (Edu's key) before the 12-07 call.

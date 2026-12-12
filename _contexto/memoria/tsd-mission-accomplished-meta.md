@@ -8,6 +8,9 @@ metadata:
   modified: 2026-09-29T15:52:46.763Z
 ---
 
+⚑ 12-07 7-Day Google N/A (Gui): PPC $0 (KPI 8cb108fc); LSA wk $193.81 / 3 charged ($64.60), 11-11 declined msg now CREDITED; Meta wk $705 / 7 leads ($100.71): TuneUp $69.78 at $40/d, Replacement $141.96 at $60/d, still $100/d in Dec (written OK open); a MA KPI-Meta row dff88ed6 dated 12-07 was created by someone else (not Gui's run).
+⚑ 11-30 Nov Review e7b88ae9 (cycle 11-13..12-12, call 12-14): LOCAL draft only (clients/mission-accomplished/strategy-review-nov-2026-DRAFT.md, 11-13..29 $1,807 / 18 / $100), no AT row yet; refresh + row 12-13 after LSA transcripts + GHL outcomes.
+⚑ 11-30 7-Day (Gui): Meta wk $713 / 6 leads / $119; TuneUp $93 at $40/d (was $40 at $25), Replacement $136 → shift to TuneUp no longer clearly better, lighter Replacement form = cleaner test (Edu 12-01); Nov Meta lands ~$1,530 vs $1,500; Dec $100/d needs Brian's written OK; LSA wk $236 / 3 calls, Nov $673 / 10 charged, 7 leads unmarked + 11-30 refrigeration msg = likely non-lead (fu-161); PPC $0; KPI 6a6d7cd4 / 93e5f8bf / 641d711d.
 ⚑ 11-27 30-Day (Gui): Meta 30d $1,170 lead gen / 12 leads ($97.49): TuneUp $48 (7d $40), Replacement $141 (7d $150, 162 clicks → 5 leads, heavy form?), hold to 12-01 then lighter form or shift to TuneUp at same total (Edu); Nov lands ~$1,570 vs $1,500 approved, Dec $100/d needs Brian's written OK; LSA 30d $858 / 13 charged ($66), 11-11 declined msg credit PENDING, 11-19 msgs got no human follow-up after the bot;
 ⚑ 11-19 check: delivery back since 11-17 ($350 added to balance 8:21 AM); Brian DOUBLED budgets himself 11-17 4:58 PM ($30/$12.50/$7.50 → $60/$25/$15 = $100/d ≈ $3k/mo; TuneUp briefly typo'd $2,525/d, fixed in 1 min); $315 / 3 leads (~$105 CPL) lifetime; retargeting $15/d on ~200 people = ~15 impr/person/week, suggest lowering; if prepaid, balance runs out ~11-20; leads may sit only in Leads Center (GHL hand-off open); fu-177 11-24.
 

@@ -2,6 +2,34 @@
 
 Account `381256660973192` ("Zen Air - Third Ad account ( Active Account)").
 
+## 2026-12-11 — AT tasks (Gui, via Claude)
+
+7-day Meta, AT task https://app.agencytitan.com/tasks/instance/9d679974-82ac-407c-a5c5-6b01c1851934 (completed). Read-only, nothing changed. Week 12-04..12-10 vs 11-27..12-03.
+
+**Account $1,499.72**, CPM $15.16, CTR 0.64%, reach 44,881. KPI 22 form leads / $68.17 on total spend (prior 27 / $59.36); 107 Now Hiring pixel leads excluded.
+- Winter Ready (only live lead ad set): $1,021.90 / 22 / **$46.45** (prior $40.86), CPM $68.71, CTR 2.25%, freq 1.72. CPM climbing $52.66 (12-06) → $95.46 (12-10); daily freq ~1.2 = auction/audience, not fatigue.
+- **GHL (AT HighLevel, 12-04..12-10 ET): 18 FB contacts vs 22 Meta leads, 0 on 12-09/12-10 vs 4 Meta leads (sync lag? recheck).** 'What do you need?': Something else 9 / Free estimate 4 / No heat 3 / Tune-up 2. City: ~6 of 18 in area (Atlanta 4, Gainesville 1, Union City 1), Murrayville 1 unclear, 10 outside (TN, FL, NC, AL, Rome, Perry, Sylvania, Pine Mountain, Rex, Decatur), 1 blank; 0 core Gwinnett → ~$170 per in-area lead (last week 12 of 24 in area).
+- Awareness (FENCE-2MI): $445.00, reach 34,076, 2.35/wk, CPM $5.55, hook 7.59%, ThruPlay/3s 10.68%. Still REACH + cap, under 3x.
+- Now Hiring still live: $32.82 / 107 pixel leads.
+- Activity log: **12-08 09:43 Edu (ads MCP) renamed all 3 campaigns** to TSD convention (`TSD_2026-09-17_LEAD_META_HVAC_Duluth`, `TSD_2025-07-11_AWARE_META_Brand_Duluth_Reach`, `TSD_2026-11-03_HIRE_META_Technicians_Duluth`); billing $159.60 12-05, $900 12-08. No budget/targeting/status changes.
+- **December 1-10 Meta $2,219.20** (lead $1,519.76 / 32, awareness $651.01, Now Hiring $48.43) = ~$6.9k/mo pace vs $2k approved. Lead Quality **Poor**.
+**Staged, not applied:** people-living-in / trim ZIPs to core counties on Winter Ready (main fix); second instant form with a ZIP question as a new ad (CN211593); creative refresh if CPM stays >$80; ARL rebuild no cap; Now Hiring approval; budget approval vs $2k (AM).
+KPI - Meta `9f7aaaba` (new 12-11 row).
+
+## 2026-12-04 — AT tasks (Gui, via Claude)
+
+7-day Meta, AT task https://app.agencytitan.com/tasks/instance/b96740b7-307e-409a-9f44-57b5f9097af2 (completed). Read-only, nothing changed. Week 11-27..12-03 vs 11-20..11-26 (Black Friday + the weekend after Thanksgiving in the window).
+
+**Account $1,602.74**, CPM $17.45, CTR 0.76%, reach 39,965. KPI 27 form leads / $59.36 on total spend (prior 22 / $76.61); 139 Now Hiring pixel leads excluded.
+- Winter Ready (only live lead ad set): $1,103.14 / 27 / **$40.86** (prior $49.80), CPM $62.67, CTR 2.10%, freq 1.81. Daily CPL $20.90-$72.07, 11-28 $114.92 / 0 leads, 12-01..12-03 $49.79. Still CPM-driven since the 11-13 form swap, not fatigue.
+- **GHL (AT HighLevel, 11-27..12-03 ET): 24 FB contacts vs 27 Meta leads** (sync close). 'What do you need?': Furnace tune-up 9 / Something else 7 / Free estimate 6 / No heat 2 (better mix than 11-27). City: 12 of 24 in targeted counties (Atlanta 8, Gainesville 2, Cumming 1, Loganville 1), 12 outside (DeKalb, Cobb, Fayette, middle/south GA, SC, IN); only 1 core Gwinnett city.
+- Awareness (FENCE-2MI, Cold Weather v2): $462.37, reach 28,543, 2.50/wk, CPM $6.47, hook 7.53%, ThruPlay/3s 10.48%. Still REACH + cap, under 3x.
+- Now Hiring still live: $37.23 / 139 pixel leads.
+- Activity log: nothing after the 11-26 fence widening; billing $900 on 11-29 and 12-03.
+- **November Meta $6,433.47** (lead CBO $4,553.22 / 196, awareness $1,740.44, Now Hiring $139.81) vs $2k/mo approved. Lead Quality Mixed.
+**Staged, not applied:** limit Winter Ready to people living in the area (UI check; API rejects location types) or trim ZIPs to core counties; second instant form as a new ad (ZIP question, no price unless client OKs an offer); ARL rebuild no cap; Now Hiring approval/keep running; CN211593 on new ads; budget approval vs $2k (AM).
+KPI - Meta `c0828542` (new 12-04 row).
+
 ## 2026-11-27 — AT tasks (Gui, via Claude)
 
 7-day Meta, AT task https://app.agencytitan.com/tasks/instance/a4821844-b757-4800-b87a-53034a13fc93 (completed). Read-only, nothing changed. Week 11-20..11-26 vs 11-13..11-19.

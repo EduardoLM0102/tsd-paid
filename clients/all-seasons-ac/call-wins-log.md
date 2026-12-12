@@ -271,3 +271,33 @@ a lost call.
 | ❌ Admin / no contact / confused | 3 | ETA call, 0s tap, "you called me" |
 
 **Flag for Edu:** 0 new customers on $305 of PPC this week; wrong-company share 50% (was 40%), and every one of those callers searched a competitor name we paid for. The staged negatives (`asac_stage_1118.py`) are the fix. Valerie (11-05) never called back; ask Angela if the office called her.
+
+
+## 2026-11-23 → 11-29 (AT pass 11-30, CallRail transcripts, 3 Google Ads calls)
+
+- **11-23 10:14 · 207s · All Season Call Extension (Google Ads) · Brooklyn (North Babylon address)** — Asks for a Turkish technician "Recep" who fixed his heating; name not in the system; caller then says it was probably Petro or Metro. ❌ Wrong company (this is the one conversion Google counted this week).
+- **11-24 11:30 · 27s · All Season Call Extension (Google Ads, MiniSplit) · Hicksville, first call** — Caller says "Hello", nothing else. ❌ No contact.
+- **11-27 11:30 · 1s · All Season Call Extension (Google Ads, LeadGen) · Floral Park, first call** — Hang-up; office closed Thu/Fri for Thanksgiving. ❌ No contact.
+
+Tally: 0 new leads, 1 wrong company, 2 no contact. PPC $169.69 for the week.
+
+## 2026-11-18 → 11-19 (added 2026-11-30 for the Nov review, CallRail transcripts)
+
+- **11-18 11:18 · 116s · All Season Call Extension (Google Ads, MiniSplit) · Floral Park (Umesh Prasad)** — Never a customer; wants a split AC installed and a price. Jeanine explains the free in-home estimate and starts a file; caller asks to be transferred to installation, callback promised. ⏳ Real NEW lead (open, callback unverified). The call extension LEAD Google counted 11-18.
+- **11-19 09:36 · 29s · Paid Search (gclid, ductless Mitsubishi page, 'ductless air conditioner') · Freeport** — "Is this Eagle Home Heating?" ❌ Wrong company.
+- Also in the window: **11-21 [TSD] Lead Form on Branded** = GHL contact David Scupp (Paid Search + gclid, "AC Repair"), opportunity open. ⏳ Real request.
+
+Nov review tally 11-08 → 11-29 (Google): 7 counted = 2 new (11-18 call, 11-21 form) + 5 existing (11-10 x3, 11-13 x2; scheduling/ETA calls counted as existing, same as row 1b309436). Detail `strategy-review-nov-2026.md`.
+
+## 2026-11-30 → 12-07 (AT pass 12-08, CallRail transcripts, 8 Google Ads calls)
+
+- **11-30 13:12 · 29s · All Season Call Extension (Google Ads, MiniSplit) · Garden City** — "Is this Apple HVAC?" ❌ Wrong company.
+- **11-30 16:20 · 99s · All Season Call Extension (Google Ads, MiniSplit) · Marquette MI number** — Looking for Hartman's. ❌ Wrong company.
+- **12-01 09:57 · 40s · All Season Call Extension (Google Ads, LeadGen furnace repair) · Yaphank** — Oil burner tune-up price; "we do not work with oil." ❌ Service not offered.
+- **12-02 14:12 · 5s · All Season Call Extension (Google Ads, MiniSplit) · Salt Lake number** — No conversation. ❌ No contact.
+- **12-02 16:19 · 40s · All Season Call Extension (Google Ads, LeadGen residential hvac) · Hicksville** — Wants to buy a gas furnace model from a store. ❌ Not a lead (retail).
+- **12-03 09:40 · 75s · All Season Call Extension (Google Ads, LeadGen furnace repair) · Brentwood** — Hard to follow; asks what the company is, gets the $195 first-half-hour rate, no booking. ⏳ Weak inquiry (counted by Google).
+- **12-04 08:03 · 173s · All Season Call Extension (Google Ads, MiniSplit) · NYC number, Farmingdale referral** — Never used us; boiler tune-and-vac price; $195 + $240/h is "a little high", will wait for her usual company in January. ⏳ Real NEW lead, lost on price (counted). Search term: 'with pride air conditioning & heating inc farmingdale reviews'.
+- **12-07 12:43 · 15.5 min · Paid Search (gclid, ductless Mitsubishi page, MiniSplit) · West Babylon (Ralph Gaston)** — Mitsubishi ductless for a 530 sq ft basement under renovation; Mike explains the sheetrock step, offers a free site visit within the hour; caller will call back after talking to his wife. ⏳ Real NEW lead, open (counted as Phone Call import).
+
+Tally 12-01 → 12-07: 2 real new (1 open, 1 lost on price) + 1 weak inquiry, 0 wrong company, 4 not leads. PPC $250.47 → $125.24 per real new lead.

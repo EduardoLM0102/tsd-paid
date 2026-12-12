@@ -27,3 +27,13 @@ Ad account `10086442468052740` ("Hawkins Siding Ads"). Newest entry at the botto
 
 - 7-day (11-17..11-23): N/A, $0. Ad account 10086442468052740 still "not found or no access" on 11-24 (same since 11-03); last confirmed 10-26 = all 9 campaigns PAUSED since 08-20 at the client's request. Client terminated 11-02 (end ~12-02), no Meta proposal.
 - KPI - Meta record 015c7245 ($0 / 0 / Unclear). Checklist left unticked. Task completed as N/A: https://app.agencytitan.com/tasks/instance/aac3e80f-4688-4b8f-a014-899e0609cf15
+
+## 2026-11-30 — AT tasks (Gui, via Claude)
+
+- 7-day (11-23..11-29): N/A. Re-checked 11-30 with the Meta MCP: ad account 10086442468052740 still "not found or no access" (same since 11-03). Google Ads access is gone too (MCC link INACTIVE, see google-ads-log.md). Client terminated 11-02, no Meta proposal.
+- KPI - Meta row ae166c98 (date + Unclear, metrics blank = no data). Checklist unticked. Completed as N/A: https://app.agencytitan.com/tasks/instance/f9757009-35d1-4587-b85f-6efe7c91c468
+
+## 2026-12-03 — AT tasks (Gui, via Claude)
+
+- 30-day (11-03..12-02): N/A. Re-checked 12-03 with the Meta MCP: 10086442468052740 still "not found or no access" (since 11-03) and absent from the accessible account list. Meta dark since 08-20 anyway. Client terminated 11-02; recurring tasks should stop (offboarding).
+- KPI - Meta: no 30-day keys added (11-30 row ae166c98 left as is). Checklist unticked. Completed as N/A: https://app.agencytitan.com/tasks/instance/9a7d5de5-1ee9-48c3-9d68-966524a83cfb

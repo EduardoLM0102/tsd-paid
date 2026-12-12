@@ -63,3 +63,14 @@ Read-only; nothing changed. 30-Day Meta task completed (notes in task fields). K
 - **Staged:** heating-season video (open since 11-03); one more full fence week before any frequency/budget ask (Edu); Edu to decide on the $0 TSD_04.24 + 2022 giveaway campaigns. Revisit 2026-12-01.
 
 Task: [30d Meta](https://app.agencytitan.com/tasks/instance/da4d9dfa-5703-406a-b514-32fb0bd472df)
+
+## 2026-12-07 — AT tasks (Gui, via Claude)
+
+Read-only; nothing changed. 7-Day Meta task completed, KPI - Meta row 4285a547 (cost_per_result = CPM, same convention).
+
+- **7d (11-30..12-06):** ARL awareness only (1-mile Longview fence, $5/d): $34.81, 6,923 impr, reach 3,160, freq 2.19, CPM $5.03, CTR 0.39%, 180 recallers ($0.19), 0 leads (prior $34.67 / reach 3,036 / freq 2.14 / CPM $5.35 / 150).
+- Ads: TrustedPlumbing $13.17 / 90, NewSystem $10.09 / 60, HVACAwareness $7.50 / 50 (CTR 0.68%), ComfortOurPromise $4.05 / 30 (CTR 0.62%); ad freq 1.59-1.81, no fatigue. PL-named videos 59% of spend.
+- Third full fence week still under 3x (2.19x); 3x needs ~$6.60/d (11-27 estimate) = client written OK. Activity log since 11-26: billing only.
+- **Staged:** frequency ask via AM (Edu's call), heating-season video, Edu to decide on the $0 TSD_04.24 + 2022 giveaway campaigns. Revisit 2026-12-14.
+
+Task: [7d Meta](https://app.agencytitan.com/tasks/instance/6c6a9afb-09e5-4ead-9d81-bf55ab2b5140)

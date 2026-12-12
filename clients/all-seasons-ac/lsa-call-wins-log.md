@@ -93,3 +93,39 @@ Scope: Google Local Services Ads leads only. These calls don't go through CallRa
 | ❌ Not serviced | 1 | oil thermostat (11-11, charged) |
 
 **Flag for Edu:** $177 for 4 charged leads, 0 new booked. Rate the 11-11 oil lead as bad. Three paid message leads sit unanswered for 2-5 days.
+
+## 2026-11-08 → 11-29 (Nov review pass 2026-11-30, 19 leads, 9 charged, 12 recordings)
+
+Full lead-by-lead table in `strategy-review-nov-2026.md`. Transcribed locally (small.en); card details spoken on the 11-10 call are not repeated here.
+- **11-09 · MESSAGE · ACTIVE, charged** — Port Jefferson boiler replacement quote; office called back 11-09 and 11-18. ⏳ New.
+- **11-10 08:16 · PHONE_CALL 5m · ACTIVE, charged** — Farmingdale first-time customer, one system dead after National Grid gas work; booked 2-6 pm same day. ✅ New, booked.
+- **11-14 / 11-16 / 11-18 · MESSAGE · NEW, charged** — gas furnace no flame / boiler cycling / insurance-job wiring fault. ⏳ New, no reply recorded.
+- **11-19 17:31 · 26s · not charged** — after-hours IVR, no message. ⚠️
+- **11-23 x2, 11-24 16:30 · not charged** — 2 job seekers + Lincoln Tech placement office. ❌
+- **11-24 10:18 · 12s · not charged** — greeting only. ⚠️
+- **11-24 15:03 · 5m · not charged** — Tamika, existing maintenance-contract customer, pre-winter check booked Dec 11 8-12. ✅ Existing.
+- **11-25 · MESSAGE · NEW, charged** — Benihana Manhasset (via contractor), vent fell from the ceiling, text/email only. ⏳ New, no reply recorded.
+- **11-26 / 11-27 08:07 · not charged** — Thanksgiving closed message. ⚠️
+- **11-26 12:37 · MESSAGE · CONSUMER_DECLINED, charged** — Bay Shore boiler replacement this week. ⏳ New (consumer withdrew).
+- **11-27 10:04 · call 5s + MESSAGE · ACTIVE, not charged** — Nest C-wire run on a boiler. ⏳ New, no reply recorded.
+
+Tally 11-08 → 11-29: 10 real (8 new, 2 existing), 2 oil-only (11-11, 11-13), 3 hiring, 4 no contact. $451.34 → $45 per real lead, $50 per charged. All 9 charged leads already show lead_feedback_submitted.
+
+## 2026-11-30 → 12-07 (Nov review final pass 2026-12-08, 17 leads, 12 charged, 14 recordings)
+
+Full lead-by-lead table in `strategy-review-nov-2026.md`. Transcribed locally (small.en).
+- **11-30 09:16 · 4m43 · not charged** — Stack Electronics, existing commercial customer, thermostat sensor in one zone failing, service call put in. ✅ Existing.
+- **11-30 10:09 / 11-30 11:07 msg / 11-30 15:29 / 12-02 15:49 / 12-04 11:29** — oil burner, oil tank, oil hot water, oil tank caps, oil heat (4 of 5 charged). ❌ Oil.
+- **11-30 14:19 · MESSAGE · NEW, charged** — competing quote for a Burnham X-2 boiler install. ⏳ New, no reply recorded.
+- **11-30 15:10 · 2m55 · charged** — landlord asking about the Nov 18 no-heat visit at his rental. ✅ Existing (follow-up, not pipeline).
+- **12-01 09:15 · MESSAGE · NEW, charged** — no heat, pilot won't hold, small leak. ⏳ New, no reply recorded.
+- **12-01 10:07 · 4m32 · charged** — Syosset dehumidifier install, survey booked Dec 3 10-12. ✅ New, booked.
+- **12-03 10:17 / 12-04 09:45 / 12-04 13:22 · not charged** — selling a rooftop unit, ADP sales, wanted King Quality. ❌
+- **12-03 11:31 · 15m · charged** — Mavis Discount Tire Baldwin, 12.5-ton gas rooftop down, service set up with card on file. ✅ New, commercial.
+- **12-03 11:38 · 59s · charged** — Bellmore new water heater, free estimate, callback promised. ⏳ New (callback unverified).
+- **12-07 10:53 · 1m20 · charged** — West Islip gas furnace service, heard $195 + $240/h, will call back. ⏳ New.
+- **12-07 11:36 · 3m10 · charged** — commercial fire alarm tie-in to HVAC shutdown, not offered. ❌
+
+Tally 11-30 → 12-07: 8 real (6 new incl. 2 booked, 2 existing), 6 oil, 1 fire alarm, 3 vendor/wrong company. $1,345.19 → ~$112 per charged lead, $168 per real lead.
+
+**Flag for Edu:** charged oil leads are back (5 of 12 charged): oil is a big share of winter LSA demand here, check the LSA service settings for anything oil-adjacent. Still unrated in the API: 12-04 11:29 oil and 12-07 11:36 fire alarm (rate bad) + 12-07 10:53 furnace (real), fu-161; the other charged leads already show lead_feedback_submitted. LSA billed ~$152/d Dec 1-7 vs the $64/d budget.

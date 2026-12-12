@@ -80,3 +80,25 @@ Read-only, nothing changed in Meta.
 **Staged, not applied:** ask AM how the 20 form leads since 11-10 turned out; lead campaign to CBO + same-day broken glass DCT ad set rebuilt without the Willis pin; awareness → ARL no cap 3x+/wk with the Oct 13 videos inside the Growth Engine build (1496977c, fu-196, approval fu-187); backup static for the control.
 
 Task (completed): [30-Day Meta](https://app.agencytitan.com/tasks/instance/5082fc65-b15f-40b5-9242-75ed0e0a12da). 30-day keys added to KPI - Meta 8ee752bb (hook 14.8, retention 6.9, reach 28,259, freq 3.33, no ARL).
+
+## 2026-11-30 — AT tasks (Gui, via Claude)
+
+Read-only, nothing changed in Meta.
+
+**7d 11-23..11-29 vs 11-16..11-22:** $288.16 / 13 leads / $22.17 per lead on all spend, CPM $11.40, CTR 0.52%, reach 12,939, freq 1.95 (prior $278.00 / 8 / $34.75). Lead ad set Richlandtx_Broad_18.65_M.F: $217.93 / 13 / **$16.76 CPL** (best week since the 11-10 re-enable; prior $207.81 / 8 / $25.98), CTR 1.76%, freq 1.85, only ad GlassReplace_Image_callform_FO. Awareness TX_Broad_Homeowners_18.65_M.F (REACH, cap 3/7d): $70.23, reach 9,408, freq 2.04, CPM $3.66; V3 80% of spend. Activity log since 11-23: empty. **Nov 1-29:** lead $672.15 / 29 leads ($23.18) + awareness $291.67 = $963.82.
+
+**Staged, not applied:** keep lead ad set, add a backup static for the control; lead campaign to CBO + same-day broken glass DCT ad set without the Willis pin; awareness → ARL no cap 3x+/wk inside the Growth Engine build (waits on AM answers + video OK); ask AM how the 29 November form leads turned out.
+
+Task (completed): [7-Day Meta](https://app.agencytitan.com/tasks/instance/1b4cd262-8ea7-4f30-9fe4-a6dda902c745). KPI - Meta 2f2aa7dd.
+
+## 2026-12-07 — AT tasks (Gui, via Claude)
+
+Read-only, nothing changed in Meta by this pass.
+
+**7d 11-30..12-06 vs 11-23..11-29:** $431.07 / 13 leads / $33.16 per lead on all spend, CPM $7.63, CTR 0.39%, reach 29,257, freq 1.93 (prior $288.16 / 13 / $22.17). Lead ad set Richlandtx_Broad_18.65_M.F: $204.08 / 13 / **$15.70 CPL** (prior $16.76), CTR 1.75%, freq 1.81, control only.
+**KELLER BUILD LIVE 12-02 (Edu, Power Editor, 'Jonathan Bannister' actor):** old awareness ad set TX_Broad_Homeowners PAUSED; awareness CBO TSD_02.26_TOF_AWARENESS_CBO_Creatives budget $10 → $44/d; new ad set TSD_12.02_Keller-76248_18.65_M.F_Cap4 (120255001921160721: ZIP 76248, Reach, cap 4/7d, feeds/stories/reels only), 4 image ads V1-V4 (V4 paused, never ran). = Option B Meta line (~$1,327/mo); no YouTube/TikTok/OTT in the Google account. 12-02..12-06: $202.98, reach 23,218 of the 30,043 fence, freq 1.90 in ~4.5 days, CPM $4.61. **12-07 (Edu's login via MCP):** Keller V3 PAUSED; Willis TX pin REMOVED from the lead ad set (ads re-reviewed, control Active).
+**Dec 1-6 Meta:** $387.75 (leads $170.20 / 10, awareness $217.55).
+
+**Staged, not applied:** video-first per plan once Lee approves the Oct 13 videos; backup static for the control; lead campaign to CBO + same-day broken glass DCT (Willis blocker gone); ask AM how form leads turned out. Doctrine note only: Keller = Reach + cap 4/7d per plan, not ARL no-cap.
+
+Task (completed): [7-Day Meta](https://app.agencytitan.com/tasks/instance/f4268760-b4b4-428d-aeb0-adac34a245b5). KPI - Meta 791981aa (Health Good).

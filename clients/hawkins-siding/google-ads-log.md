@@ -708,3 +708,16 @@ Read-only, nothing changed in the account. 4 AT tasks completed (7-Day Google, 1
 - **Staged, not applied:** NB phrase negs how much / price / cost / cheapest / mobile home / shingles / 8 inch / t111 / mastic / dutch lap / log home / pvc / wood grain / newtechwood / waco / ideal siding (11-16 list still not applied, $175.89 research terms in 14d); remove window/door sitelinks. Nothing else before the end.
 - **LSA (21211420266, not migrated) 7-day:** $769.77, 7 charged (5 calls, 2 msgs), $109.97 CPL (prev $1,212.24 / 9 / $134.69), +3 uncharged calls. Spend on 3 of 7 days. Top impr 99.4%, 30.8% of $357.14/d = Underspending (lead-limited). All 7 charged ACTIVE/unmarked, 0 credited; shortest charged call 51s 11-21 10:42 (not checked). 11-19 message lead got its first reply ~25h later (11-20 10:20). 30d $3,608.02 / 37 leads / 27 charged / 1 credited / $133.63. Rating = fu-161 (11-05 DIY call still to rate). KPI - LSA record e620542d. Task https://app.agencytitan.com/tasks/instance/1f437e2a-e3da-4938-a41c-99db69c01710
 - **Meta:** see meta-ads-log.md.
+
+## 2026-11-30 — AT tasks (Gui, via Claude)
+
+Read-only. 2 AT tasks completed as N/A (7-Day Google, 7-Day LSA; Meta in meta-ads-log.md): **TSD no longer has access.**
+- **Confirmed 11-30:** the TSD MCC link to Google Ads 2198608170 is INACTIVE; every query (PPC and LSA) returns USER_PERMISSION_DENIED. The client removed TSD's access (terminated 11-02, end ~12-02). No data for 11-23..11-29; campaigns may still run under the client's control.
+- Last data TSD saw = 11-24 entry (PPC $635.07 / 9 PMax forms; NB $467.15 / 0; LSA $769.77 / 7 charged). 11-24 staged items (NB research negs, window/door sitelinks) can no longer be applied. The 11-05 DIY LSA lead to rate (fu-161) is now out of reach.
+- KPI - Google Search row 51dbf550 (date + Unclear + note, metrics left blank = no data, not $0). KPI - LSA row e5b1e359 (date only, blank). LSA checklist ticked (required for completion).
+- Tasks: https://app.agencytitan.com/tasks/instance/abb3aca8-41b4-4a88-9bbd-c488aba45e03 , https://app.agencytitan.com/tasks/instance/a28f3833-b4d7-4284-b282-dce52777b4f8
+
+## 2026-12-03 — AT tasks (Gui, via Claude)
+
+Read-only. 2 AT 30-Day tasks completed as N/A (Google, LSA; Meta in meta-ads-log.md): **TSD still has no access.** Re-confirmed 12-03: MCC link to 2198608170 INACTIVE (PPC + LSA). Client terminated 11-02, notice ended ~12-02. Notes say the recurring Hawkins tasks should be switched off (offboarding, AM/Edu). Last data TSD saw = 11-24 entry; last 30-day LSA read (10-25..11-23) $3,608.02 / 37 leads / 27 charged / 1 credited / $133.63. KPI: no new rows and no 30-day keys added (11-30 rows 51dbf550 / e5b1e359 left blank, no fake numbers).
+- Tasks: https://app.agencytitan.com/tasks/instance/46f764bd-31de-4827-a08d-592f9277fbbd (30-Day Google), https://app.agencytitan.com/tasks/instance/d8f36e54-11ca-4ed8-b5fc-3cc4beac32b3 (30-Day LSA, completed without ticking checklists: nothing reviewable)

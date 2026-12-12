@@ -1721,3 +1721,53 @@ Read-only, nothing changed. 30 days 10-28..11-26 vs 09-28..10-27, + last 7 days 
 KPI rows updated (30-day keys added, weekly keys untouched): LSA 5b0e5ae1 (true CPL 60.43, credits 60.18, filed 6, credited 1, booking rate left empty). 30-Day Google has no KPI keys. Tasks completed:
 https://app.agencytitan.com/tasks/instance/370b152d-399c-44f7-9727-2edb758c7997 (30-day Google),
 https://app.agencytitan.com/tasks/instance/f912edb8-bd20-4558-9c5c-84f1ac871a29 (30-day LSA).
+
+## 2026-11-30 — AT tasks (Gui, via Claude)
+
+Read-only, nothing changed. Week 11-23..11-29 vs 11-16..11-22 (11-26 Thanksgiving, 11-27 Black Friday) + 14 days 11-16..11-29 vs 11-02..11-15. Calls checked with CallRail's own transcripts (WR acct 537241053; Call Extension PPC matched to call_view by timestamp, website calls by utm_campaign); pull kept in session scratch only (PII). See 11-24 / 11-27 entries for prior weeks.
+
+**7-day Google (PPC only, '[LSA]' PPL 24425981973 excluded):** $2,947.31 / 172 clk / 40 conv / $73.68, CPC $17.14, CVR 23.26% (prior $3,277.34 / 42 / $78.03). 40 = 17 Calls from ads + 12 Phone Call + 11 forms (taps secondary).
+- Branded $60: $199.58 / 15 / $13.31, IS 97%, ~$29/d. Transcribed: 4 new-customer requests (~$50 each), 4 existing customers with new work, 2 existing scheduling calls, rest wrong number / commercial question / no conversation.
+- NB $405 / tCPA $110: $2,747.73 / 25 / $109.91, CPC $21.47, IS 26%, budget-lost 47%, rank-lost 28%. Ad groups: General $1,055.31 / 9, Emergency $769.36 / 8, Panel $409.69 / 4, EV $379.70 / 3 (first conv in 3 wks), Generator $127.63 / 1 (was $684.52 / 10), Surge $6.04. 21 NB calls transcribed: 13 real (2 generator, 1 Stillwater panel-for-inspection, outages/surges, fixtures, chandelier, stove...), not leads: job seeker x2, hotel EV charger (commercial), Tesla dealership wrong number (search 'tulsa tesla' $41.84), 2 no conversation. **Real CPL ~$131 incl. 8 unverified forms, ~$211 calls only** (stop rule $200; 11-24 ~$191, 11-27 ~$186 same method).
+- Waste: freedom electric sapulpa $70.91 (1 conv, maybe the Stillwater caller), generac supercenter $27.64, prism $9.60; 'electrician' EXACT $195.21 / 3 clk / 0; 'electrical repair' QS3 $166.22 / 1; '$99 electrician special' $41.61; 'how to fix a buzzing outlet' $22.89.
+- change_event: only Edu 11-24 (3 brand-variant negs). Competitor negs from 11-24 still not added (NB negative list checked: none of them present; 'tesla tulsa' PHRASE exists but doesn't block 'tulsa tesla').
+- Nov 1-29 Google: PPC $12,710.98 (Branded $1,123.05, NB $10,646.12, PMax $941.81) + LSA $13,760.69 (old $2,155.18 + PPL $11,605.51) = $26,471.67.
+- 11-27 a caller reached the answering service, which wasn't sure the office was open (ads/site say 24/7) → AM.
+- Staged: hold NB; competitor PHRASE negs (freedom, vision, hughes, c b, kc, hummingbird, skyline, prism electric, okgen, generac supercenter) + tulsa tesla + how to fix; 'electrical repair' pause/CPC ceiling; 'electrician' EXACT CPC ceiling; EV RSA 826560998582 (POOR) pause/rewrite.
+
+**14-day (11-16..11-29):** PPC $6,224.65 / 82 / $75.91 (prior $6,242.73 incl. PMax $779.87). NB $5,751.38 / 47 / $122.37 (General $2,188.19 / 15, Emergency $1,282.24 / 10, Generator $812.15 / 11, EV $746.85 / 3, Panel $708.49 / 8). High CPC: tulsa electrician $66.83, residential ev charger near me $66.05, electrician EXACT $65.07, electrician near me $57.89. EV RSA POOR (CTR 3.70% vs 6.52% sibling, 0 conv); Panel B + General AVERAGE. EV page 2 conv / 66 clicks (weakest LP). Geo: all Search spend in targeted locations; the $4,067.64 'outside' is LSA PPL. No audiences. 72 open auto recs (63 keyword adds), none applied. Staged: 'tesla charger installation' BROAD → PHRASE, observation audiences on NB, RSA headline refresh (Panel B, General).
+
+**LSA (context, no task today):** PPL $3,341.83 / 52 conv / $64.27 (prior $4,266.02 / 70 / $60.94). Leads from 11-18 still unrated (fu-161).
+
+KPI row 2026-11-30: Google 20f3242c (lead_quality Mixed). Tasks completed:
+https://app.agencytitan.com/tasks/instance/110b2340-e471-4a8f-84e1-e31e72b280b9 (7-day Google),
+https://app.agencytitan.com/tasks/instance/72c2c101-2f22-4a26-843a-7724e8a0fd5a (14-day Google).
+
+
+## 2026-11-30 — Review twin e2239252 notes copied + alignment df7c0bbf "Update 11-30" (Gui via Claude)
+
+**Review twin:** f911c525 is the real Oct/Nov review (cycle 10-16..11-14, call held, task complete 11-18 19:31 UTC, row 4253be44 on the client). e2239252 (cycle 10-18..11-16, call 11-18, auto-created 10-27, Performance Reporting on Gui, notes were EMPTY) is the duplicate. Copied the f911c525 `additional_paid_ads_notes` into e2239252 verbatim (trailing empty list dropped) with one prefix line: KPI row 4253be44 is on the client, notes copied from f911c525. No second row. Stage NOT completed: Edu submits, or Angela closes the duplicate. AT also created the next review d167c796 (11-27, Schedule & Intake, AM).
+
+**Alignment df7c0bbf, Update 11-30** (read-only; the AT alignment process has NO notes field, only the checklist, whose per-item notes the API can't read, so the update lives here). Checklist untouched, stage in_progress.
+- Aligned: Nov 1-29 Google $26,469.11 = Search/PMax $12,708.42 (NB $10,646.12, Branded $1,120.49, PMax $941.81 to 11-10) + LSA $13,760.69 (old $2,155.18 + '[LSA]' PPL $11,605.51) vs the Push plan ~$26.9k/mo: on plan. Enabled = Branded $60 (Target IS) + NB $405 (tCPA $110) + '[LSA]' PPL ($1,714.29/d API, not limiting). Copy: the 2 "no extra fee" lines were swapped 11-20; today no enabled RSA mentions fees (all 9 checked). Geo + tracking unchanged. Only change since 11-20: Edu 11-24, 3 brand-variant PHRASE negs.
+- Still open, AM: client budget record still "$17,500 June - All Platforms" (update to the Push plan, ~$26.9k/mo Google incl. LSA); the 24/7 promise vs the answering service not sure the office was open on 11-27 (ads + site say 24/7).
+- Still open, Paid (Edu): NB real CPL ~$211 calls-only / ~$131 incl. forms vs the $200 stop rule; competitor PHRASE negs from 11-24 still unapplied; EV RSA POOR.
+
+## 2026-12-07 — AT tasks (Gui, via Claude)
+
+Read-only, nothing changed. Week 11-30..12-06 vs 11-23..11-29 (prior week = Thanksgiving + Black Friday). Calls checked with CallRail's own transcripts (WR acct 537241053; Call Extension PPC + 'Tulsa LSA' tracker matched to call_view / LSA leads by timestamp, website calls by utm_campaign); pull kept in session scratch only (PII). See 11-30 entry for the prior week.
+
+**7-day Google (PPC only, '[LSA]' PPL 24425981973 excluded):** $2,784.49 / 179 clk / 26 conv / $107.10, CPC $15.56, CVR 14.53% (prior $2,946.40 / 41 / $71.86). 26 = 16 Calls from ads + 6 Phone Call + 4 forms.
+- Branded $60: $192.25 / 12 / $16.02, IS 92%, ~$27/d. Transcribed: 3 new-customer requests (2 booked, ~$64 each), 1 existing customer with new work (booked), 5 existing admin calls, 3 no conversation.
+- NB $405 / tCPA $110: $2,592.24 / 14 / $185.16, CPC $19.49, IS 29%, budget-lost 40%, rank-lost 32%, ~$370/d. Ad groups: General $1,291.98 / 9, Panel $325.48 / 0, Emergency $377.85 / 3, Generator $301.93 / 0, EV $285.72 / 2, Surge $9.28. 16 NB calls transcribed: 8 real, 3 booked new + 1 placeholder; not leads: Lexus car windows, job seeker x2, PSO neighborhood outage, wrong number, 3 no conversation. **Real CPL ~$324 calls only / ~$259 incl. 2 forms = first week over the $200 stop rule** (11-30 ~$211 / ~$131).
+- Waste: competitor names $160.18 (cec electrical $68.77, firefly electricians $26.25, morley moss $23.33, warden generators $21.07, jaco electric $16.20, oesco $4.56); Generac navigational $207.97 / 0; 'claremore electricians' $127.61 ONE click via 'electrical panel box for home' BROAD ($291.93 / 0 conv); 'electrical repair' QS3 $255.83 / 1.
+- change_event: Edu 12-01 05:52 UTC 5 NB negs (generac supercenter, dealership, how to fix, $99 PHRASE + tulsa tesla EXACT). 11-30 competitor list still not added (none of those names spent this week). EV RSA 826560998582 now AVERAGE.
+- Nov final Google $27,913.09 = PPC $13,011.77 + LSA $14,901.32. Dec 1-6 $6,043.62 (PPC $2,482.79 + LSA $3,560.83) → ~$31.2k pace vs ~$26.9k Push plan, LSA-driven (~$594/d vs ~$497/d Nov).
+- 12-05 Saturday callers quoted $199 after-hours dispatch vs $49 weekdays; OKC PPC caller declined on price (AM context).
+- Staged: Edu decision on the 11-17 stop rule (NB → $320/d or hold 1 wk); NB PHRASE negs (list above + 11-30 list); 'electrical panel box for home' BROAD → PHRASE/pause; Generac navigational neg (Edu); 'electrical repair' pause/CPC ceiling.
+
+**7-day LSA ('[LSA]' PPL 24425981973):** $4,701.46 / 69 charged (58 calls, 11 msg) / $68.14 (prior $3,341.83 / 52 / $64.27); 88 leads incl. 19 uncharged; impr 4,225 (prior 3,073); 39% of the $1,714.29/d API budget (demand-limited). 1 credit PENDING (12-01 10:24). Statuses not maintained; TSD rates under fu-161. Charged calls that look like non-leads (for the fu-161 rating): commercial 12-01 10:23, 12-02 15:55, 12-02 16:10, 12-04 09:41; Christmas-light hanging 12-01 14:01; Generac service 12-02 14:27; existing customer cancelling 12-02 10:52; voicemail-only 11-30 12:27, 12-04 16:40.
+
+KPI rows 2026-12-07: Google 75f52040 (Mixed), LSA 0f05226a. Tasks completed:
+https://app.agencytitan.com/tasks/instance/c63942a9-3089-4054-86fb-e195c93022cf (7-day Google),
+https://app.agencytitan.com/tasks/instance/5726f9d8-5701-4302-93ab-3c8f80b71227 (7-day LSA).

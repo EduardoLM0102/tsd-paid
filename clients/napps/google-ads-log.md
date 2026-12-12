@@ -1003,3 +1003,30 @@ Read-only on all accounts; everything below is staged. 30-Day Google + 30-Day LS
 
 Revisit 2026-11-30 (7-day): Heating spend vs $65, any NB call/form, Tyler answer; LSA HVAC share + NEW messages.
 Tasks: [30d Google](https://app.agencytitan.com/tasks/instance/ce1117c4-8b80-4cd6-bafa-e376e797a9b8) · [30d LSA](https://app.agencytitan.com/tasks/instance/faa9ae1f-712b-49fd-a2de-937c18aa8fa7). Meta in meta-ads-log.md.
+
+
+## 2026-11-30 — Post-Review alignment 73c502b8 "Update 11-30" + Edu's 11-30 changes found (Gui via Claude)
+
+Read-only. The AT alignment process has NO notes field (checklist only; per-item notes not readable/writable via API), so the update lives here. Checklist untouched, stage in_progress.
+**Unlogged change found (change_event, eduardo@ 2026-11-30 06:19 UTC):** NB Heating budget $65 to **$45**; Tyler (1026855) bid modifier 0.5 now ALSO on NB Plumbing (Heating has had it since 11-17); Furnace Repair: 3 keywords paused, PHRASE 'hvac repair' + 'heating and air repair' added; 13 PHRASE negatives on Heating (error code, error codes, pilot light, thermostat, fireplace, tankless, hot water, how much, cost, won t, wont, not working). Edu to log/confirm intent. Budgets now Heating $45 / Plumbing $35 / Branded $60 = 56/44 HVAC/plumbing by NB budget (was 65/35).
+- Presented (review 0de4a6cc, row cadd5d83): keep settings, ~$5,300/mo (Google ~$3,200, LSA ~$2,000, Meta ~$150), 65/35 HVAC/plumbing, Tyler -50% on Heating.
+- Live Nov 1-29: Google PPC $2,560.97 (Heating $1,571.39, Plumbing $865.21, Branded $124.37) + LSA 9239407401 $2,087.99 + Meta $145.45 = **$4,794.41** (~$4,960 per 30 days): slightly under $5,300 (Google under, LSA on). November NB split 64/36 = aligned to 65/35; from today's budgets it shifts to 56/44.
+- Open, AM: client budget record still $53,000 (11-19..12-22; presented $5,300); offer $89 (current_specials) vs $79 (Hector's winter statics) for December; Tyler pages or exclude (11-17 AM note 49583709 went back to Edu 11-20, may need re-sending).
+- Open, Paid: confirm the 56/44 split is intended (vs 65/35 until the client says otherwise); LSA 94% plumbing leads vs the 65% HVAC split, check HVAC job types/profile (TSD); GHL Form Fill primary 0 since 08-25 + 'TSD - Lead form' not in goals (tracking task); no offer in ads until $89/$79 is settled.
+
+## 2026-12-07 — AT tasks (Gui, via Claude)
+
+Read-only on all accounts; everything below is staged. 7-Day Google completed, full note in the task + KPI - Google Search row caf64c90 (Poor). Scripts in the run scratchpad r1207: `npma_np_extra_1207.py`, `npma_np_extra2_1207.py`. CallRail checked (agency key worked).
+
+**Changes since 11-30 entry (change_event, all Edu via API):** 12-02 06:12 UTC NEW campaign `TSD_12.02_Search_Nonbranded_Heating_Tyler` 24586506134 ($15/d, Max Clicks $25 cap, Tyler 1026855 only, ad group 'Furnace Repair - Tyler' with 8 heating kws, 71 PHRASE negatives, RSA to the new /furnace-heating-repair-in-tyler/ page, call asset); Tyler EXCLUDED on NB Heating (was 0.5); NB Heating $45 to $30; NB Plumbing: new 'Plumber' ad group (6 kws, RSA to /plumber-in-longview/), 'plumber near me' + 'plumbing repair near me' EXACT paused in Emergency Plumber. Budgets now Branded $60 / Heating $30 / Tyler Heating $15 / Plumbing $35 (HVAC $45 vs plumbing $35 = 56/44). All ads approved.
+
+**7-day Google (11-30..12-06 vs 11-23..11-29, prior week = Thanksgiving/Black Friday):** $528.24 / 32 clk / 0 primary conv / CPC $16.51 / Search IS 29.68% (prior $609.14 / 33 / 0). Dec 1-6 PPC $480.41.
+- NB Plumbing $283.30 / 17 (budget-lost 36%), NB Heating $201.61 / 9 (rank-lost 59%), Branded $43.33 / 6 (IS 96%), Tyler Heating $0 / 71 impr / 0 clk (IS 10% → 59% by 12-06). NB spend split 42/58 HVAC/plumbing.
+- 'heating and air repair' PHRASE = 88% of Heating spend ($177.75 / 8); 'plumber longview' PHRASE $168.78 / 11 / 0.
+- 3 ad calls all <60s, 3 secondary taps. CallRail Google Ads source (7073), 5 calls: 11-30 126s existing customer, new unit not heating, ticket booked (= the week's only real lead); 12-01 45s asked for Alford & Pace (wrong company, matches the 'alford and pace air conditioning' click 12-01); 12-04 21s + 12-05 two ~48s calls from one Garland caller = unintelligible, not leads.
+- **Staged:** PHRASE 'alford and pace' on NB Heating + Tyler (existing 'alford pace' doesn't block it); 'c woods' ($29.08 / 2 on Plumbing, verify competitor) on Plumbing; hold, read the Tyler campaign after a full week; Edu confirm the split intent (42/58 vs client 65/35); tracking (GHL Form Fill 0 since 08-25, page calls on 7073 not Google conv) still open.
+
+**LSA 9239407401 (context, no task today):** $658.76 / 9 charged (6 calls, 3 msgs) = $73.20 (prior $478.35 / 7); 8 plumbing + 1 bath remodel, 0 HVAC; top 94.5%. Lead statuses not maintained; TSD will rate/mark under fu-161.
+
+Revisit 2026-12-14: Tyler campaign first full week, split, any new-customer PPC call.
+Task: [7d Google](https://app.agencytitan.com/tasks/instance/39ab673e-e661-4835-a98a-0c11fc67971c). Meta in meta-ads-log.md.

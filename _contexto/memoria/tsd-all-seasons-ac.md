@@ -8,6 +8,8 @@ metadata:
   modified: 2026-10-09T15:21:26.379Z
 ---
 
+⚑ 11-30 Nov Review 0e1041fe (cycle 11-08..12-07, call 12-09): PROVISIONAL row 4b1a6665 (1,194.90 / 17 = 10 new + 7 existing / $70.29 / rec 2500) + notes, NOT submitted, refresh 12-08; ⚠ twin review 233f0783 (same cycle, stage on user b86625af) → close one in UI; LSA 9 charged all already rated in API.
+⚑ 11-30 7-Day (Gui): Thanksgiving wk PPC $169.69, 0 real leads (counted call = wrong company), office closed 11-26/27; Edu 11-27 (unlogged until now): 33 competitor phrase negs + Branded ceiling $5→$7 (IS 79%); Nov all-platform $2,038.71 thru 11-29 (under $2,500 cap); staged: pause PPC on closed days 12-25/01-01, 11-24 items still open ('gas and heating services', 'climate pros' on Branded, POOR ad 611533525603); Meta $0 N/A; KPI 36878e27 / 8f19343c.
 All Seasons AC — HVAC (residential cooling/heating, Mitsubishi/Daikin ductless mini-splits), Long Island NY (Suffolk County, West Babylon, Nassau County). Google Ads customer ID `4467722415`, under MCC Topservdigital `4155514468`. Full running log at `topserv-workspace/clients/all-seasons-ac/google-ads-log.md` (+ `gtm-log.md` for tracking work) — this memory is a pointer/status summary, not a substitute for reading that log.
 
 5 ENABLED campaigns: TSD_Search_LeadGen, TSD_04.29_Search_Nonbranded_Evergreen, TSD_07.01_Lead_Search_MiniSplit-General, TSD_07.01_Lead_PMax_Mitsubishi-Ductless, TSD_07.01_Lead_Search_Mitsubishi-Brand. 18 legacy campaigns PAUSED.

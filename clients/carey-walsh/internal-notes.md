@@ -79,3 +79,8 @@ Cooling (ac repair + ac installation): peaks **Jul 1,860**, Dec–Jan ~190.
 - Search CPC $18–$40: **medium** (Keyword Planner, county-level).
 - Search CPL $125–$275: **low–medium** (CVR assumed, no account history).
 - Meta CPM $12–$20: **low** (national number + "NY runs higher" assumption).
+
+
+## 2026-11-30 — November Review notes (AT e69a2be7, Gui via Claude)
+
+Client Strategy Review "November Review" (cycle 11-02..12-01, call 12-03 13:19 UTC). Re-verified: not under MCC 4155514468 (customer_client list, 120 accounts, no Carey/Walsh/Westchester match) and no Carey & Walsh account among the ~103 Meta ad accounts the connector sees. Still the 11-09 state (Angela on AT b0e7c86b: not doing paid ads, won't share access). Wrote `additional_paid_ads_notes` to Angela (notes only, no KPI row, Climate Experts 288a15df precedent): no TSD paid ads this cycle; the winter plan (3 tiers from $4,000/mo) exists and can be moved to a January start; first step if they want it = Google Ads / LSA / Meta access. Stage NOT completed (Edu submits).

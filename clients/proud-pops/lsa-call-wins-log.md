@@ -61,3 +61,37 @@ Delta: 1 booked, 5 open, 2 not leads. **Full cycle 29 non-declined: 4 booked, 15
 Plus the 3 declined leads outside the count: outside service area (charged), job seeker, hourly-rate question (charged). Charged leads: 19 of 24. The 3 booked jobs came from 3 charged leads; 7 charged leads were not customer requests.
 
 **Flag for Edu.** (1) Google's BOOKED status is unreliable here: of 3 leads marked booked, 1 was a hung-up price shopper and 2 are open bids; the 3 real booked jobs sit as ACTIVE. The team marks leads inconsistently, so Google can't rank the profiles on real outcomes. (2) Dispute candidates for a credit: Oct 29 outside-service-area call (charged) and Oct 18 electrician 39s greeting-only call (charged). (3) Weekend emergency fees ($120 Saturday, $500 Sunday) ended both weekend electrician leads; the Oct 25 Saturday Branded call went to voicemail too. The AM should confirm whether weekend coverage is wanted, because LSA keeps charging for those calls. (4) The automated LSA text sequence ("Still need us? 👀", 16 to 18 messages on one thread) annoyed at least one customer into "stop texting." (5) A realtor was quoted a $299 service call fee with an inspection report while homeowners get the $0 Pop-In; worth confirming the policy with the client so the front desk is consistent. (6) The electrician profile has 0 booked jobs on 4 charged leads this period; the main profile carries LSA. (7) Verified LSA for the review: 13 real opportunities (3 booked, 10 open) of 21 counted, 8 removed.
+
+## 2026-11-30 — November Review pass (cycle 11-06..12-05, data 11-06..11-29), 44 leads
+
+Pulled with pull_lsa.py from all 3 profiles; 22 recordings transcribed locally (faster-whisper small.en, run on Gui's machine), messages read from the LSA thread. 11-06..11-14 leads were already logged above (October cycle); only the new ones are written out here. Removed 11-06..11-14: 11-07 Saturday-fee hang-up, 11-11 spam, 11-11 Christmas lights.
+
+- **Nov 16 08:22 · main message · plumber · NEW, charged** — Toilet and shower backed up in a 1980 duplex. ⏳ Open.
+- **Nov 16 12:53 · main message · plumber · NEW, charged** — Gas water heater pilot issue. ⏳ Open.
+- **Nov 17 07:32 · main message · plumber · NEW, charged** — Remove and replace a standard gas tank water heater. ⏳ Open.
+- **Nov 17 13:46 · main call 153s · hvac · ACTIVE, charged** — Member wants a backflow capped (SAWS told him any plumber can do it and send photos); bad line, office to call him back. ⏳ Existing customer, open.
+- **Nov 17 14:26 · electrician call 53s · ACTIVE, charged** — Property management company asking if they do residential electrical; Proud Pops only works directly with homeowners. ❌ Not served (company policy).
+- **Nov 17 18:26 · HVAC call 5s · ACTIVE, not charged** — No conversation. ❌.
+- **Nov 18 12:45 · HVAC call 33s · ACTIVE, not charged** — Looking for another AC company. ❌ Wrong company.
+- **Nov 18 13:27 · main message · plumber · NEW, charged** — Pressure relief valve install, wants a price. ⏳ Open.
+- **Nov 18 13:56 · main message · plumber · NEW, charged** — Replace a 40-gallon water heater with a 30. ⏳ Open.
+- **Nov 19 08:42 · main call 60s · hvac · ACTIVE, charged** — Virginia verifying today's 8 to 12 appointment. ❌ Admin (existing appointment). Charged: rate under fu-161.
+- **Nov 20 14:00 · main call 359s · plumber · ACTIVE, charged** — Florinda, Hondo: leak under a mobile home, water shut off, needs someone today; schedule full, office checking with techs. ⏳ Open (urgent, capacity).
+- **Nov 21 11:57 · main message · plumber · NEW, charged** — Replace a 40-gallon lowboy water heater, price please. ⏳ Open.
+- **Nov 22 10:44 · electrician message · NEW, charged** — Outside garage light fixture stopped working, quote. ⏳ Open.
+- **Nov 23 09:37 · main message · plumber · NEW, charged** — Leaking water heater, pooling, wants replacement. ⏳ Open.
+- **Nov 23 10:59 · HVAC call 107s · ACTIVE, charged** — Unit installed last week, drain line area feels wet; booked same afternoon 2 to 6 (asks for the courtesy call, "last couple of times nobody called"). ✅ Existing customer, booked.
+- **Nov 23 13:34 · main call 244s · hvac · ACTIVE, not charged** — System installed 2023 by My Favorite Service, filter change and check-up; booked Tue 11-24 8 to 12. ✅ Existing customer, booked.
+- **Nov 23 14:35 · main call 184s · hvac · ACTIVE, not charged** — Member accepts a $303 quote (upper toilet repair), scheduled 11-30. ✅ Existing customer, booked.
+- **Nov 23 17:47 · main message · plumber · NEW, charged** — Replace an electric water heater. ⏳ Open.
+- **Nov 24 09:41 · main message · plumber · NEW, charged** — Water stains on the garage ceiling, wants the cause found. ⏳ Open.
+- **Nov 24 10:06 · main call 245s · plumber · ACTIVE, charged** — Jennifer Rodriguez, Floresville: leak in the shower valve wall, water shut off; schedule full, put on priority cancellation list. ⏳ Open (urgent, capacity).
+- **Nov 24 15:50 · main message · plumber · NEW, charged** — No pressure in shower and kitchen sink. ⏳ Open.
+- **Nov 25 15:08 · main call 73s · hvac · ACTIVE, not charged** — Checking the arrival time of today's appointment. ❌ Admin.
+- **Nov 25 16:14 · main calls 409s + 98s + 139s + 182s (11-30) · plumber · ACTIVE, charged** — Yvette Valdez, Dilley (78017): clog with water through tub/floor/walls, insurance claim, $0 Pop-In then camera ($330, credited to repairs). Visit happened. Two later calls upset: says Mike Munoz agreed nothing to pay, the tech pushed $800 / financing, and on 11-30 she still had no camera report and no callback. ✅ Booked (new job), service complaint passed to the AM.
+- **Nov 27 08:05 · main message · plumber · NEW, charged** — Leak in one or both water heaters, repair or replace. ⏳ Open.
+- **Nov 27 09:26 · main message · plumber · NEW, charged** — Install 3 Toto toilets (2 bidet-style) in San Marcos. ⏳ Open.
+- **Nov 27 11:10 · main message · plumber · NEW, charged** — Clogged toilet. ⏳ Open.
+- **Nov 27 18:29 · main message · plumber · NEW, charged** — Replace tank bolts and gasket on a leaking toilet. ⏳ Open.
+
+**Cycle tally 11-06..11-29 (44 leads, 38 charged):** 4 new booked, 4 existing customers (3 booked, 1 open), 28 open, 8 not leads → **36 counted** (32 new + 4 existing). All 15 message leads since 11-16 have no advertiser reply in the LSA inbox (status NEW). 27 of 34 main-profile leads are plumbing.

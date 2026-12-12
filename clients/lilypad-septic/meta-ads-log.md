@@ -27,3 +27,13 @@ Ad account `123589321338300` ("Cole Leister", business "LilyPad Septic & Portabl
 
 - 7-day (11-17..11-23) and 30-day (10-25..11-23): $0. Still only 2020-2021 pre-TSD campaigns, all PAUSED, 0 impressions. Meta piece never built; client churned 11-18, no build proposed.
 - KPI - Meta record e86579e3 ($0 / 0 / Unclear, 30-day keys empty), one row for both tasks. Both completed as N/A: https://app.agencytitan.com/tasks/instance/b6855a55-732f-4177-b328-d166aac87d67 , https://app.agencytitan.com/tasks/instance/5a14bfa5-40e6-4622-9b61-3236e0c195d3
+
+## 2026-11-30 — AT tasks (Gui, via Claude)
+
+- 7-day (11-23..11-29): $0. Account 123589321338300 still only 18 pre-TSD 2020-2021 campaigns, all PAUSED, 0 impressions. Meta piece never built; client churned 11-18, no build proposed.
+- KPI - Meta row 202daefe ($0 / 0 / Unclear). Completed as N/A: https://app.agencytitan.com/tasks/instance/d5f595aa-0927-4845-beaf-49616b7c477f
+
+## 2026-12-07 — AT tasks (Gui, via Claude)
+
+- 7-day (11-30..12-06): $0. Account 123589321338300 still only 18 pre-TSD 2020-2021 campaigns, all PAUSED, $0 / 0 impressions at account level. Meta piece never built; client churned 11-18, no build proposed.
+- KPI - Meta row cdb3ced6 ($0 / 0 / Unclear). Completed as N/A: https://app.agencytitan.com/tasks/instance/bf7334fa-21c2-49a8-b70d-af507814d4a1

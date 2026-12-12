@@ -109,6 +109,82 @@ Conta 1854100356 nunca tinha sido checada (sem pasta, sem task 7-day no AT, 0 mu
 - [x] **(10-14 aplicado; recheck ~10-21, fu-050) Hawkins:** aprovar PMax $18→$23 / NB $75→$70 + correção da marca (negativa 'hawkins' na NB + Branded em Manual CPC ~$5). fu-044.
 - [ ] **Resto (fu-045):** Lilypad $3/d NB→Branded; Napps (Branded com teto, AC Summer → aquecimento, negativas); C&S negativas 'airlines'/'car' (feito 10-20); Spencer Meta rebuild ARL/CBO.
 
+## Tasks AT — rodada de 2026-12-11 (Zen Air 7-Day Google/Meta/LSA, todas fechadas)
+- [ ] **Zen LSA (12-17):** Pay-per-lead PMax sem lead desde 11-19, 32 impressões na semana. Ler o efeito do tCPA $150 que o Edu pôs em 12-10; se seguir perto de zero, olhar o perfil LSA na UI (status, verificação, reviews, horário). TSD avalia os 2 leads cobrados de 11-16 (fu-161).
+- [ ] **Zen Meta (12-17):** Winter Ready $46.45/lead, CPM subiu pra $95; só ~6 de 18 contatos FB no GHL estão na área. Staged: limitar a "people living in" / cortar ZIPs pros condados core, form com pergunta de ZIP, refresh do criativo se CPM > $80. Conferir no GHL os leads de 12-09/12-10 (0 contatos vs 4 leads Meta). Ritmo Dec ~$6.9k vs $2k aprovado → AM. Now Hiring ainda ativo (confirmar aprovação do cliente).
+- [ ] **Zen Google:** Branded IS 88.9%, o teto de $8 segura (não precisa subir pra $10). Número do anúncio 678-606-8817 vs páginas 678-853-7440 ainda diferente.
+- ⚠ Edu renomeou campanhas pro padrão TSD_ em 12-08: o weekly_kpi.py passou a contar o Branded renomeado como unbranded. Corrigir o split à mão nas próximas rodadas.
+
+## AT 2026-12-10: nenhuma task de rotina (só as mesmas 9 reviews/alinhamentos)
+- [x] **C&S Lennox:** os 6 créditos de 11-18 entraram como CREDITED em 12-08 (353131002 em 12-06). Não precisa mais escalar.
+- [ ] **C&S:** só o 353050671 (11-18, cobrado) continua sem credit state. Olhar na UI do LSA.
+
+## AT 2026-12-09: nenhuma task de rotina (só reviews/alinhamentos)
+- [ ] **Watt's Nov Review d167c796:** ciclo 11-15..12-14, call 12-16 → montar a linha de KPI em 12-15 (não submeter).
+- [ ] **MA Nov Review e7b88ae9:** abre 12-13 (rascunho local já existe). **Napps Nov Review 54fc3f18:** abre 12-21.
+
+## Tasks AT — rodada de 2026-12-08 (Gui; 6 de 6 rotinas completas: All Seasons 4, C&S 1, Spencer 1; detalhe e recs staged no log de cada cliente, entrada 12-08)
+- [ ] **All Seasons (URGENTE, Edu):** LSA gastando ~2.6x o semanal ($1,061 em 12-01..07, $133 por lead cobrado) → deve bater o limite mensal (~$1,950 a $64/dia) por volta de meados de dezembro e apagar. Dez 1-7 = $1,312 de $2,500. Decidir se $64/dia fica.
+- [ ] **All Seasons (Edu):** mudanças de 12-04 não estavam logadas (LeadGen pausada, MiniSplit novo, LSA $64/dia); agora no log. Staged: pausar BROAD 'mini split heating system' + 6 negativas, call asset de volta na MiniSplit, pausa PPC 12-25 e 01-01.
+- [ ] **All Seasons review 0e1041fe:** linha 4b1a6665 final (2,849 / 25 / $114, rec 2900), NÃO submetida. Edu já submeteu a gêmea 233f0783 → fechar uma das duas na UI. Contagem: nosso passe deu 27 vs 25 do Edu (mantido 25), Edu decide.
+- [ ] **All Seasons (call 12-09, Angela):** cliente de Bellmore (aquecedor de água, LSA 12-03) recebeu promessa de retorno; 4 mensagens LSA NEW sem resposta registrada.
+- [x] **C&S (atrasado):** escalar na UI do LSA os 6 créditos Lennox PENDING + 353050671 sem estado (20 dias). Staged: negativa 'products' no Branded, 2-3 headlines no RSA 800192030388.
+- [ ] **Spencer:** LSA gastou metade do semanal ($576 / 5 cobrados); reler pacing 12-15. Budget de dezembro por escrito ainda aberto (alinhamento 5a7202d9).
+- [ ] **Rating LSA (fu-161, é nosso):** Spencer 12-04 duct cleaning = not a fit, 2 booked; All Seasons 12-04 11:29 óleo + 12-07 11:36 alarme de incêndio = ruins.
+- [ ] **Toggles na UI do AT (opcional):** All Seasons 7-Day Google tracking_firing ON; 14-Day high_cpc_keywords_reviewed + keyword_warnings_reviewed ON; C&S tracking_firing = Yes, blockers = Yes.
+
+## Tasks AT — rodada de 2026-12-07 (Gui; 10 de 10 rotinas completas: Lilypad 3, King's 2, Watt's 2, Napps 2, MA 1; detalhe e recs staged no log de cada cliente, entrada 12-07)
+- [ ] **Watt's (URGENTE, Edu 12-08):** NB passou da regra de parada pela 1ª vez (~$259-324 por lead real vs $200) → voltar NB $405 → $320 ou segurar. Dezembro no ritmo de ~$31.2k vs ~$26.9k do plano (puxado pelo LSA). Negativas staged (cec electrical, firefly, morley moss, warden, jaco, oesco + lista 11-30), 'electrical panel box for home' BROAD, Generac navegacional, 'electrical repair' QS3.
+- [ ] **Watt's (AM):** sábado 12-05 dois clientes ouviram $199 de taxa fora do horário; o de OKC (PPC) desistiu pelo preço.
+- [ ] **King's:** Keller no ar desde 12-02 (Edu): awareness Meta $10 → $44/dia. Confirmar aprovação escrita do plano (alinhamento 9f657ee7 / call 12-08). Conferir na UI do Google o logo sugerido que o cliente aceitou em 12-01. Negativas de marca no NB staged ('kings window' custou $36 num clique).
+- [ ] **Napps:** Edu criou em 12-02 (sem log) campanha só-Tyler de aquecimento ($15/dia) e excluiu Tyler do NB Heating; split do NB ficou 42/58 vs 65/35 → Edu confirmar. Negativa 'alford and pace' staged. Ler Tyler em 12-14.
+- [ ] **Napps Meta:** 3ª semana abaixo de 3x/semana na cerca de 1 milha (2.19x); subir pra ~$6.60/dia precisa OK escrito (via AM).
+- [ ] **MA:** dezembro a $100/dia no Meta segue sem OK escrito do Brian; Replacement $142/lead vs TuneUp $70.
+- [ ] **Lilypad:** pausar as 2 campanhas ~12-18 (Edu; confirmar data final com a Angela).
+- [ ] **Rating LSA (fu-161, é nosso):** Watt's: 9 ligações cobradas que parecem não-lead (lista no log 12-07) + leads 11-18+; King's 10 leads ACTIVE.
+- [x] **All Seasons review 0e1041fe:** refresh da linha provisória 4b1a6665 antes da call de 12-09 (abre 12-08). FEITO 12-08 (Edu já tinha refeito em 12-07).
+
+## Tasks AT — rodada de 2026-12-04 (Gui; 7 de 7 rotinas completas: Proud Pops 5, Zen 2; detalhe e recs staged no log de cada cliente, entrada 12-04)
+- [ ] **Zen (novo):** Google migrou o LSA pra Pay-per-lead PMax 24587610603 em 12-04 (budget $642.86/d herdado, LSA antigo pausado). LSA sem lead desde 11-19. Ler a primeira semana em 12-11.
+- [ ] **Zen Meta:** novembro $6,433 vs $2k aprovado (lead ads $4,553, awareness $1,740, Now Hiring $140). Metade dos leads do Winter Ready fora da área. Staged: "people living in" (só pela UI), segundo form com pergunta de ZIP, awareness como ARL sem teto de frequência, confirmar Now Hiring. Aprovação escrita do orçamento = AM.
+- [x] **Zen Google:** Branded IS 73.5% na semana do feriado; se ficar abaixo de 85% numa semana normal (12-04..12-10), propor teto $8 → $10 (Edu). Número do anúncio 678-606-8817 vs páginas 678-853-7440 ainda diferente.
+- [ ] **Proud Pops:** novembro fechou $21,518 vs $25k; dezembro ~$22k no ritmo dos tetos atuais. Electrical passou do budget diário de $375 em 11-27, 11-30 e 12-01. Staged: negativa 'bolt electric' + as 6 de concorrente pendentes, pausar 'electrical work near me', 'home electrical services' pra EXACT, RSA AG3 809490671193, meta de conversão do Branded contar forms. Ler Electrical com tCPA $200 em 12-07.
+- [ ] **Proud Pops LSA:** 7 mensagens da semana sem resposta no inbox (+1 em 12-04) → AM confirmar quem responde. HVAC LSA seguiu servindo depois do prazo de 11-27 (licença e seguro PASSED).
+- [ ] **Proud Pops YouTube:** TV/CTV 83-86% do gasto; decidir se exclui o dispositivo e pausar 'Repair vs Replace'.
+- [ ] **Proud Pops Meta:** conta ainda não compartilhada com a TSD (aberto desde 10-23).
+- [ ] **Toggles na UI (opcionais):** PP 7-Day Google tracking_firing; PP 14-Day high_cpc_keywords_reviewed / keyword_warnings_reviewed.
+
+## Tasks AT — rodada de 2026-12-03 (Gui; 10 de 10 rotinas completas: Spencer 4, C&S 3, Hawkins 3; detalhe e recs staged no log de cada cliente, entrada 12-03)
+- [x] **C&S (URGENTE, 12-04):** créditos do bug Lennox parados há 15 dias (6 + 353131002 PENDING, 353050671 sem estado, 0 creditados) → escalar na UI do LSA.
+- [ ] **Spencer:** ritmo ~$6.6k/30d (LSA ~$4.6k no budget cheio, Branded ~$775, Meta ~$1.2k) vs ~$2.7k/mês apresentado; orçamento escrito de dezembro segue aberto no alinhamento 5a7202d9 → Edu/AM.
+- [ ] **Spencer Meta:** cerca de 1 milha em Irving, semana 2: freq 2.03/sem, $0.46 por recaller (4-5x o geo largo). Edu não mudou nada na leitura de 12-01 → decidir alargar (cidades DFW ou 3-5 mi) ou manter.
+- [ ] **Hawkins:** aviso terminou ~12-02; pedir pra AM/Edu desligarem as tasks recorrentes (offboarding).
+- [ ] **C&S Meta:** task semanal de Meta segue N/A (sem conta) → Edu decide montar Meta ou desligar a task.
+- [ ] **Rating/marcação LSA (fu-161, é nosso):** Spencer 2 mensagens NEW (11-29, 12-01).
+- [ ] **Toggles na UI (opcionais):** Spencer 7-Day Google tracking_firing; 14-Day (Spencer + C&S) high_cpc_keywords_reviewed / keyword_warnings_reviewed; C&S 7-Day Google blockers_to_escalate; Hawkins blockers_to_escalate nas 3.
+- [ ] **Watt's alinhamento 5b2e0871:** agora atribuído ao Gui (not_started), provável duplicata criada no submit da review gêmea.
+
+## Reviews e alinhamentos — 2026-11-30 (Gui; nada submetido, aguardando Edu)
+- [ ] **Pergunta ao Edu:** Gui pode submeter as reviews sozinho? (mensagem montada 11-30, Gui envia)
+- [ ] **Proud Pops Nov f2fde363:** linha provisória 2dd37edd ($18,709 / 93 / $201, rec 25k). Refresh 12-06 (antes da call 12-07); transcrição das ligações do Search 11-15+ precisa da chave CallRail do Edu.
+- [x] **All Seasons Nov 0e1041fe:** (refeita 12-08, ver rodada 12-08) linha provisória 4b1a6665 ($1,195 / 17 / $70, rec 2500). Refresh 12-08 (call 12-09). Review gêmea 233f0783 → fechar uma na UI.
+- [ ] **MA Nov e7b88ae9:** rascunho local; linha + notas em 12-13 (call 12-14).
+- [ ] **Carey & Walsh e69a2be7:** notas escritas (sem paid), só submeter.
+- [ ] **Watt's e2239252:** duplicata da f911c525, notas copiadas → submeter ou AM fecha.
+- [ ] **Zen e83dc467 / Climate 288a15df:** prontas, só submeter.
+- [ ] **Alinhamentos (King's 9f657ee7, Spencer 5a7202d9, Watt's df7c0bbf, Napps 73c502b8):** sem campo de notas no AT; "Update 11-30" de cada um está no google-ads-log do cliente pra colar na UI. Spencer: item de geo 405d242c pode ser marcado. Perguntas pra Angela na mensagem ao Edu.
+- [ ] **Napps:** Edu mexeu na conta 11-30 06:19 UTC sem log (Heating $65→$45, Tyler -50% no Plumbing, 13 negativas) → split NB 56/44, confirmar.
+
+## Tasks AT — rodada de 2026-11-30 (Gui; 17 de 17 rotinas completas: Hawkins 3, Lilypad 4, King's 2, MA 3, Watt's 3, All Seasons 2; detalhe e recs staged no log de cada cliente, entrada 11-30)
+- [ ] **Hawkins:** cliente tirou o acesso da TSD ao Google Ads (link MCC INACTIVE, confirmado 11-30); Meta segue sem acesso. Tasks fechadas como N/A. Avisar Edu/AM pra parar as tasks recorrentes (término ~12-02).
+- [ ] **Watt's:** carência do Meta resolvida 11-29 (cobrou $1,619, conta Active), mas o Luke removeu um cartão no mesmo minuto → AM confirmar que tem cartão válido. Concorrentes (+tulsa tesla) ainda não negativados; 'electrical repair' QS3 e anúncio EV POOR seguem staged. Atendimento ficou em dúvida se o escritório abria em 11-27 e os anúncios dizem 24/7.
+- [ ] **MA (12-01, Edu):** decisão Replacement ($136/lead). TuneUp piorou a $40/d ($93), então migrar pro TuneUp não é mais óbvio; form mais leve no Replacement. Dezembro $100/d precisa OK escrito do Brian.
+- [ ] **All Seasons:** Edu aplicou 33 negativas + teto Branded $7 em 11-27 (agora logado). Pausar PPC nos dias de escritório fechado (12-25, 01-01) = decisão do Edu antes de 12-24. Itens de 11-24 ainda abertos.
+- [ ] **Lilypad:** taps '[EB] Click to call' pararam de contar desde 11-19 (Secondary, quem mudou desconhecido). Pausar as 2 campanhas ~12-18 (fu-194).
+- [ ] **King's:** segurar 'ajax' fora das negativas (converteu); perguntar ao cliente se faz vidro de lareira e tela de janela antes de negativar. Sunday-off do NB fica pro Edu reler em 2 domingos.
+- [ ] **Rating/marcação LSA (fu-161, é nosso):** MA 7 Active + mensagem 11-30 de refrigeração comercial (provável não-lead); Watt's leads 11-18+; All Seasons 5 mensagens cobradas NEW.
+- [ ] **Toggles na UI (opcionais):** King's Google tracking_firing on; Watt's 7-Day tracking_firing + 14-Day high_cpc_keywords_reviewed / keyword_warnings_reviewed; Hawkins Google blockers_to_escalate.
+
 ## Tasks AT — rodada de 2026-11-27 (Gui; 26 de 26 rotinas completas: Proud Pops 8, Zen 3, Spencer 3, C&S 3, Napps 3, Watt's 3, MA 3; detalhe e recs staged no log de cada cliente, entrada 11-27)
 - [ ] **URGENTE Watt's:** conta Meta "In grace period" desde 11-26 22:27 (pagamento). AM fala com o cliente, senão todo o Meta para (inclusive nosso awareness).
 - [ ] **URGENTE Proud Pops:** prazo da verificação de anunciante do LSA HVAC 6621969129 era 11-27 (Admin > Policy > Account). Edu pausou Search HVAC + Plumbing em 11-23 (não logado). 6 mensagens LSA 11-21..24 sem resposta. Upload First Time Phone Call parado desde 11-23 (rever 11-28).

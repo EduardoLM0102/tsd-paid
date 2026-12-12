@@ -8,6 +8,7 @@ metadata:
   modified: 2026-10-05T13:26:38.269Z
 ---
 
+⚑ 11-30 Nov Review e69a2be7 (call 12-03): re-verified no MCC/Meta access; notes-only to Angela written (no TSD paid ads, winter plan 3 tiers from $4k, access first), no row, NOT submitted.
 **⚑ 2026-11-09 NOT A PAID CLIENT:** Angela on AT Internal Request b0e7c86b ('Request Pending Accesses (Recovery Plan)'): "Spoke to Scott - they are not doing paid ads and will not be sharing access." Task closed. Media plan Nov–Jan is moot; don't count them in paid audits or chase ad access. SEO/social work continues.
 
 

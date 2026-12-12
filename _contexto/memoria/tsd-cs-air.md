@@ -8,6 +8,9 @@ metadata:
   modified: 2026-09-08T01:44:18.707Z
 ---
 
+⚑ 2026-12-10: Lennox credits RESOLVED: the 6 charged 11-18 calls went CREDITED 12-08 23:28 UTC (353131002 credited 12-06); only 353050671 still has no credit state (check in the UI). The UI escalation is no longer needed.
+
+⚑ 12-03 7-Day + 14-Day Google, 7-Day Meta N/A (Gui): Branded wk $149 / 7 Google conv but only 2 real service leads by CallRail transcript (both existing customers, ~$75 each); 3 receipt calls from one customer on Black Friday (line message-only, caller unhappy) + vendor + wrong number inflate 'Calls from ads'; no serving 11-28/29; both RSAs now AVERAGE; LSA wk $130 / 2 charged; ⚠ Lennox credits 15 days unresolved (6 + 353131002 PENDING, 353050671 no state, 0 credited) → escalate in LSA UI 12-04; still no Meta acct; KPI 15114503 / d5e7b9c6.
 ⚑ 11-27 30-Day (Gui): Lennox glitch credits: 6 still PENDING, 353050671 still NO credit state (escalate in UI if still none 12-01), 353131002 also pending; LSA 30d $1,257 / 16 charged ($78.59), 2 charged msgs NEW (11-15 duct cleaning, 11-23 maintenance), duct jobs = ask if wanted; Google 30d $1,435 (Branded $868 / 11 conv, IS 96%, ~$29/d of $80), $2.7k/30d vs $5,500/mo AT record; still no Meta acct (task N/A, asks Edu build or switch off);
 ⚑ 11-16 Heating Search 24383234148 PAUSED (fu-141: $582 / 67 clicks / 0 leads over its life; repair-only last week 16 clicks / 0). Live = Branded + LSA only. Nonbranded failed 5x: don't rebuild without a client offer. Review row 4387c0fc final = $2,343.85 / 18 / $130.21.
 

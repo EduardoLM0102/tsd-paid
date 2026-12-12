@@ -8,6 +8,8 @@ metadata:
   modified: 2026-08-30T16:20:25.862Z
 ---
 
+⚑ 12-07 (Gui): wk 11-30..12-06 $188.86 / 3 conv / $62.95 (real ~3: 2 forms 11-30 + 274s call 12-01, none after 12-01); taps still Secondary; Nov Google $976.47, Dec 1-6 $124.54; no changes since 11-06; 'cost to'/'how much' negs + Sedgwick/KC exclusion still staged; pause both campaigns ~12-18 (fu-194, confirm end date with Angela); KPI 58b4ad2e, LSA 3a3b5308 + Meta cdb3ced6 N/A $0.
+⚑ 11-30 (Gui): wk 11-23..29 $229.46 / 4 conv / $57.37 (real ~4, flat vs prior); CPL jump from $18.81 = '[EB] Click to call' taps stopped counting from 11-19 (action Secondary, who unknown, not in change_event); 14d $436 / ~8 real (~$55); Nov 1-29 Google $912.15; no changes since 11-06; 'cost to'/'how much' negs + Sedgwick/KC exclusion still staged; pause both campaigns ~12-18 (fu-194); KPI ff6b6890, LSA + Meta N/A $0.
 Lilypad Septic Company (Salina & Hutchinson, KS; owner Cole Leister, wife Calle co-owns) — status flipped from **prospect** to **live takeover client** on 2026-08-20, superseding the earlier "blank slate" framing. Found under the TSD MCC: CID `3797438623`, "RYNO - Lily Pad Septic FKA Salina Septic Services", a prior-agency (RYNO) account with 5 pre-existing PAUSED Search campaigns and ~$10K 2026 YTD spend, not a ground-up build.
 
 **Why it matters:** `README.md`/`internal-notes.md` in `topserv-workspace/clients/lilypad-septic/` (the Q4/Aug-Sep media-plan docs) still describe the old blank-slate assumption and are stale — flagged in the repo's own log for a rewrite, not yet done as of 2026-08-26. Trust `google-ads-log.md` and `gtm-log.md` in that folder over the README for current state.

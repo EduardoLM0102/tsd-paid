@@ -365,3 +365,20 @@ Read-only, everything staged. All 4 Google/LSA AT tasks completed (client churne
 - **Staged, not applied:** NB phrase negs 'cost to' + 'how much' (30d $55.32 / 0); location exclusions Sedgwick County + Kansas City metro (keep Presence or interest, Presence only would cut converting nearby towns); carry-over 'all clear' neg (optional, 1 counted conv this week).
 - **LSA:** N/A, no LSA campaign and no Pay-per-lead PMax ($0). 7-day + 30-day completed, one KPI - LSA $0 row ce577a27. Tasks https://app.agencytitan.com/tasks/instance/7e7f23b6-8207-40bb-b44f-93be044e8b13 , https://app.agencytitan.com/tasks/instance/8e901c73-1301-4210-86f3-5f3bd345b7dd
 - **Meta:** see meta-ads-log.md.
+
+## 2026-11-30 — AT tasks (Gui, via Claude)
+
+Read-only, everything staged. All 3 Google/LSA AT tasks completed (client churned 11-18, 30-day notice, ads to ~12-18: factual pass, waste cuts only).
+- **7-day (11-23..11-29 vs 11-16..11-22):** $229.46 / 55 clk / 4 conv / $57.37 CPL / $4.17 CPC (prev $206.94 / 11 / $18.81). Branded $46.00 / 2 conv (2 RYNO forms 11-26, 11-29), IS 73.8%, 23.1% budget-lost ($8/d); NB $183.46 / 2 conv (call ext 11-24 147s, 11-27 60s), IS 75.9%, 24.1% rank-lost, used 69% of $38/d. Real leads ~4 both weeks; the CPL jump is a counting change: **'[EB] Click to call' taps stopped counting from 11-19** (action Secondary; last counted taps 11-17/11-18; not visible in change_event, who = unknown). 11-26 Thanksgiving $2.00. Cost research terms $28.53 / 0. No account changes since 11-06. Nov 1-29 Google spend $912.15. KPI ff6b6890, Health Mixed. Task https://app.agencytitan.com/tasks/instance/2b2f5da5-0d2f-4074-87ef-b1016ab1a39b
+- **14-day (11-16..11-29 vs 11-02..11-15):** $436.40 / 108 clk / 15 counted (prev $450.17 / 28); real ~8 (5 ad calls 60s+ + 3 forms, ~$55). High CPC: septic repair $7.10 (3 conv, keep), new septic tank installation $6.66 (cost-research terms). QS 2-3 on 4 kws; 4 RSAs AVERAGE, no labels; restroom group $66.22 / 0. Geo 60% outside the 3 cities but nearby towns convert; Sedgwick + KC $46.13 / 1. 63 open recs (reject opt-ins). Checklist 7/8 (item 5 not done). Task https://app.agencytitan.com/tasks/instance/5124c0e4-b64c-444b-b366-18305b1fe581
+- **Staged, not applied (carry-over from 11-24, nothing new):** NB phrase negs 'cost to' + 'how much'; exclude Sedgwick County + KC metro (keep Presence or interest).
+- **LSA:** N/A, no LSA campaign and no Pay-per-lead PMax ($0 w7/p7/d30). KPI - LSA $0 row 780ce0af. Task https://app.agencytitan.com/tasks/instance/5e1f6b25-a9c9-4e0a-b094-2d3e2119a4b8
+- **Meta:** see meta-ads-log.md.
+
+## 2026-12-07 — AT tasks (Gui, via Claude)
+
+Read-only, everything staged. 7-Day Google + 7-Day LSA completed (client churned 11-18, 30-day notice, ads to ~12-18: factual pass, waste cuts only).
+- **7-day (11-30..12-06 vs 11-23..11-29, prev week held Thanksgiving/Black Friday):** $188.86 / 55 clk / 3 conv / $62.95 CPL / $3.43 CPC / CVR 5.45% / Search IS 69.4% (prev $229.46 / 4 / $57.37). Branded $57.64 / 1 conv (RYNO form 11-30), IS 54.1%, 40.6% budget-lost ($8/d; $16.00 on 11-30, $14.69 on 12-02). NB $131.22 / 2 conv (RYNO form 11-30 + call ext 12-01 274s), IS 75.7%, 24.3% rank-lost, used 49% of $38/d. call_view: 12-01 274s + 12-01 47s. Real leads ~3 (~$63). 9 '[EB] Click to call' taps still Secondary (not counted, as since 11-19). No counted conv after 12-01. Cost-research terms $0 this week. Geo: 52% in the 3 target cities, nearby towns $40.73, Sedgwick + KC $20.79 / 0, out of state $8.97 / 0. No change_event since 11-08 (last change 11-06). Nov 1-30 Google $976.47; Dec 1-6 $124.54. KPI 58b4ad2e, Health Mixed. Task https://app.agencytitan.com/tasks/instance/59aff9a6-30a3-4471-80a8-2e9e388815d8
+- **Staged, not applied (carry-over, nothing new):** NB phrase negs 'cost to' + 'how much'; exclude Sedgwick County + KC metro (keep Presence or interest). Pause both campaigns ~12-18 (Edu, fu-194; confirm date with Angela).
+- **LSA:** N/A, no LSA campaign and no Pay-per-lead PMax ($0 w7/p7/d30). KPI - LSA $0 row 3a3b5308, checklist 7/7 ticked. Task https://app.agencytitan.com/tasks/instance/2161089a-8b59-424e-98cc-c0f6ebbe36d6
+- **Meta:** see meta-ads-log.md.
