@@ -8,6 +8,7 @@ metadata:
   modified: 2026-09-15T09:02:59.874Z
 ---
 
+⚑ 12-21 7-Day (Gui): ⚠ Meta→HighLevel sync DEAD since 12-08 20:49 UTC (0 FB contacts 12-09..12-20 vs ~35 Meta form leads, same break as MA), leads only in Meta Leads Center; Winter Ready $42.50/lead, CPM $99; Dec 1-20 Meta $4,373 (~$6.8k/mo vs $2k approved), all platforms $4,561; LSA PPL woke after Edu's $150 tCPA (2 real calls, 1 charged $62.40; 12-16 furnace caller left voicemail to schedule, needs callback); Branded 1 real form lead; KPI 22a1a92a / ff8f2e9d / 528f8e11.
 ⚑ 2026-12-11 7-Day (Gui): LSA Pay-per-lead PMax 24587610603 0 leads since 11-19, 32 impr/wk, Edu set tCPA $150 on 12-10 (read 12-17); Branded IS 88.9% ($8 ceiling holds), campaign renamed by Edu 12-08; Meta Winter Ready $46.45/lead, CPM up to $95, ~6 of 18 GHL FB contacts in-area (Poor), Dec 1-10 Meta $2,219 (~$6.9k/mo vs $2k); Now Hiring still live; KPI 84002f12 (Google) / 9f7aaaba (Meta) / c9392bdb (LSA).
 
 ⚑ 12-04 7-Day (Gui): ⚠ Google MIGRATED LSA 3740502923 → Pay-per-lead-PMax 24587610603 (live 12-04, $642.86/d carried, old 20752144554 PAUSED; count as LSA), LSA 0 leads since 11-19; Branded $28 / 0 conv, IS 73.5% (holiday, phrase kws); Winter Ready $40.86/lead, GHL 24 vs 27, 12 of 24 outside area; Nov Meta $6,433 vs $2k approved; Now Hiring still spending; KPI 062ae2c1 / c0828542.

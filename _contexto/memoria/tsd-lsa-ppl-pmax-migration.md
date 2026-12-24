@@ -5,6 +5,8 @@ metadata:
   type: project
 ---
 
+⚑ 2026-12-17: Mission Accomplished LSA 4904262993 migrated to Pay-per-lead PMax 24618661423 (~12-08, old LSA campaign paused). Count it as LSA.
+
 ⚑ 12-04: NEW migration: Zen Air LSA 3740502923 → 'Pay-per-lead-PMax-Zen Air Heating and Cooling' 24587610603 (first impr 12-04, old LSA 20752144554 PAUSED, no change_event = Google system move). Proud Pops' 3 LSA surfaces still NOT migrated as of 12-04.
 **2026-11-06 sweep of all 57 enabled MCC accounts.** Google (not us) creates a PERFORMANCE_MAX campaign named
 `Pay-per-lead-PMax-<business>` (Max Conv, same daily budget as the old LSA, one asset group `xcat:service_area_business_<category>`)

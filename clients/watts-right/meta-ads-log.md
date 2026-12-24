@@ -5,6 +5,16 @@ Google Ads, LSA and GTM history lives in `google-ads-log.md` in this folder.
 
 ---
 
+## 2026-12-21 — AT tasks (Gui, via Claude)
+
+**Scope:** TSD does NOT manage WR Meta except ARL; numbers only. Read-only.
+**7d 12-14..12-20 (vs 12-07..12-13):** $2,099.29 / 25 leads / $83.97 (prior $2,073.10 / 18 / $115.17). CPM $35.43, CTR 4.91%, reach 33,088, freq 1.79. TOF $939.00 / 16 / $58.69 (Broad-2 $412.73 / 11 / $37.52 best, Broad-10 $242.59 / 3, LP TOF videos $283.68 / 2 web leads / $141.84), MOF $479.62 / 6 / $79.94 (Broad-5 $287.95 / 6 / $47.99, Broad-9 $49.73 / 0, LP MOF videos $141.94 / 0), BOF $142.11 / 0, FourMode 01-MAIN $326.69 / 3 / $108.90. New non-TSD hiring campaigns (LS | WattsRight-Hiring-Installer + FirstVisit, built 12-02, ads active 12-09) $140.94 / 2 applications. Max lead ad-set freq ~1.5.
+**ARL (TSD):** $70.93, reach 6,701, freq 1.99/wk at the 1-mile S Tulsa fence (prior 1.78), 170 recallers ($0.42). Still under 3x/wk → widen pin slightly or more budget (Edu; budget needs client OK).
+**Activity log:** billing normal (threshold charges 12-09/12-13/12-16/12-19), no human budget/status edits 12-09..12-20.
+KPI - Meta row 2026-12-21 = cfaa65ee (Edu's 12-15 row 1c07fc60 covered 12-08..12-14). Task completed: https://app.agencytitan.com/tasks/instance/ea0e210b-094d-4253-8ad3-0434390de7d3
+
+---
+
 ## 2026-11-30 — AT tasks (Gui, via Claude)
 
 **Scope:** TSD does NOT manage WR Meta except ARL; numbers only. Read-only.

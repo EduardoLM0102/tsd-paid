@@ -301,3 +301,36 @@ Nov review tally 11-08 → 11-29 (Google): 7 counted = 2 new (11-18 call, 11-21 
 - **12-07 12:43 · 15.5 min · Paid Search (gclid, ductless Mitsubishi page, MiniSplit) · West Babylon (Ralph Gaston)** — Mitsubishi ductless for a 530 sq ft basement under renovation; Mike explains the sheetrock step, offers a free site visit within the hour; caller will call back after talking to his wife. ⏳ Real NEW lead, open (counted as Phone Call import).
 
 Tally 12-01 → 12-07: 2 real new (1 open, 1 lost on price) + 1 weak inquiry, 0 wrong company, 4 not leads. PPC $250.47 → $125.24 per real new lead.
+
+## 2026-12-08 → 12-17 (AT pass 12-17, local faster-whisper small.en: CallRail returned no transcripts for any All Seasons call since 12-08)
+
+Rule: gclid or a Google Ads source in CallRail. 7 recordings.
+- **12-08 13:25 · 71s · source "Google Ads" (no gclid, source name Organic) · Garden City** : existing customer (prior ERV install in the attic) wants an ERV in the basement, coordinating with the tech by text. ✅ Existing, follow-up. Not counted by Google.
+- **12-10 13:18 · 309s · Paid Search (gclid, Branded 'all seasons air conditioning & heating', first call) · Brentwood** : new homeowner (previous owner was a customer), thermostat wiring short on the boiler zone + Daikin upstairs; service visit booked 12-11 3-6pm. ✅ NEW, booked.
+- **12-11 09:41 · 114s · same caller, gclid Branded** : confirms the 12-11 visit, asks about a wireless thermostat and the parts warranty (to April 2027). Same lead.
+- **12-11 12:50 · 117s · Paid Search (gclid) · Syosset (church)** : existing customer postponing an already-booked filter change, callback to reschedule. ✅ Existing (admin, not pipeline).
+- **12-14 07:51 · 53s · Paid Search (gclid) · Mineola** : after-hours voicemail cancelling the 12-14 8-10am appointment, they are replacing the boiler. ❌ Cancellation (this is the 12-14 imported 'Phone Call' conversion).
+- **12-15 12:43 · 0s · All Season Call Extension (Branded) · Bronx number** : missed, no conversation. ⚠️
+- **12-15 12:43 · 149s · All Season Call Extension (Branded) · New York** : existing customer, tech visited last week, still waiting on the estimate for a thermostat/fan problem (manager was out sick); callback promised same day. ⏳ Existing, open.
+- After the window: **12-17 14:17 · 164s · source "Google Ads" (no gclid) · Rockville Centre** : Daikin ductless remote won't go below 64; message for the service manager. ⏳ Real request (new or existing not stated).
+
+Tally 12-10 → 12-16 (PPC $221.71): 1 real new (booked) + 2 existing, 1 cancellation, 1 missed. $221.71 per real new lead, $73.90 per real lead. MiniSplit ($169.50) produced no calls.
+
+**Flag for Edu:** CallRail Conversation Intelligence returned no transcript for 54 of 54 calls 12-08..12-17 (it worked through 12-07): check whether CI was switched off or ran out on this company.
+
+## 2026-12-14 → 12-20 (AT pass 12-21, local faster-whisper small.en: CallRail still returns no transcripts)
+
+Rule: gclid or a Google Ads source in CallRail. 12-14 07:51 (cancellation), 12-15 12:43 x2 (missed + existing estimate follow-up) and 12-17 14:17 (Daikin remote) are in the 12-08 → 12-17 section above. New:
+- **12-18 10:06 · 6m01 · Paid Search (gclid, Branded 'all seasons air conditioning & heating', landed on /contact-us/) · Merrick** : homeowner with an account (out of town, son at the house), downstairs heating zone thermostat blank; Beth walked the son through the breaker panel, dispatcher booked a service call the same day 2-6pm. ✅ Existing customer, booked. (= the 12-18 imported 'Phone Call' conversion.)
+- **12-18 16:42 · 66s · All Season Call Extension (Branded) · Westbury** : caller checking that the tech is on the way to an already booked visit; told within half an hour. ⏳ Follow-up of a booked job, not new pipeline (counted only in all_conversions as call extension LEAD).
+
+Tally 12-14 → 12-20 (PPC $198.44): 3 real leads (1 existing booked, 1 existing open, 1 request new/existing unknown), 0 confirmed new; 1 cancellation, 1 missed, 1 status check. $66.15 per real lead. MiniSplit ($143.69) produced no calls for the 2nd week.
+
+## 2026-12-21 → 12-24 (AT pass 12-24, local faster-whisper small.en: CallRail still returns no transcripts, 12 of 12)
+
+Rule: gclid or a Google Ads source in CallRail. 12-21 calls were all GMB/organic (not ads). Ads calls:
+- **12-23 08:23 · 2m41 · Paid Search (gclid, Branded) · East Fire Island** : assistant calling for her boss's house asking whether they sell accessories/parts; told they don't sell parts, quoted $195 + $240/h; she'll find out what he needs and call back. ⏳ Weak inquiry, new.
+- **12-24 08:30 · 49s · Paid Search (gclid, Branded) · Westbury** : caller only heard the office's closed-for-Christmas message (closed 12-24 + 12-25, reopens Mon 12-28). ⚠️ IVR-only, office closed while PPC was running.
+- 12-24 10:21 · 1s · source "Google Ads" but no gclid (CallRail tags it Organic/GMB), missed. ⚠️
+
+Tally 12-21 → 12-24: 0 real leads from ads, 1 weak inquiry, 1 call into the holiday closure. Flag for Edu: pause PPC while the office is closed (staged in the 12-24 google-ads-log entry).

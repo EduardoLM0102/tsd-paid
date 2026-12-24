@@ -8,6 +8,24 @@ ACTIVE, USD). Readable through the Meta Ads MCP.
 
 ---
 
+## 2026-12-24 — AT tasks (Gui, via Claude)
+
+**30-Day Meta (https://app.agencytitan.com/tasks/instance/daa66d62-8491-40ea-89cb-70bee63af5d1), completed as N/A.** 11-24..12-23: all 15 campaigns PAUSED, $0 / 0 impressions / 0 leads (read-only query 12-24); only activity = Meta's own spending-limit reset 12-01. Quarter (09-25..12-23) Meta $417.81 (ARL $120.03 + old Reach $297.78), all before 10-16. KPI - Meta `ba89aa58-453c-4066-8ed3-5e4d400ea0ff` (12-21 row) got reach in service area 0 + frequency 0 for the 30 days; hook/retention/ARL ratios left empty (no delivery). December all platforms 12-01..12-23 $2,680.18 vs the $2,500 cap. Staged: keep off; relaunch ARL 120250742056430607 only with written approval of a Meta line inside a revised total.
+
+---
+
+## 2026-12-21 — AT tasks (Gui, via Claude)
+
+**7-Day Meta (https://app.agencytitan.com/tasks/instance/98824316-995e-49aa-adde-ac234465f75f), completed as N/A.** 12-14..12-20 (and all of 12-01..12-20): all 15 campaigns PAUSED, $0 / 0 impressions (read-only query 12-21). KPI - Meta `ba89aa58-453c-4066-8ed3-5e4d400ea0ff` ($0 / 0 / Unclear). Checklist ticked (reviewed, nothing applicable). December all platforms 12-01..12-20 $2,522.62 (Google PPC $682.23 + LSA $1,840.39 + Meta $0), already $22.62 over the $2,500 cap. Staged: keep off; relaunch ARL 120250742056430607 only with a written Meta budget approval.
+
+---
+
+## 2026-12-17 — AT tasks (Gui, via Claude)
+
+**7-Day Meta (https://app.agencytitan.com/tasks/instance/4cc6abe8-4cca-4ac8-a1ba-924e049fbb5c), completed as N/A.** 12-10..12-16 (and all of 12-01..12-16): all 15 campaigns PAUSED, $0 / 0 impressions (read-only query 12-17). KPI - Meta `78e47c70-23c8-49ca-8ed1-6f58800fd61e` ($0 / 0 / Unclear). Checklist ticked (reviewed, nothing applicable). December all platforms 12-01..12-16 $2,255.46 (Google PPC $597.89 + LSA $1,657.57 + Meta $0) vs the $2,500 cap. Staged: keep off; relaunch ARL 120250742056430607 only with a written Meta budget approval.
+
+---
+
 ## 2026-12-08 — AT tasks (Gui, via Claude)
 
 **7-Day Meta (https://app.agencytitan.com/tasks/instance/fcfdcd0d-88d7-4ba9-a41f-9943e3c7e3d7), completed as N/A.** 12-01..12-07 (and 11-24..12-07): all 15 campaigns PAUSED, $0 / 0 impressions (read-only query 12-08). KPI - Meta `3ddd1f35-8b73-4243-b8c8-1940855adbd4` ($0 / 0 / Unclear). Checklist ticked (reviewed, nothing applicable). December all platforms 12-01..12-07 $1,311.86 (Google PPC $250.47 + LSA $1,061.39 + Meta $0) vs the $2,500 cap. Staged: keep off; relaunch ARL 120250742056430607 only with a written Meta budget approval.

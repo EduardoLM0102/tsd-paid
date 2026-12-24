@@ -129,3 +129,29 @@ Full lead-by-lead table in `strategy-review-nov-2026.md`. Transcribed locally (s
 Tally 11-30 → 12-07: 8 real (6 new incl. 2 booked, 2 existing), 6 oil, 1 fire alarm, 3 vendor/wrong company. $1,345.19 → ~$112 per charged lead, $168 per real lead.
 
 **Flag for Edu:** charged oil leads are back (5 of 12 charged): oil is a big share of winter LSA demand here, check the LSA service settings for anything oil-adjacent. Still unrated in the API: 12-04 11:29 oil and 12-07 11:36 fire alarm (rate bad) + 12-07 10:53 furnace (real), fu-161; the other charged leads already show lead_feedback_submitted. LSA billed ~$152/d Dec 1-7 vs the $64/d budget.
+
+## 2026-12-10 → 12-17 (AT pass 2026-12-17, 4 leads, 4 charged, 3 recordings, transcribed locally small.en)
+
+- **12-14 13:38 · MESSAGE · ACTIVE, charged** : Long Beach rooftop AC, wiring chewed by a raccoon, fuse blows on power-up (Rheem air handler, Honeywell zone panel). Donna replied 39 min later with $195 + $240/h and asked for the address. ⏳ New, answered.
+- **12-14 14:06 · 1m43 · ACTIVE, charged (repair_ac)** : rates for a gas tankless water heater and ductless service, no booking. ⏳ New, weak price inquiry.
+- **12-15 09:34 · 9m57 · ACTIVE, charged (hvac_maintenance)** : father of buyers of a ranch with an oil boiler + central air; Mike walks through gas boiler / gas furnace / heat pump options, free estimate once they close (early 2027). ⏳ New, long-term.
+- After the window: **12-17 08:53 · 39s · ACTIVE, charged (hvac_maintenance)** : home buyer in Huntington wants a pre-purchase HVAC inspection; "No, we do not." ❌ Service not offered (rate bad, fu-161).
+
+Tally 12-10 → 12-16: 3 real new (0 booked yet), $392.27 → $130.76 per real lead. Credits: 12-04 oil (355847928) + 12-07 fire alarm (356308521) rated 12-15, credit PENDING.
+
+## 2026-12-14 → 12-20 (AT pass 2026-12-21, 5 leads, 5 charged; calls already transcribed in the 12-17 pass, messages read)
+
+- 12-14 13:38 message (raccoon / rooftop AC, answered in 39 min), 12-14 14:06 call (tankless + ductless rates), 12-15 09:34 call (ranch buyers, estimate after closing), 12-17 08:53 call (pre-purchase inspection, not offered): see the 12-10 → 12-17 section above.
+- **12-20 11:43 · MESSAGE · ACTIVE, charged (ductless_heating_and_ac_services)** : West Islip, LG mini split in a pool house, condenser grinding, repair of existing unit. Office called back 12-21 08:43 (66s). ⏳ New, open.
+- After the window: **12-21 08:32 · MESSAGE · ACTIVE, charged (heating_maintenance)** : "boiler, hot water not coming on", then "oil tank refil"; office replied they don't service oil. ❌ Oil (rate bad, fu-161).
+
+Tally 12-14 → 12-20 ($575.09): 4 real new (0 booked yet) + 1 not offered. $143.77 per real lead. Credits on 355847928 + 356308521 still PENDING (last update 12-15). Message 12-08 356285327 still NEW, no reply recorded.
+
+## 2026-11-24 → 12-23 (30-Day LSA, AT pass 2026-12-24; 12-08/12-09 recordings newly transcribed locally small.en)
+
+- **12-08 16:02 · call · ACTIVE** : job seeker. ❌ Not a lead.
+- **12-08 17:24 · call · ACTIVE** : new customer, Freeport, gas heat not working; booked a visit for the next day. ✅ New, booked.
+- **12-08 · MESSAGE 356285327 · NEW** : boiler/furnace won't kick on. ⏳ New, no reply recorded in the LSA inbox.
+- **12-09 08:39 · call · ACTIVE** : new-construction heat pump quote, plans requested. ⏳ New, open.
+
+30-day tally ($2,260.76, 35 leads = 26 calls + 9 messages, 23 charged): 19 real (16 new + 3 existing), $118.99 per real lead, $141.30 per real new lead; booked on the call 4. Not leads 16: 6 oil (5 charged), 2 services not offered (fire alarm tie-in, pre-purchase inspection, both charged), 2 job seekers, 3 vendors/wrong company, 3 no contact. Google statuses: 0 BOOKED, 29 ACTIVE, 5 NEW, 1 consumer declined (statuses not maintained; TSD rates/marks under fu-161, still to rate bad: 12-17 inspection, 12-21 oil). Credits 355847928 + 356308521 still PENDING; 0 credited in the window. True CPL after credits $98.29. AT 30-Day LSA (https://app.agencytitan.com/tasks/instance/989785bf-0e51-469a-bd46-460eb755471c) completed, KPI - LSA 5f1fc095 filled with the 30-day keys.

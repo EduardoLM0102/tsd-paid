@@ -5,6 +5,10 @@ metadata:
   type: reference
 ---
 
+**2026-12-21 (Gui):** Napps Nov Review 54fc3f18 (cycle 11-21..12-20, call 12-22 19:59 UTC): row 41721769 $4,655 / 59 / $78.90, recommended_budget 3500 = Claude's run-rate figure (flag for Edu to confirm/edit before submit), notes to Angela ($53k budget record, NB paused + 65/35, LSA message callbacks), local copy clients/napps/strategy-review-nov-2026.md, NOT submitted.
+
+**2026-12-17 (Gui):** MA Nov Review e7b88ae9 row 79545dfe + notes to Angela written LATE (call was 12-14), NOT submitted. Watt's Nov Review d167c796 was written + submitted by Edu himself before the 12-16 call (no Gui row needed).
+
 Process 'Client Strategy Review' `15e1a5ee-fbcb-498b-a01d-6d6a49966f13`, monthly per client: Schedule & Intake (AM) → **Performance Reporting (Paid: Edu/Gui, 15 min, auto-advance)** → Host Review Call (AM). Task fields: review_label, review_cycle_start/end_date, call_date_time, intake_notes, additional_paid_ads_notes, call_discussion_checklist, platform_update_checklist, tasks_to_create.
 
 **Paid's deliverable = one row in the CLIENT field 'Client Performance KPIs'** (custom object `4038154a-2315-4b1a-87a5-b94a21a0db4e`, client field `c72c4f7e-11c4-4b06-b720-1031f5f30bd9`, embedded_list): period_start_date + period_end_date (required, = review cycle dates), ad_spend, agency_fees, total_spend, qualified_leads, cpl, recommend_budget, budget_rationale. Examples on Tony Test Clients / TopServ Digital. Then mark the stage complete, which hands it to the AM.

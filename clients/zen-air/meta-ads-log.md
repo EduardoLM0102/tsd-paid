@@ -2,6 +2,20 @@
 
 Account `381256660973192` ("Zen Air - Third Ad account ( Active Account)").
 
+## 2026-12-21 — AT tasks (Gui, via Claude)
+
+7-day Meta, AT task https://app.agencytitan.com/tasks/instance/3ac4962c-8d7b-4d8b-a35b-7d40abae058e (completed). Read-only, nothing changed. Week 12-14..12-20 vs 12-07..12-13.
+
+**Account $1,513.55**, CPM $15.25, CTR 0.59%, reach 43,263. KPI 24 form leads / $63.06 on total spend (prior 18 / $86.08); 71 Now Hiring pixel leads excluded.
+- Winter Ready (only live lead ad set): $1,020.11 / 24 / **$42.50** (prior $1,063.08 / 18 / $59.06), CPM $99.06 (daily $86-$130), CTR 3.42%, freq 1.56. Daily CPL $20.26-$89.18, 12-16 $153 / 0. Auction cost, not fatigue (daily freq ~1.2); CTR carrying CPL down.
+- **⚠ GHL (AT HighLevel): 0 Facebook contacts 12-14..12-20 vs 24 Meta leads. Last FB contact in HighLevel = 12-08 20:49 UTC; ~35 Meta form leads 12-09..12-20 never synced** (12-04 entry's "0 on 12-09/12-10" was the start). Same break date as Mission Accomplished's Meta→GHL sync. Leads only in Leads Center. Only HighLevel contact this week = the Branded Google form lead (Cumming, furnace replacement). City mix not checkable.
+- Awareness (FENCE-2MI, $65/d): $458.33, reach 33,434, 2.47/wk, CPM $5.56, hook 7.44%, ThruPlay/3s 10.08%. Still REACH + cap, under 3x.
+- Now Hiring still live ($5/d): $35.11 / 71 pixel leads.
+- Activity log since 12-10: billing $900 on 12-12, 12-16, 12-20; Meta auto custom audience 12-14. No budget/targeting/status/form changes.
+- **December 1-20 Meta $4,373.20** (lead $2,971.95 / 63, awareness $1,303.97, Now Hiring $97.28) = ~$6.8k/mo pace vs $2k approved. Dec all platforms 12-01..12-20: $4,560.98 (Meta $4,373.20 + PPC $125.38 + LSA $62.40). Lead Quality **Poor** (no lead reached the CRM).
+**Staged, not applied:** restore Meta→HighLevel sync + back-load ~35 leads since 12-09 (integration owner, same fix as MA); people-living-in / trim ZIPs on Winter Ready; second instant form with a ZIP question as a new ad (CN211593); creative refresh if CPM stays >$80; ARL rebuild no cap; Now Hiring approval; budget approval vs $2k (AM).
+KPI - Meta `ff8f2e9d` (new 12-21 row). blocker_details filled (sync break); blockers_to_escalate toggle = UI.
+
 ## 2026-12-11 — AT tasks (Gui, via Claude)
 
 7-day Meta, AT task https://app.agencytitan.com/tasks/instance/9d679974-82ac-407c-a5c5-6b01c1851934 (completed). Read-only, nothing changed. Week 12-04..12-10 vs 11-27..12-03.

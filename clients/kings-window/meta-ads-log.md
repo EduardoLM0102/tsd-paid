@@ -102,3 +102,15 @@ Read-only, nothing changed in Meta by this pass.
 **Staged, not applied:** video-first per plan once Lee approves the Oct 13 videos; backup static for the control; lead campaign to CBO + same-day broken glass DCT (Willis blocker gone); ask AM how form leads turned out. Doctrine note only: Keller = Reach + cap 4/7d per plan, not ARL no-cap.
 
 Task (completed): [7-Day Meta](https://app.agencytitan.com/tasks/instance/f4268760-b4b4-428d-aeb0-adac34a245b5). KPI - Meta 791981aa (Health Good).
+
+## 2026-12-21 — AT tasks (Gui, via Claude)
+
+Read-only, nothing changed in Meta by this pass.
+
+**7d 12-14..12-20 vs 12-07..12-13:** $518.18 / 5 leads / $103.64 per lead on all spend, CPM $7.10, CTR 0.35%, reach 37,413, freq 1.95 (prior $515.67 / 8 / $64.46). Lead ad set Richlandtx_Broad_18.65_M.F ($30/d): $208.11 / 5 / **$41.62 CPL** (prior $26.25), CTR 1.63% (up), freq 1.97, control only (since 11-10), no backup. Keller awareness ($44/d, ZIP 76248, Reach, cap 4/7d): $310.07, reach 34,400 (above the ~30k fence estimate), freq 1.96/wk, CPM $4.61; video now 41% of Keller spend.
+**12-11 (Edu, ads MCP, 'Jonathan Bannister'):** 9 VIDEO_KingsStory ads added to the Keller ad set; SB01/SB03/SB05 kept live, SB02/04/06/07/08/09 set inactive. Activity since 12-13: billing only ($799.09 on 12-18).
+**Dec 1-20 Meta:** $1,421.62 (lead $588.29 / 23 = $25.58; awareness $833.33).
+
+**Staged, not applied:** backup static for the control; lead campaign to CBO + same-day DCT (carried); fresh creative test if lead CPL stays >$40 next week; Keller 3x/wk needs ~$66/d or tighter fence (Edu/AM, client OK); ask AM how December form leads turned out.
+
+Task (completed): [7-Day Meta](https://app.agencytitan.com/tasks/instance/a502f6ed-6bed-401c-a7b9-fbfd2d9e2254). KPI - Meta 2adb96a3 (Health Mixed; cost per result = lead ad set CPL).

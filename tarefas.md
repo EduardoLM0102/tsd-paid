@@ -109,6 +109,36 @@ Conta 1854100356 nunca tinha sido checada (sem pasta, sem task 7-day no AT, 0 mu
 - [x] **(10-14 aplicado; recheck ~10-21, fu-050) Hawkins:** aprovar PMax $18→$23 / NB $75→$70 + correção da marca (negativa 'hawkins' na NB + Branded em Manual CPC ~$5). fu-044.
 - [ ] **Resto (fu-045):** Lilypad $3/d NB→Branded; Napps (Branded com teto, AC Summer → aquecimento, negativas); C&S negativas 'airlines'/'car' (feito 10-20); Spencer Meta rebuild ARL/CBO.
 
+## Tasks AT — rodada de 2026-12-24 (Gui; 10 de 10 rotinas completas: C&S 3, Spencer 3, All Seasons 90-Day Google + 30-Day Meta/LSA/Google)
+- [ ] ⚠ All Seasons: Dez 1-23 $2,680 ($180 acima do teto); escritório fechado 12-24/25 mas PPC rodando, MiniSplit serve 12-25 e 01-01 → Edu: pausa de feriado + split de janeiro antes de 01-01 (LSA $64 + Branded $8 deixa ~$306/mês)
+- [ ] ⚠ Spencer: orçamento de manutenção comercial da igreja de Dallas (lead 12-10) não enviado após 2 ligações de cobrança (12-17, 12-18) + orçamento de reparo do cliente de Irving → AM (Gui decide se manda pra Angela)
+- [ ] C&S: task 7-Day Meta recorrente sem conta Meta → Edu decide desligar a recorrência; negativa 'products' no Branded (staged desde 10-27); 353050671 ainda sem crédito
+- [ ] fu-161 (rating LSA, TSD): AS 12-17 inspeção + 12-21 óleo; Spencer 12-10/12-15 booked + 12-12 VAV not a fit
+- [ ] Revisitar ~12-28: AS Dez final vs teto; C&S/Spencer próxima semana (crédito 353050671, orçamentos da Spencer)
+
+## Tasks AT — rodada de 2026-12-21 (Gui; 24 de 24 rotinas completas: Zen 3, PP 5, King's 3, MA 3, AS 4, Watt's 3, Napps 3; + linha da Nov Review da Napps, NÃO submetida)
+- [ ] ⚠ Meta→GHL parado desde 12-08 ~20:00 UTC na Zen (~35 leads só no Meta) e na MA (GHL sem contato nenhum) → Edu/Angela/Mo: restaurar + reimportar leads; checar outros clientes com Meta→GHL (rever 12-22/12-23)
+- [ ] ⚠ All Seasons: Dez 1-20 $2,522.62, já acima do teto de $2,500 → Edu decide antes de 12-24 (pausar MiniSplit, pausar PPC nos feriados, split de janeiro)
+- [ ] Napps Nov Review 54fc3f18: Edu confere a linha 41721769 (budget rec $3,500 = número do Claude) e submete antes da call 12-22 19:59 UTC
+- [ ] Mensagens LSA sem resposta: Napps (12-17 entupimento, 12-18 mini-split), Proud Pops (inbox sem resposta) → AM; Zen 12-16 cliente do furnace deixou recado pra agendar
+- [ ] fu-161 (rating LSA, TSD): WR 11 ligações cobradas não-lead (12-14..20), PP 3, Napps 3 (sewer scope cobrado 2x), AS 2 (inspeção + tanque de óleo)
+- [ ] Revisitar 12-28: King's (Meta lead CPL, NB domingo/noite), MA (split TuneUp/Replacement), Zen (tCPA LSA), PP (Elec vs tCPA, Dez < $25k), AS (Dez vs teto), Napps (Branded + LSA). 12-30: leitura formal do NB +$100/d da WR
+- [x] Nov Review Napps (linha + notas pra Angela)
+
+## Tasks AT — rodada de 2026-12-17 (Gui; 17 de 17 rotinas atrasadas completas: Lilypad 4, PP 3, AS 3, King's 2, C&S 2, Spencer 2, MA 14-Day; + linha da Nov Review da MA, NÃO submetida)
+- [ ] **Edu: submeter a Nov Review da MA (e7b88ae9)**: linha 79545dfe ($3,788 / 32 / $118) + notas pra Angela já escritas; a call foi 12-14. recommend_budget ficou em branco (Brian nunca deu total por escrito): Edu quer um número?
+- [ ] **MA (URGENTE):** leads Meta não chegam no GHL desde 12-08 (10 leads só no Leads Center) e sem tags/oportunidade desde 11-25 → Mo via Angela (pedido nas notas da review). Edu pode exportar os 10 na mão. Dezembro a $100/d segue sem OK escrito do Brian.
+- [ ] **All Seasons (URGENTE, Edu):** dezembro em $2,255 de $2,500 até 12-16; projeção ~$3,100. LSA deve apagar ~12-18 no limite. Decidir como segurar o teto; pausar PPC em 12-25 e 01-01? MiniSplit: pausar os 2 BROAD de pesquisa (staged).
+- [ ] **C&S:** ligação de 12-11 de motorista reclamando de caminhonete da C&S dirigindo perigoso perto da 287, ameaçou review negativa → avisar dono via AM. 353050671 ainda sem credit state (recheck 12-22).
+- [ ] **Proud Pops:** 9 mensagens LSA sem resposta no inbox (perdeu um vazamento 12-10 em 29 min) → quem responde LSA na PP? (pergunta nas notas da task). Electrician LSA voltou (seguro PASSED 12-16): ver leads em 12-21. YouTube: pausar Repair vs Replace + excluir live streams (staged).
+- [ ] **King's (12-24):** taps contando em dobro de novo (→ Secondary, staged), brand negatives no NB, domingo do NB.
+- [ ] **Spencer (12-22):** LSA a 56% do budget (oferta de leads, não teto); TSD avalia VAV 12-12 como não-fit e marca 2 booked (fu-161).
+- [ ] **LSA rating (fu-161, é nosso):** AS chamada 12-17 de inspeção pré-compra (ruim) + msgs NEW; PP patio-heater 12-16 + propane install; MA 3 cobrados não-lead (11-30 refrigeração, 12-07 hang-up 39s, dup 11-24); Spencer VAV.
+- [ ] **CallRail:** transcrição voltou vazia desde ~12-08 (C&S, Spencer, All Seasons). Checar se o Conversation Intelligence foi desligado.
+- [x] **Lilypad:** Edu pausou as 2 campanhas em 12-17 09:45 (fim do aviso, fu-194). Próximas tasks recorrentes = N/A, ou o Edu encerra como fez com a Hawkins.
+- [x] **Watt's Nov Review d167c796:** o Edu escreveu e submeteu (NB +$100/d live 12-16, leitura 12-30).
+- [ ] **Zen (12-17/12-18):** efeito do tCPA $150 no LSA, CPM do Winter Ready, GHL 12-09/12-10 → na próxima passada semanal da Zen.
+
 ## Tasks AT — rodada de 2026-12-11 (Zen Air 7-Day Google/Meta/LSA, todas fechadas)
 - [ ] **Zen LSA (12-17):** Pay-per-lead PMax sem lead desde 11-19, 32 impressões na semana. Ler o efeito do tCPA $150 que o Edu pôs em 12-10; se seguir perto de zero, olhar o perfil LSA na UI (status, verificação, reviews, horário). TSD avalia os 2 leads cobrados de 11-16 (fu-161).
 - [ ] **Zen Meta (12-17):** Winter Ready $46.45/lead, CPM subiu pra $95; só ~6 de 18 contatos FB no GHL estão na área. Staged: limitar a "people living in" / cortar ZIPs pros condados core, form com pergunta de ZIP, refresh do criativo se CPM > $80. Conferir no GHL os leads de 12-09/12-10 (0 contatos vs 4 leads Meta). Ritmo Dec ~$6.9k vs $2k aprovado → AM. Now Hiring ainda ativo (confirmar aprovação do cliente).
@@ -121,7 +151,7 @@ Conta 1854100356 nunca tinha sido checada (sem pasta, sem task 7-day no AT, 0 mu
 
 ## AT 2026-12-09: nenhuma task de rotina (só reviews/alinhamentos)
 - [ ] **Watt's Nov Review d167c796:** ciclo 11-15..12-14, call 12-16 → montar a linha de KPI em 12-15 (não submeter).
-- [ ] **MA Nov Review e7b88ae9:** abre 12-13 (rascunho local já existe). **Napps Nov Review 54fc3f18:** abre 12-21.
+- [x] **MA Nov Review e7b88ae9:** linha + notas escritas 12-17 (não submetida). **Napps Nov Review 54fc3f18:** abre 12-21.
 
 ## Tasks AT — rodada de 2026-12-08 (Gui; 6 de 6 rotinas completas: All Seasons 4, C&S 1, Spencer 1; detalhe e recs staged no log de cada cliente, entrada 12-08)
 - [ ] **All Seasons (URGENTE, Edu):** LSA gastando ~2.6x o semanal ($1,061 em 12-01..07, $133 por lead cobrado) → deve bater o limite mensal (~$1,950 a $64/dia) por volta de meados de dezembro e apagar. Dez 1-7 = $1,312 de $2,500. Decidir se $64/dia fica.

@@ -1,58 +1,60 @@
-# Mission Accomplished: November Review (LOCAL DRAFT, nothing written to AT)
+# Mission Accomplished: November Review (FINAL, written to AT 2026-12-17, stage NOT submitted)
 
-AT task e7b88ae9-b5fc-48d6-8152-4a772393879e "November Review", stage Performance Reporting (Gui), status not_started. Cycle 2026-11-13 to 2026-12-12, call 2026-12-14 13:30 UTC (6:30 AM Arizona). AM stage completed 11-30 14:31 UTC, no intake notes.
-Built 2026-11-30 (Gui, via Claude) with data through 2026-11-29: the cycle is only about half done (17 of 30 days), so the KPI row is NOT created yet.
-**Refresh before the call:** pull 11-13..12-12 on 2026-12-13 (or 12-12 evening with data through 12-11), run the LSA call transcript pass and the GHL check of the Meta leads, then write the KPI row + `additional_paid_ads_notes` (Edu submits). Existing rows on the client: only 63ad875f (10-09..11-07); no row for this period yet.
+AT task e7b88ae9-b5fc-48d6-8152-4a772393879e "November Review", stage Performance Reporting 5271a47d (Gui), still not_started (Edu submits). Cycle 2026-11-13 to 2026-12-12, call was 2026-12-14 13:30 UTC. No twin review task for MA (checked 12-17).
+Written 2026-12-17 (Gui, via Claude) with the full cycle:
+- **KPI row 79545dfe-5fb4-444f-913f-6f69acb12663** (Client Performance KPIs, linked to the MA client field c72c4f7e): period 2026-11-13..2026-12-12, ad_spend 3787.62, qualified_leads 32, cpl 118.36, recommend_budget / agency_fees / total_spend blank, budget_rationale filled. Dupe check: only 63ad875f (10-09..11-07) existed for MA; eda3c269 (same dates) is Proud Pops.
+- **additional_paid_ads_notes** written TO Angela (summary + 4 asks + 1 FYI).
+(File name kept as -DRAFT.md on purpose; content is final.)
 
-## Data 11-13..11-29 (provisional)
+## Final data 11-13..12-12
 
-| Channel | Spend | Leads | CPL | Source |
+| Channel | Spend | Qualified leads | CPL | Source |
 |---|---|---|---|---|
-| Meta (Brian's acct 2671066020034494) | $1,406.40 | 12 form leads (platform count) | $117.20 | Meta MCP, campaign level |
-| LSA (4904262993) | $400.94 | 6 charged (3 messages + 3 calls), + 2 uncharged 45s calls | $66.82 per charged lead | GAQL daily cost + local_services_lead |
+| Meta (Brian's acct 2671066020034494) | $2,680.42 | 20 (Meta counts 26) | $134.02 | Meta MCP + GHL contacts (AT HighLevel) |
+| LSA (4904262993) | $1,107.20 | 12 of 17 leads | $92.27 | GAQL daily cost + transcripts |
 | Google PPC (8634274092) | $0 | 0 | n/a | all campaigns paused since 2026-07-07 |
-| **Total** | **$1,807.34** | **18 provisional** (12 Meta + 6 LSA) | **$100.41** | |
+| **Total** | **$3,787.62** | **32 = 29 new + 3 existing** | **$118.36** | |
 
-Old Meta account 79203382: $0 in the cycle (awareness paused 10-30).
+Old Meta acct 79203382: $0. Prior cycle (row 63ad875f): $1,426.27 / 7 / $203.75.
 
-**Meta by campaign (11-13..11-29):**
-- TuneUp-35 120250401886560094 (now $40/d): $451.30 / 7 leads / $64.47, reach 3,693, freq 2.93, 60 link clicks.
-- Replacement 120250401885960094 ($60/d): $827.87 / 5 leads / $165.57, reach 4,409, freq 2.20, 190 link clicks (many clicks, few form completions: Higher Intent form with 3 questions).
-- Retargeting-Proof 120250401887000094: $127.23 / 0 leads, freq 5.15 on ~360 people, PAUSED by Edu 11-24.
-- Delivery gaps from card declines: 11-13 and 11-15 $0, dark 11-16 10:36 AM to late 11-17; billing stable since 11-19. Brian raised budgets to $100/d himself on 11-17; Edu 11-24 moved Retargeting's $15 + $10 into TuneUp ($25 to $40), total still $100/d.
-- Leads land in GHL (mapping verified 11-19, tags fb-ma-tuneup / fb-ma-replacement). Outcomes (booked or not) NOT checked yet.
+**Meta by campaign (Meta platform numbers, then GHL-verified):**
+- TuneUp-35 120250401886560094: $961.37, 12 platform leads ($80.11), 11 in GHL in-area ($87.40). Freq 3.75.
+- Replacement 120250401885960094: $1,591.82, 14 platform leads ($113.70), 9 counted ($176.87) = 7 new in-area contacts + 2 existing contacts (earlier Facebook leads from 2025) who re-submitted the form (11-23 Bullhead, 12-06 Fort Mohave). 2 new contacts with out-of-state ZIPs not counted (96720 Hawaii 11-23, 89441 Sparks NV 12-08). Timing answers of the 7 new in-area: 4 "1-3 months", 1 ASAP, 2 "just getting prices".
+- Retargeting-Proof 120250401887000094: $127.23 / 0, paused 11-24 (Edu).
+- Nov 1-30 Meta $1,537.88 / 12 leads vs $1,500 approved (Nov 9-30). Dec 1-12 $1,164.01 / 14 leads, no written approval for December.
+- ⚠ **GHL sync broken since 12-08:** last Facebook contact 12-08 19:55 UTC; Meta recorded 10 leads 12-10..12-16 (12-10 1, 12-11 4, 12-13 2, 12-15 1, 12-16 2), 0 new or updated Facebook contacts in GHL since 12-09. Also since 11-25 the Facebook contacts arrive with NO fb-ma tags and NO pipeline opportunity (tags + 1 open opportunity through 11-24). Asked Angela to have Mo check (ask 2).
+- GHL outcomes: no Facebook contact shows a booked stage (opportunities open stage 1 or none) → bookings asked from ServiceTitan via Angela (ask 3).
+- Billing: card declines 11-13, 11-15, 11-16 10:36 AM to 11-17; clean since 11-19 (Meta now bills in ~$223-250 charges: 12-09, 12-11, 12-12, 12-14, 12-16).
+- After the cycle: **12-16 4:40 AM (Jonathan Bannister = Edu, ads MCP)** TuneUp $40 → $25/d, Replacement $60 → $75/d (total still $100/d).
 
-**LSA leads in the cycle (calls not transcribed yet):**
-| Date | Type | Charged | Google status | What we know |
+**LSA (4904262993):** classic LSA campaign 21160819856 $941.18 (11-17 $52.75, 11-19 $111.92, 11-24 $205.72, 11-25 $30.55, 11-30 $60.61, 12-02 $224.27, 12-07 $194.99, 12-08 $60.37), then Google migrated it to **Pay-per-lead PMax 24618661423** (first impressions 12-08; $82.40 on 12-09, $83.62 on 12-11 in the cycle); old LSA campaign now PAUSED, budget figure $1,142.86/d on both. 12-12 Brian added 6 account-level sitelinks (change_event, his own login).
+
+**LSA leads in the cycle (17; 15 charged, 2 free), transcribed locally (faster-whisper small.en):**
+
+| Date | Type | Charged | Google status | Outcome |
 |---|---|---|---|---|
-| 11-17 | Message | yes | DECLINED | heating + cooling maintenance quote; office declined, only the auto-reply went out. Reads as a real request |
-| 11-19 | Message | yes | ACTIVE | rooftop AC / heat pump blower wheel cleaning quote; AI bot asked for a phone 4x, no reply |
-| 11-19 | Message | yes | ACTIVE | heating unit not pulling gas, system under 5 yrs; AI bot asked for a phone, no reply |
-| 11-23 | Call 45s | no | ACTIVE | unknown, not transcribed |
-| 11-23 | Call 45s | no | ACTIVE | unknown, not transcribed |
-| 11-24 | Call 149s | yes | ACTIVE | AC repair |
-| 11-24 | Call 114s | yes | ACTIVE | AC repair, 27 min after the previous one (maybe the same caller) |
-| 11-25 | Call 290s | yes | ACTIVE | HVAC maintenance |
+| 11-17 | Message | yes | DECLINED | ⏳ heating + cooling maintenance quote, only the auto-reply went out |
+| 11-19 | Message | yes | ACTIVE | ⏳ rooftop AC/heat pump blower wheel cleaning quote, AI bot asked for phone 4x, no reply |
+| 11-19 | Message | yes | ACTIVE | ⏳ heater not pulling gas (system <5 yrs), AI bot asked for phone, no reply |
+| 11-23 | Call 45s | no | ACTIVE | ❌ freight delivery driver |
+| 11-23 | Call 45s | no | ACTIVE | ❌ auto body shop about Brian's truck |
+| 11-24 | Call 148s | yes | ACTIVE | ⏳ Blythe tenant, heater out; landlord must call to authorize |
+| 11-24 | Call 113s | yes | ACTIVE | ❌ duplicate: tenant's mother about the same Blythe job |
+| 11-25 | Call 289s | yes | ACTIVE | ✅ property manager (Ehrenberg RV/mobile park, existing customer): estimate for 2 mobile-home AC replacements booked for 12-01 |
+| 11-30 | Message | yes | ACTIVE | ❌ hotel commercial kitchen refrigeration (service not offered) |
+| 12-02 | Call 718s + 130s | yes | ACTIVE | ⏳ Blythe homeowner, ~20-yr AC, compressor out, home warranty wants a non-matching compressor; wants a second opinion, will call Brian back (replacement candidate) |
+| 12-02 | Message | yes | ACTIVE | ⏳ AC tripping the breaker; replied "Hi", bot asked for phone, no human follow-up |
+| 12-07 | Call 444s | yes | ACTIVE | ✅ Kingman heater out, booked same day 11-2 (AI receptionist "Tina" answered first; caller asked price 4x and asked for an agent) |
+| 12-07 | Call 39s | yes | ACTIVE | ❌ hung up after the AI greeting |
+| 12-08 | Message | yes | ACTIVE | ⏳ rental heat pump no heat (<5 yrs), only the auto-reply went out |
+| 12-09 | Call 194s | yes | ACTIVE | ✅ Fort Mohave, two 4-ton rooftop units no heat, booked same day |
+| 12-11 | Call 172s | yes | ACTIVE | ✅ Lake Havasu duct cleaning + plenum insulation, booked same day |
+| 12-11 | Message | yes | ACTIVE | ⏳ duct cleaning for a double-wide in Salome AZ (edge of area) |
 
-Spend by day: 11-17 $52.75, 11-19 $111.92, 11-24 $205.72, 11-25 $30.55, all other days $0 (weekday-only schedule, Thanksgiving 11-26/27). The 11-11 declined message (prior cycle) credit is still PENDING. 11-30 charged message = hotel asking about commercial kitchen refrigeration (outside this window so far; same type as the 10-20 non-lead): rate it under fu-161.
-Provisional LSA qualified count = 6 (3 messages read as real requests + 3 charged calls). Could drop to 5 if the two 11-24 calls are one person, and the 2 uncharged 11-23 calls could add up to 2. Existing customers count (labelled) once transcribed.
+Qualified = 12 (4 booked + 8 open; 1 existing customer). Not leads = 5 (2 free calls + 3 charged: refrigeration, 12-07 hang-up, 11-24 duplicate). Lead rating/marking = TSD's job under fu-161 (not done in this read-only pass). The 11-11 declined message (prior cycle) was CREDITED 12-06. After the cycle: charged calls 12-15 + 12-17, free call 12-16.
 
-## Draft row (fill at refresh, NOT written)
-- period_start_date 2026-11-13, period_end_date 2026-12-12
-- ad_spend = Meta + LSA (PPC $0); today $1,807.34 through 11-29
-- agency_fees / total_spend blank (as on 63ad875f)
-- qualified_leads = verified count after the transcript + GHL pass; today 18 provisional
-- cpl = ad_spend / qualified_leads; today $100.41
-- recommend_budget: blank unless Brian gives a written December number (see open questions)
-- budget_rationale: "Data through <date>, refreshed before the call." + short version of the notes
-
-## Notes draft (for additional_paid_ads_notes, written TO Angela at refresh)
-- Facebook relaunch: first full cycle in Brian's own ad account. $35 tune-up ads are the cheapest leads (~$64 each), replacement leads cost ~$165 each. [refresh numbers]
-- LSA: weekday-only, low volume; message leads where the AI scheduler asked for a phone number and nobody followed up by hand. [refresh after transcripts]
-- Asks to Angela (only what is still open at refresh): Brian's written December budget; how the Facebook leads turned out (booked or not, from ServiceTitan / GHL); human follow-up on LSA message leads the bot can't close.
-
-## Open questions
-1. **December budget needs Brian's written OK.** Approval on file = $1,500 for Nov 9-30 (60/25/15, AT 94b40e4b). Brian raised it to $100/d himself on 11-17 (~$3k/mo) but nothing is written for December. From 12-01 every day at $100/d is spend without written approval: Edu decides whether to hold, cut or pause until Brian answers (via Angela).
-2. **Replacement decision is Edu's (12-01 hold rule).** Replacement $165.57/lead this cycle ($135.85 last week) vs TuneUp $64.47 (but $93 last week at $40/d). Options staged: lighter Replacement form (fewer questions) at the same total, or shift Replacement money to TuneUp. Retargeting stays paused.
-3. Financing ad set 120250401888610094 still paused with 0 ads (needs Hector's winter $125/mo static); ServiceTitan "Marketing Pro Ads" dataset still not on the account.
-4. Lead outcomes: none of the 12 Meta leads or the LSA leads have a booked/not booked outcome we can see. Check GHL opportunities before the row; ask Angela for ServiceTitan bookings only if GHL doesn't show it.
+## Open questions (for Edu)
+1. **Recommended budget left blank** (same as 63ad875f): Brian has never put a total in writing. Data supports keeping Meta + LSA running; the run rate is ~$100/d Meta + LSA (~$3.8k per 30 days this cycle). Edu decides whether to put a number in recommend_budget once Brian answers.
+2. **Meta → GHL broken since 12-08** (ask 2 to Angela): the 10 leads 12-10..12-16 sit only in Leads Center. Worth exporting them by hand for the office if Mo can't fix it fast.
+3. Edu's 12-16 shift toward Replacement ($75/d) while Replacement costs ~2x TuneUp per verified lead ($176.87 vs $87.40): presumably for replacement intent; read it at the next weekly pass.
+4. Financing ad set 120250401888610094 still paused with 0 ads; ServiceTitan "Marketing Pro Ads" dataset still not on the account.

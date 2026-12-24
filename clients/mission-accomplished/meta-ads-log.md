@@ -8,6 +8,20 @@
 
 ---
 
+## 2026-12-21 — AT tasks (Gui, via Claude)
+
+**Scope:** read-only (Meta MCP + activity log + GHL contacts via AT), no account changes. 7-Day Meta task completed.
+
+- **Week 12-14..12-20 vs 12-07..12-13 (2671066020034494; old 79203382 $0 in December):** $740.94, 14,436 impr, reach 6,255, freq 2.31, CPM $51.33, CTR 1.77%, **10 form leads, CPL $74.09** (prior $698.25 / 9 / $77.58).
+- **By campaign (first full week on Edu's 12-16 4:40 AM budgets):** TuneUp ($25/d) $219.09 / 4 / **$54.77**, freq 1.92; Replacement ($75/d) $521.85 / 6 / **$86.98**, CTR 1.87%, 112 link clicks, freq 2.12; Retargeting paused. No fatigue.
+- Billing: $250 charges 12-14, 12-16, 12-19, no failures. No other changes since 12-16.
+- ⚠ **GHL:** HighLevel contacts_search (location LKdfe0eLSyzvXvMTI3aZ, dateAdded 12-07..12-21) returns only 6 contacts, newest 12-08 19:55 UTC. None of this week's 10 Meta leads reached GHL, and no contact of ANY source since 12-08 → whole intake stalled, not only the FB sync. Leads only in Meta Leads Center. Raised to Angela (Mo) in the 12-17 review notes; still open.
+- **December 1-20:** $2,034.22 / 26 leads ($78.24); at $100/d lands ~$3,100, no written December OK from Brian.
+- **Staged, not applied:** GHL intake fix + Leads Center export to the office meanwhile (urgent, AM/Mo); December budget in writing; hold the 12-16 split one more week; carried Financing ad set + ST dataset.
+- KPI - Meta row 20210065 ($740.94 / 10 / $74.09 / CPM 51.33 / CTR 1.77 / Mixed). Task: https://app.agencytitan.com/tasks/instance/6746da0c-2840-4e21-84ab-5be499287779
+
+---
+
 ## 2026-11-30 — AT tasks (Gui, via Claude)
 
 **Scope:** read-only (Meta MCP + activity log), no account changes. 7-Day Meta task completed.

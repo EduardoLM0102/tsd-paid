@@ -8,6 +8,9 @@ metadata:
   modified: 2026-09-29T15:52:46.763Z
 ---
 
+⚑ 12-21 7-Day (Gui): ⚠ GHL has NO contact of ANY source since 12-08 19:55 UTC (0 of 10 Meta leads this wk) = intake stalled (Zen broke same day, Meta→GHL); Meta $741 / 10 / $74 (TuneUp $55 at $25/d, Replacement $87 at $75/d, Edu's 12-16 split); LSA PPL $182 / 3 charged ($61); PPC $0; Dec 1-20 $2,862, still no written OK from Brian; KPI c49c0306 / ccb351e6 / 20210065; revisit GHL 12-23.
+⚑ 2026-12-17: Nov Review e7b88ae9 row 79545dfe ($3,788 / 32 / $118; Meta 20 GHL-verified $134, LSA 12/17 $92) + notes to Angela, NOT submitted (call was 12-14); LSA moved to Pay-per-lead PMax 24618661423 ~12-08; ⚠ Meta→GHL dead since 12-08 (10 leads only in Leads Center) + no fb-ma tags/opps since 11-25 (Mo via Angela); Edu 12-16 TuneUp $25 / Replacement $75; Brian added 6 sitelinks 12-12; Dec $100/d still no written OK; 14-Day Google N/A ($0).
+
 ⚑ 12-07 7-Day Google N/A (Gui): PPC $0 (KPI 8cb108fc); LSA wk $193.81 / 3 charged ($64.60), 11-11 declined msg now CREDITED; Meta wk $705 / 7 leads ($100.71): TuneUp $69.78 at $40/d, Replacement $141.96 at $60/d, still $100/d in Dec (written OK open); a MA KPI-Meta row dff88ed6 dated 12-07 was created by someone else (not Gui's run).
 ⚑ 11-30 Nov Review e7b88ae9 (cycle 11-13..12-12, call 12-14): LOCAL draft only (clients/mission-accomplished/strategy-review-nov-2026-DRAFT.md, 11-13..29 $1,807 / 18 / $100), no AT row yet; refresh + row 12-13 after LSA transcripts + GHL outcomes.
 ⚑ 11-30 7-Day (Gui): Meta wk $713 / 6 leads / $119; TuneUp $93 at $40/d (was $40 at $25), Replacement $136 → shift to TuneUp no longer clearly better, lighter Replacement form = cleaner test (Edu 12-01); Nov Meta lands ~$1,530 vs $1,500; Dec $100/d needs Brian's written OK; LSA wk $236 / 3 calls, Nov $673 / 10 charged, 7 leads unmarked + 11-30 refrigeration msg = likely non-lead (fu-161); PPC $0; KPI 6a6d7cd4 / 93e5f8bf / 641d711d.

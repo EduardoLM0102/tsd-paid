@@ -74,3 +74,15 @@ Read-only; nothing changed. 7-Day Meta task completed, KPI - Meta row 4285a547 (
 - **Staged:** frequency ask via AM (Edu's call), heating-season video, Edu to decide on the $0 TSD_04.24 + 2022 giveaway campaigns. Revisit 2026-12-14.
 
 Task: [7d Meta](https://app.agencytitan.com/tasks/instance/6c6a9afb-09e5-4ead-9d81-bf55ab2b5140)
+
+## 2026-12-21 — AT tasks (Gui, via Claude)
+
+Read-only; nothing changed. 7-Day Meta task completed, KPI - Meta row f3a2b507 (cost_per_result = cost per ad recaller, lead_quality Good, following Edu's 12-15 row f832d2f2).
+
+- **7d (12-14..12-20):** ARL awareness only (`TSD_2026-06-18_AWARE_META_Brand_Longview_ARL`, 1-mile Longview fence, $5/d): $34.89, 7,352 impr, reach 3,221, freq 2.28, CPM $4.75, CTR 0.35%, 160 recallers ($0.22), 0 leads (prior $34.12 / reach 3,423 / freq 2.09 / CPM $4.77 / 150).
+- Ads: ComfortOurPromise $15.99 / 90 (46% of spend), HVACAwareness $8.39 / 50 (CTR 0.44%), TrustedPlumbing $5.69 / 40, NewSystem $4.82 / 30; ad freq 1.46-1.81, no fatigue. Dec 1-20 Meta $98.62.
+- Still under 3x/wk (fifth fence week). Activity log since 12-06: 12-08 campaign rename (Edu via ads MCP), 12-18 billing. TSD_04.24 lead + 3 old giveaway campaigns still ACTIVE at $0.
+- Context: Edu paused all Google Nonbranded 12-15 (see google-ads-log 12-21).
+- **Staged:** 3x/wk budget ask only with client written OK (Edu's call); heating-season video; Edu to decide on the $0 lead/giveaway campaigns. Revisit 2026-12-28.
+
+Task: [7d Meta](https://app.agencytitan.com/tasks/instance/75ed3ef1-1e1a-421d-878e-a0780f96368f)

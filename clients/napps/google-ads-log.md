@@ -1030,3 +1030,21 @@ Read-only on all accounts; everything below is staged. 7-Day Google completed, f
 
 Revisit 2026-12-14: Tyler campaign first full week, split, any new-customer PPC call.
 Task: [7d Google](https://app.agencytitan.com/tasks/instance/39ab673e-e661-4835-a98a-0c11fc67971c). Meta in meta-ads-log.md.
+
+## 2026-12-21 — AT tasks (Gui, via Claude)
+
+Read-only on all accounts; everything below is staged. 7-Day Google + 7-Day LSA completed, notes in the task fields + KPI rows (Google e75a158f, Unclear; LSA 103a4a4d). Scripts in the run scratchpad r1221: `np_extra_1221.py`, `np_geo_1221.py`, `np_lsadec_1221.py`. CallRail checked (agency key worked; use `MSYS_NO_PATHCONV=1` in Git Bash or `/calls.json` gets mangled into a Windows path).
+
+**Changes since 12-07 entry (change_event, all Edu via API):** 12-08 renames to the TSD convention (Branded = `TSD_2026-03-22_BRANDSEARCH_SEARCH_All_Longview`, Plumbing = `TSD_2026-05-06_LEAD_SEARCH_Plumbing_Longview`, Heating = `TSD_2026-07-21_LEAD_SEARCH_Heating_Longview`, Tyler = `TSD_2026-12-02_LEAD_SEARCH_Heating_Tyler`); 12-09 40 PHRASE negatives (Plumbing: c woods, goettle, arrow plumbing, bird dog, peter paul, richard parker; Heating + Tyler: c woods, alford and pace, jacks, haskins, milestone, southern air, right temp, torres, jd ac, res air, shawnee, warren ac, brooks, corgi ac, acton mechanical, master service, a us air conditioning); **12-15 06:10 UTC all 3 Nonbranded campaigns PAUSED** = option (a) of Edu's 12-15 KPI row 0b99d013 ("stop Nonbranded, run Branded + LSA + the Meta fence"; Nonbranded since the 10-27 relaunch ~$3,495 / 8 real leads / 2 booked). Edu also logged 12-15 rows for LSA (a06632aa) and Meta (f832d2f2).
+
+**7-day Google (12-14..12-20 vs 12-07..12-13):** $138.36 / 11 clk / 0 primary conv / CPC $12.58 / Search IS 41.32% (prior $375.94 / 23 / 1). Branded $45.43 / 6 clk (IS 76%, rank-lost 24%); Nonbranded $92.93 / 5 clk, all on 12-14 before the pause. weekly_kpi counted BRANDSEARCH as unbranded: split fixed by hand.
+- 0 call_view calls; 5 secondary Click to call taps on Branded (4 on 12-18); CallRail 20 calls all GMB/organic, 0 on the Ads number 903-289-7073 → 0 PPC leads.
+- Branded ~$6/d of $60; brand IS 20-50% on 12-17/19/20 on 1-3 impressions (rank, $10 ceiling): watch only.
+- 'napps specials' BROAD matched 'best way to clean return air vents' ($0).
+- **December 1-20:** Google $994.71 (Plumbing $493.31, Heating $298.48, Branded $111.45, Tyler $91.47) + LSA $2,098.84 + Meta $98.62 = **$3,192.17** (plan presented 11-19 ~$5,300/mo, Google ~$3,200). With Nonbranded off Google runs ~$6/d, so December lands under plan.
+- **Staged:** hold (Nonbranded stays off, Edu's call); AM/client to hear that Nonbranded is paused and the Google share is unspent, any move to LSA/Meta needs written OK (LSA isn't budget-limited, 67% of budget); 'napps specials' BROAD → PHRASE; tracking task (GHL Form Fill 0 since 08-25) only matters if Nonbranded returns.
+
+**LSA 9239407401 (7d, classic LSA):** $727.99 / 10 charged (7 calls + 3 msgs) = $72.80 (prior $812.27 / 13 / $62.48), 7 free calls, top 99.26%, 67% of 7 x $154.29 (lead-limited; marked Underspending like Edu's 12-15 row). All 16 recordings transcribed locally (`_pessoal/call-wins/np-napps-lsa-1221/`, details in lsa-call-wins-log.md): 9 distinct charged leads, 5 booked (12-14 new heating repair, 12-16 heat pump replacement estimate, 12-17 realtor sewer scope, 2 existing customers), 0 junk; 12-16 15:19 + 12-17 11:06 = same sewer scope job charged twice; 12-17 08:24 booked then cancelled; 12-17 drain + 12-18 mini-split messages NEW with no reply visible. Job mix by transcript 5 HVAC / 5 plumbing, though Google filed 4 under bathroom remodeling (2 plumbing + 2 HVAC). Lead statuses not maintained; TSD will rate/mark under fu-161.
+
+Revisit 2026-12-28: Branded calls/IS, December total vs plan, LSA messages answered.
+Tasks: [7d Google](https://app.agencytitan.com/tasks/instance/224690bc-9d54-43ca-99ed-03de52ef58dc) · [7d LSA](https://app.agencytitan.com/tasks/instance/4d68dd6e-24cd-429f-bc9a-bba8b1ac99fc). Meta in meta-ads-log.md.

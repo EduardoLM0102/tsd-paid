@@ -1771,3 +1771,22 @@ Read-only, nothing changed. Week 11-30..12-06 vs 11-23..11-29 (prior week = Than
 KPI rows 2026-12-07: Google 75f52040 (Mixed), LSA 0f05226a. Tasks completed:
 https://app.agencytitan.com/tasks/instance/c63942a9-3089-4054-86fb-e195c93022cf (7-day Google),
 https://app.agencytitan.com/tasks/instance/5726f9d8-5701-4302-93ab-3c8f80b71227 (7-day LSA).
+
+## 2026-12-21 — AT tasks (Gui, via Claude)
+
+Read-only, nothing changed. Week 12-14..12-20 vs 12-07..12-13 = first week of the NB +$100/d step (Edu, $405 → $505 on 12-16 05:54 UTC): early read only, formal read 12-30. Calls checked with CallRail's own transcripts (WR acct 537241053, 235/263 calls transcribed; Call Extension PPC matched to call_view by timestamp, website calls by utm_campaign); pull kept in session scratch only (PII). Edu logged his own 12-15 KPI rows for 12-08..12-14 (Google 9bab9d2f, LSA 5fe69427, Meta 1c07fc60).
+
+**7-day Google (PPC only, '[LSA]' PPL 24425981973 excluded; branded split fixed by hand, weekly_kpi.py counted the renamed BRANDSEARCH campaign as unbranded):** $3,170.82 / 236 clk / 41 conv / $77.34, CPC $13.44, CVR 17.37% (prior $2,442.34 / 23 / $106.19). 41 = 24 Calls from ads + 11 forms + 6 Phone Call.
+- Branded $60: $232.68 / 11 / $21.15, IS 96%, ~$33/d. Transcribed: 2 new booked (outlet move, recessed patio outlet), 3 existing with new work, 3 admin, 4 no conversation (~$116/new booked, ~$47/real lead).
+- NB: $2,938.14 / 30 / $97.94, CPC $15.55, IS 44%, budget-lost 8%, rank-lost 48%. Ad groups: General $1,669.87 / 17, Emergency $464.25 / 4, EV $402.07 / 6, Generator $199.80 / 0, Panel $192.43 / 3, Surge $9.72. Calls: 10 real (6 new booked, 3 open new, 1 existing w/ new work booked); not leads: Tesla owner (via 'tesla of tulsa', negged 12-15), 2 wrong numbers, pool company chasing a repair bill, commercial spa referred to Adair, job seeker x2, PHEV battery check; 3 admin, 5 no conversation, 1 EV booking cancelled. **Real CPL ~$163 incl. 8 unverified forms / ~$294 calls only / ~$490 per new booked** (Edu 12-15: ~$153 / $255).
+- Budget step early read: 12-16..12-20 NB $2,200.76 / 20 conv, ~$440/d (87% of $505); budget-lost 0 on 4 of 5 days, rank-lost 50-58% → the extra $100/d is Ad Rank-limited.
+- Waste: non-WR names after 12-15 negs $107.91 (ico tulsa $60.47, right way, extreme, ideal, elite, dave's, outlaw, genesis 13 electric); car/EV-product $121.44 ('mobile charging service near me' $86.97 passes the 'mobile charger' neg); handyman near me $27.89. 'electrician companies near me' $179.50 / 2 clk; 'electrical contractor' PHRASE $378.60 / 1 conv; 'electrical repair' QS3 $459.01 / 5.
+- change_event: Edu 12-08 6 PHRASE negs + renames; 12-15 13 PHRASE negs (his staged list); 12-16 NB budget $505.
+- Dec 1-20 Google $18,899.74 (Branded $548.60, NB $7,547.36, LSA $10,803.78) → ~$29.3k straight line vs $29,900 plan (~$28.0k at this week's run rate).
+- Staged: hold NB $505 to 12-30; NB PHRASE negs ico tulsa, right way/extreme/ideal/elite/outlaw electric, mobile charging, electric car company, aep, handyman; 'electrical contractor' CPC ceiling/pause; 'electrical repair' QS3 (open since 11-16).
+
+**7-day LSA ('[LSA]' PPL 24425981973):** $2,464.26 / 38 charged (29 calls, 9 msg) / $64.85 (prior $4,778.69 / 68 / $70.27); 49 leads incl. 11 uncharged; impr 3,043 (3,489); ~$352/d vs $1,714/d API budget (demand-limited). Statuses not maintained; TSD rates under fu-161. 'Tulsa LSA' tracker transcripts: 18 of 29 charged calls real; 11 for the fu-161 list: commercial 12-14 11:42, 12-15 08:22, 12-17 12:36, 12-18 10:09; third party 12-14 14:09, 12-14 14:20, 12-18 15:42; generator service 12-17 11:08; existing job follow-up 12-18 14:52; no conversation 12-17 08:00, 12-20 15:48 (CT).
+
+KPI rows 2026-12-21: Google 7d810730 (Good), LSA df7112dc (On Pace, top impression blank), Meta cfaa65ee. Tasks completed:
+https://app.agencytitan.com/tasks/instance/eb3a80e3-c031-4b61-a840-7c5718f52352 (7-day Google),
+https://app.agencytitan.com/tasks/instance/8cc14fc0-1b7f-48c0-b47a-8df851786a21 (7-day LSA).

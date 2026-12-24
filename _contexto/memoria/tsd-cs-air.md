@@ -8,6 +8,9 @@ metadata:
   modified: 2026-09-08T01:44:18.707Z
 ---
 
+⚑ 12-24 7-Day (Gui): Branded $119 / 2 taps, 0 ad calls → 0 verified service leads 2nd week; 'c&s air products' 25% of spend ('products' neg staged since 10-27); LSA $158 / 1 charged (capacitor price shopper, open), 41% of budget; Dec 1-23 Google $1,092 vs $5,500/mo on AT; 353050671 still no credit state; Meta N/A (no C&S acct shared, task switch-off for Edu); KPI f063b046 / f9d15a3d / 5f4bec52.
+⚑ 2026-12-17 7-Day (Gui): Branded $213 / 5 conv but 0 real service leads (12-11 driver complaint about a C&S truck + negative-review threat → AM, job seeker, GC job logistics); LSA $168 / 1 charged (ductwork quote, open), 44% of budget; Dec 1-16 Google $815; 353050671 still no credit state; CallRail transcription empty this week (local whisper); KPI 55e2b0d1 / 48651d09.
+
 ⚑ 2026-12-10: Lennox credits RESOLVED: the 6 charged 11-18 calls went CREDITED 12-08 23:28 UTC (353131002 credited 12-06); only 353050671 still has no credit state (check in the UI). The UI escalation is no longer needed.
 
 ⚑ 12-03 7-Day + 14-Day Google, 7-Day Meta N/A (Gui): Branded wk $149 / 7 Google conv but only 2 real service leads by CallRail transcript (both existing customers, ~$75 each); 3 receipt calls from one customer on Black Friday (line message-only, caller unhappy) + vendor + wrong number inflate 'Calls from ads'; no serving 11-28/29; both RSAs now AVERAGE; LSA wk $130 / 2 charged; ⚠ Lennox credits 15 days unresolved (6 + 353131002 PENDING, 353050671 no state, 0 credited) → escalate in LSA UI 12-04; still no Meta acct; KPI 15114503 / d5e7b9c6.

@@ -95,3 +95,34 @@ Pulled with pull_lsa.py from all 3 profiles; 22 recordings transcribed locally (
 - **Nov 27 18:29 · main message · plumber · NEW, charged** — Replace tank bolts and gasket on a leaking toilet. ⏳ Open.
 
 **Cycle tally 11-06..11-29 (44 leads, 38 charged):** 4 new booked, 4 existing customers (3 booked, 1 open), 28 open, 8 not leads → **36 counted** (32 new + 4 existing). All 15 message leads since 11-16 have no advertiser reply in the LSA inbox (status NEW). 27 of 34 main-profile leads are plumbing.
+
+## 2026-12-17 — Weekly pass (AT 7-Day LSA, week 12-10..12-16), 13 leads
+
+Pulled with pull_lsa.py (main 1051843378 + HVAC 6621969129; electrician 7261668241 had 0 leads); 4 recordings transcribed locally (faster-whisper), messages read from the LSA thread. Electrician insurance re-verified: FAILED 10-26, new document PASSED 12-16.
+
+- **Dec 10 08:45 · main message · plumber (find leak) · NEW, charged** — Continuous leak, water shut off since the day before, home-warranty visit set for that evening, asked if someone could come sooner. 29 minutes later by SMS: "Never mind... I'll just wait". No business reply in the inbox. ❌ Lost (real lead, no response).
+- **Dec 10 11:28 · main call 568s · plumber · ACTIVE, not charged** — VIP member, leaking master shower head; booked Mon 12-14, 12 to 4. ✅ Existing customer, booked.
+- **Dec 10 17:03 · main message · plumber (garbage disposal) · NEW, charged** — Disposal won't turn on, quote. ⏳ Open.
+- **Dec 11 14:34 · main call 487s · hvac · ACTIVE, not charged** — Son calling for his elderly parents (former My Favorite Service customers): gas hose leaking at the air handler, valve off, no heat; $69 heating special, booked Tue 12-29, 1 to 5. ✅ Existing customer, booked.
+- **Dec 14 09:06 · main message · plumber · NEW, charged** — Toilet bulb and flapper replacement. ⏳ Open.
+- **Dec 14 10:06 · main message · plumber · NEW, charged** — New kitchen-sink valves keep leaking, wants them redone. ⏳ Open.
+- **Dec 15 09:35 · main message · plumber (find leak) · NEW, charged** — Vacant house, meter shows usage, quote to find a yard leak. ⏳ Open.
+- **Dec 15 11:15 · main message · plumber (other) · NEW, charged** — Overdue sprinkler backflow test, city of Seguin threatening shutoff. ⏳ Open (urgent).
+- **Dec 15 13:11 · HVAC call 213s · ACTIVE, charged** — New customer, duct cleaning, wants a price by phone; offered a free on-site estimate, worried about upselling, not booked on the call. ⏳ Open (real).
+- **Dec 15 14:21 · main message · bathroom remodeling · NEW, not charged** — Review-selling spam. ❌ Spam.
+- **Dec 15 14:44 · main message · plumber (pipe repair) · NEW, charged** — Leak with water surfacing in the yard. ⏳ Open.
+- **Dec 16 08:10 · main message · plumber (water heater install) · NEW, charged** — Propane heater install at a mobile home, heater outside. ⏳ Open if Proud Pops does it; else not a lead (rate under fu-161).
+- **Dec 16 10:03 · HVAC call 81s · ACTIVE, charged** — Two stand-alone propane patio heaters won't turn on; Proud Pops doesn't service those, referred to an appliance shop. ❌ Not a service offered. Charged: rate under fu-161.
+
+**Week tally (13 leads, 10 charged):** 2 existing customers booked, 8 open real requests (incl. the propane install pending scope), 1 lost for no reply, 2 not leads (patio heaters, spam). No business reply in the LSA inbox on any of the 9 messages.
+
+## 2026-12-21 — Weekly pass (AT 7-Day LSA, week 12-14..12-20), 4 new calls
+
+Pulled with pull_lsa.py (main 1051843378, HVAC 6621969129, electrician 7261668241); new recordings transcribed locally (faster-whisper). The 12-14..12-16 leads are in the 12-17 entry above. No new messages 12-17..12-20; still no business reply in the LSA inbox on the 12-14..12-16 messages.
+
+- **Dec 18 11:23 · main call 148s · plumber · ACTIVE, charged, credit PENDING** — Neighbor calling for a homeowner with a toilet leaking at the base, in Charlotte TX; the CSR checked and it is outside the coverage area. ❌ Out of area.
+- **Dec 18 12:43 · main call 79s · hvac · ACTIVE, charged** — Only the "please continue to hold while we try to reach an operator" message, caller hung up before anyone answered. ⚠️ Hold-only (missed). Charged: rate under fu-161.
+- **Dec 19 12:47 · electrician call 62s · ACTIVE, charged** — Smoke/fire alarm chirping, needs someone to turn it off; second call, the CSR had already taken her details and quoted $120 if they can make it today, no set time. ⏳ Open (real).
+- **Dec 19 12:50 · HVAC call 495s · clean ducts/vents · ACTIVE, charged** — New customer found Proud Pops online by reviews; $97 dryer vent cleaning special (also offered the $697 duct cleaning package), booked Tuesday 12-22, 12-2 window. ✅ Booked (new customer).
+
+**Week tally 12-14..12-20 (13 leads, 12 charged):** 1 new customer booked, 8 open real requests, 3 not leads (spam, patio heaters, out of area), 1 hold-only hang-up. Rate under fu-161: 12-16 patio heaters, 12-18 out of area, 12-18 hold-only.

@@ -2,6 +2,18 @@
 
 ---
 
+## 2026-12-21 — AT tasks (Gui, via Claude)
+
+**7-Day Meta (https://app.agencytitan.com/tasks/instance/95f193ad-75ea-4a42-87b0-abe6dbaa6da9), completed as N/A.** Week 12-14..12-20 vs 12-07..12-13. Re-checked 12-21: still no Proud Pops / Problem Solvers ad account shared with TSD's Meta login (all 3 pages of `ads_get_ad_accounts`, no further cursor). $0 both weeks. lead_quality Unclear, 4 checklist items ticked (reviewed, nothing applicable). KPI Meta row `c9778b40` ($0 / Unclear). Blocker (since 10-23): AM to get the account shared or confirm Meta is out of scope.
+
+---
+
+## 2026-12-17 — AT tasks (Gui, via Claude)
+
+**7-Day Meta (https://app.agencytitan.com/tasks/instance/c1dbb23b-0590-4308-9f61-0e86a80dec48), completed as N/A.** Week 12-10..12-16 vs 12-03..12-09. Re-checked 12-17: still no Proud Pops / Problem Solvers ad account shared with TSD's Meta login (all 3 pages of `ads_get_ad_accounts`, no further cursor). $0 both weeks. lead_quality Unclear, 4 checklist items ticked (reviewed, nothing applicable). KPI Meta row `abb69727` ($0 / Unclear). Blocker (since 10-23): AM to get the account shared or confirm Meta is out of scope.
+
+---
+
 ## 2026-12-04 — AT tasks (Gui, via Claude)
 
 **7-Day Meta (https://app.agencytitan.com/tasks/instance/3d95700c-1bee-4a88-8314-e7f427abfac4), completed as N/A.** Re-checked 12-04: still no Proud Pops / Problem Solvers ad account shared with TSD's Meta login (both pages of `ads_get_ad_accounts`). $0 11-27..12-03. lead_quality Unclear, 4 checklist items ticked (reviewed, nothing applicable). KPI Meta row `56e71263` ($0 / Unclear). Blocker (since 10-23): AM to get the account shared or confirm Meta is out of scope.

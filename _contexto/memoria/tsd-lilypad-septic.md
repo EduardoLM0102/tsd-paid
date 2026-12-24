@@ -8,6 +8,8 @@ metadata:
   modified: 2026-08-30T16:20:25.862Z
 ---
 
+⚑ 2026-12-17: Edu PAUSED both Search campaigns 12-17 09:45 (end of notice, fu-194 done). Last wk 12-10..16 $157 / 4 conv (all Branded: 3 forms + 302s call); NB 0 conv since 12-01. Dec 1-16 $344.87, Nov $976.47. KPI 7b139605, LSA 9a0c33d0 + Meta 1c5e5d10 N/A $0. Future recurring tasks = N/A (or Edu stops them, like Hawkins).
+
 ⚑ 12-07 (Gui): wk 11-30..12-06 $188.86 / 3 conv / $62.95 (real ~3: 2 forms 11-30 + 274s call 12-01, none after 12-01); taps still Secondary; Nov Google $976.47, Dec 1-6 $124.54; no changes since 11-06; 'cost to'/'how much' negs + Sedgwick/KC exclusion still staged; pause both campaigns ~12-18 (fu-194, confirm end date with Angela); KPI 58b4ad2e, LSA 3a3b5308 + Meta cdb3ced6 N/A $0.
 ⚑ 11-30 (Gui): wk 11-23..29 $229.46 / 4 conv / $57.37 (real ~4, flat vs prior); CPL jump from $18.81 = '[EB] Click to call' taps stopped counting from 11-19 (action Secondary, who unknown, not in change_event); 14d $436 / ~8 real (~$55); Nov 1-29 Google $912.15; no changes since 11-06; 'cost to'/'how much' negs + Sedgwick/KC exclusion still staged; pause both campaigns ~12-18 (fu-194); KPI ff6b6890, LSA + Meta N/A $0.
 Lilypad Septic Company (Salina & Hutchinson, KS; owner Cole Leister, wife Calle co-owns) — status flipped from **prospect** to **live takeover client** on 2026-08-20, superseding the earlier "blank slate" framing. Found under the TSD MCC: CID `3797438623`, "RYNO - Lily Pad Septic FKA Salina Septic Services", a prior-agency (RYNO) account with 5 pre-existing PAUSED Search campaigns and ~$10K 2026 YTD spend, not a ground-up build.

@@ -66,3 +66,63 @@ Spend for the period: $790.83, 12 charged leads, 1 credited.
 **2026-11-12 dispute attempt (fu-140), via Cowork + API read:** both target leads show "Rating submitted" in the LSA UI (status Archive = API DECLINED) with no dispute option. API `credit_details.credit_state` = UNSPECIFIED for 347255880 (10-20 refrigeration) and 349098042 (10-30 IVR hang-up): a rating was given (likely by the office when they declined it) but NO credit was requested or granted. For comparison the 10-09 RV message 345281710 shows CREDITED (11-06), so that route works when the rating carries a credit-eligible reason. Nothing changed in the account. Windows close ~11-19 (10-20 lead) and ~11-29 (10-30 lead).
 
 **2026-11-12 CLOSED (Edu):** there is no LSA dispute anymore. You rate a lead bad and Google refunds it or not. These two were rated and not refunded, so nothing more to do. fu-140 closed.
+
+---
+
+# November Review cycle (2026-11-13 to 2026-12-12)
+
+Added 2026-12-17 (Gui, via Claude). 17 LSA leads on 4904262993 (11 recorded calls, 6 messages), pulled with `pull_lsa.py` and transcribed locally with faster-whisper (small.en). Google moved the profile into Pay-per-lead PMax 24618661423 around 12-08; leads keep coming through the same lead API. Names and streets left out on purpose.
+
+## 2026-11-17
+- **LSA message**: heating and cooling maintenance quote. Only the "got your message" auto-reply went out. ⏳ Open, real request. Google: DECLINED, charged.
+
+## 2026-11-19
+- **LSA message**: quote to clean the blower wheel on a rooftop AC/heat pump. AI scheduler asked for a phone number 4 times through 11-21, no reply. ⏳ Open. Google: ACTIVE, charged.
+- **LSA message**: heater not pulling gas, system under 5 years. AI scheduler asked for a phone twice, no reply. ⏳ Open. Google: ACTIVE, charged.
+
+## 2026-11-23
+- **09:16 · 45s · LSA call**: freight delivery driver arriving with two units. ❌ Not a lead. Google: ACTIVE, not charged.
+- **12:28 · 45s · LSA call**: body shop telling the owner his truck is done. ❌ Not a lead. Google: ACTIVE, not charged.
+
+## 2026-11-24
+- **17:31 · 148s + 17:58 · 113s · LSA calls · Blythe CA**: tenant with no heat, then his mother about the same job. Team needs the landlord to call to authorize. ⏳ Open (one request; the second charge is a duplicate). Google: ACTIVE, both charged.
+
+## 2026-11-25
+- **15:53 · 289s · LSA call · Ehrenberg AZ**: new property manager of a mobile-home park (existing customer in their system) wants replacement quotes for 2 units, maybe mini-splits. Estimate booked for 12-01. ✅ Booked (existing customer, replacement opportunity). Google: ACTIVE, charged.
+
+## 2026-11-30
+- **LSA message**: hotel asking about commercial kitchen refrigeration. ❌ Not a lead (service not offered, same as 10-20). Google: ACTIVE, charged.
+
+## 2026-12-02
+- **12:55 · 718s + 13:49 · 130s · LSA calls · Blythe CA**: homeowner, ~20-year-old unit, compressor out; the home warranty contractor wants to fit a non-matching compressor and charge ~$1,000 for tubing. Wants a second opinion; Brian explained repair vs replace (and that a new system with a 10-year warranty can cost less than the warranty plan). Will call back after talking to the warranty company. ⏳ Open, replacement candidate. Google: ACTIVE, charged.
+- **LSA message**: AC tripping the breaker, "need someone to come check it out". Replied "Hi", bot asked for a phone, no human follow-up visible. ⏳ Open. Google: ACTIVE, charged.
+
+## 2026-12-07
+- **07:59 · 444s · LSA call · Kingman**: heater stopped, house at 65. AI receptionist "Tina" answered first; caller asked the price 4 times and asked for an agent, then a person booked Jose for 11 AM to 2 PM same day. ✅ Booked. Google: ACTIVE, charged.
+- **16:29 · 39s · LSA call**: hung up after the IVR and the AI greeting. ⚠️ IVR-only. Google: ACTIVE, charged.
+
+## 2026-12-08
+- **LSA message**: diagnose no heat at a rental house, heat pump under 5 years. Only the auto-reply went out. ⏳ Open. Google: ACTIVE, charged.
+
+## 2026-12-09
+- **09:47 · 194s · LSA call · Fort Mohave**: two 4-ton rooftop units, heat out on both. Booked same day 11 to 2. ✅ Booked. Google: ACTIVE, charged.
+
+## 2026-12-11
+- **08:11 · 172s · LSA call · Lake Havasu**: duct cleaning plus plenum insulation coming apart, in town only this weekend. Booked same afternoon. ✅ Booked. Google: ACTIVE, charged.
+- **LSA message**: duct cleaning after renovation/pests, 1,501 to 2,500 sq ft, "double wide in Salome, Arizona". ⏳ Open (Salome is at the edge of the area). Google: ACTIVE, charged.
+
+## Running tally (2026-11-13 to 2026-12-12)
+
+| Outcome | Count | Detail |
+|---|---|---|
+| ✅ Booked | 4 | 11-25 replacement estimate (existing customer), 12-07 Kingman heater, 12-09 Fort Mohave rooftop units, 12-11 Havasu duct cleaning |
+| ⏳ Open | 8 | 11-17, 11-19 x2, 12-02 breaker, 12-08 rental (messages, no human follow-up), 11-24 Blythe tenant (landlord), 12-02 Blythe second opinion, 12-11 Salome duct cleaning |
+| ❌ Not a lead | 4 | delivery driver, body shop, hotel refrigeration, 11-24 duplicate call |
+| ⚠️ IVR-only | 1 | 12-07 39s |
+
+Spend: $1,107.20 ($941.18 classic LSA + $166.02 pay-per-lead PMax), 15 charged leads, 12 qualified = $92.27 each.
+
+**Flag for Edu**
+- Every call answered by a person (or reaching one) that had a real need got booked the same day; the open pile is the messages, where the AI scheduler asks for a phone and nobody follows up by hand. 5 of 6 message requests went nowhere.
+- AI phone receptionist now answers first (12-07): one caller fought it for a price before booking, another hung up. Told Angela as FYI.
+- Charged non-leads for fu-161: 11-30 refrigeration, 12-07 hang-up, 11-24 duplicate call.

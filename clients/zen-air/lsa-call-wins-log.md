@@ -42,3 +42,11 @@ Legend: ✅ Booked · ⏳ Open/follow-up needed · ❌ Not a lead · ⚠️ IVR-
 | ❌ Not a lead | 4 | 2 job seekers (10-15 AM, 10-16), 1 vendor (10-20), 1 wrong number (10-28, charged $62.40) |
 
 Counted as qualified in the strategy review: 6 (2 new + 4 existing). LSA spend in the cycle $124.80 (charges 10-10 and 10-28). **Flag for Edu:** the only charged call of the period is the wrong number; 2 real bookings are marked DECLINED by the office so Google's booked rate understates reality; 3 of the 10 calls were job seekers or a vendor (LSA is showing on "Zen Air" searches by job hunters too).
+
+## 2026-12-15
+- **11:01 · 291s (+ 12:39 · 101s callback) · LSA (Pay-per-lead PMax) · ACTIVE · CHARGED $62.40** — existing commercial customer (Alpharetta) confirming the tech visit that day, then booked an HVAC inspection for a house they're selling in Kennesaw, Friday 2–4 pm ($200 quoted, asked for a discount); callback moved it to 1–3 pm after the gas is turned on. ✅ Booked (existing customer, counted per the 11-12 rule).
+
+## 2026-12-16
+- **12:02 · 809s · LSA (Pay-per-lead PMax) · ACTIVE · not charged** — past customer, 15–20 yr old Honeywell furnace, control board not sending 24V to the gas valve. Tech quoted $1,089 part + labor (+$99 diagnostic if wanted) and the $119/yr plan (10% off, 2-yr labor warranty); caller wants the board replaced and likely the plan. Transfer back to the CSR for scheduling dropped to voicemail; he left a message asking to schedule. ⏳ Open, hot repair job: confirm the office called back.
+
+Tally 12-14 → 12-20: 2 leads, 2 real (1 booked existing customer, 1 open repair from a past customer), 0 junk. Transcribed locally with faster-whisper (small.en + base.en). Flag: the 12-16 dropped transfer.

@@ -382,3 +382,14 @@ Read-only, everything staged. 7-Day Google + 7-Day LSA completed (client churned
 - **Staged, not applied (carry-over, nothing new):** NB phrase negs 'cost to' + 'how much'; exclude Sedgwick County + KC metro (keep Presence or interest). Pause both campaigns ~12-18 (Edu, fu-194; confirm date with Angela).
 - **LSA:** N/A, no LSA campaign and no Pay-per-lead PMax ($0 w7/p7/d30). KPI - LSA $0 row 3a3b5308, checklist 7/7 ticked. Task https://app.agencytitan.com/tasks/instance/2161089a-8b59-424e-98cc-c0f6ebbe36d6
 - **Meta:** see meta-ads-log.md.
+
+## 2026-12-17 — AT tasks (Gui, via Claude)
+
+Read-only, everything staged. 7-Day Google, 14-Day Google and 7-Day LSA completed (final weekly pass; client churned 11-18, 30-day notice).
+- **⚑ Both campaigns PAUSED by Edu 2026-12-17 09:45 (account time, API, change_event)** = end of the notice (fu-194). $0 on 12-17. Edu's 12-08 renames: Branded = `TSD_2026-08-20_BRANDSEARCH_SEARCH_All_Salina` (24153698844), NB = `TSD_2026-08-20_LEAD_SEARCH_Septic_Salina` (24164203087); weekly_kpi.py counted Branded as unbranded, split fixed by hand.
+- **7-day (12-10..12-16 vs 12-03..12-09):** $157.02 / 42 clk / 4 conv / $39.26 CPL / $3.74 CPC / CVR 9.52% / Search IS 73.4% (prev $141.29 / 47 / 0 conv). Branded $50.09 / 4 conv ($12.52; 3 RYNO forms 12-14 x2 + 12-16, call ext 12-16 302s), IS 89.6%, 0 budget-lost. NB $106.93 / 19 clk / 0 conv, IS 70.2%, 29.8% rank-lost, 40% of $38/d; no NB conv since the 12-01 call. Real leads ~3-4 (12-14 forms may be one person; CallRail 403). Other calls: 12-10 6s, 12-14 missed. 7 '[EB] Click to call' taps still Secondary. Competitor terms $10.86 (all clear sewer, legacy portable toilets). Geo 55% in the 3 cities. KPI 7b139605 (Health Mixed). Task https://app.agencytitan.com/tasks/instance/b3fc70e8-e63d-40f7-82fc-b88bd6e69e27
+- **14-day (12-03..12-16 vs 11-19..12-02):** $298.31 / 89 clk / 4 conv (prev $443.30 / 108 / 7); NB $193.46 / 0 conv. High CPC septic repair $6.63, new septic tank installation $7.52 (0 conv). QS 3 septic tank cleaning, QS 4 porta potty rental + septic pumping near me. 4 RSAs AVERAGE. Restroom group $54.18 / 0. Geo 53% in target cities, Sedgwick + KC $24.17 / 1. 61 open auto recs (none implemented). Checklist 7/8 (item 5 'update ads for QS' not done). Task https://app.agencytitan.com/tasks/instance/82b7b4bf-18b7-46bf-8c1f-2b7b9f1eefaa
+- **Spend:** Nov 1-30 $976.47; **Dec 1-16 $344.87** (Branded $126.04, NB $218.83).
+- **Staged, not applied:** nothing new; carry-over negs + Sedgwick/KC exclusion moot with the account paused. Leave paused unless the client returns.
+- **LSA:** N/A, no LSA campaign and no Pay-per-lead PMax ($0 w7/p7/d30). KPI - LSA $0 row 9a0c33d0, checklist 7/7. Task https://app.agencytitan.com/tasks/instance/b4ddabd3-5714-49f8-a0ec-52ca33183de7
+- **Meta:** see meta-ads-log.md.

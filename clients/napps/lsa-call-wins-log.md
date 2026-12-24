@@ -78,3 +78,48 @@ Scope: Google Local Services Ads leads only. These calls don't go through CallRa
 *Google's dashboard shows 11 booked. Several of those are existing-customer calls or rework that this log doesn't count as new wins.*
 
 *Oct 16–17 calls added 2026-10-17 (day sections above); the tally table covers Oct 1–15.*
+
+---
+
+# Week 2026-12-14..12-20 (added 2026-12-21, Gui via Claude, 7-Day LSA task)
+
+16 recorded LSA calls + 3 messages from `pull_lsa.py` (9239407401), transcribed locally (faster-whisper small.en + base.en). Names/streets may be mis-transcribed. Google status and charge shown beside the outcome. Category = Google's label, not the job.
+
+## 2026-12-14
+- **11:14 · 212s · LSA HVAC · Longview** — Heat not working at a friend's house, address not in their system (new), cash, Spanish-speaking tech requested. Booked. Google: ACTIVE, charged. ✅ Booked (new).
+
+## 2026-12-15
+- **08:25 · 262s · LSA "bathroom remodeling"** — Existing customer, toilet seal leaking + faucet swap, tech same morning. Google: ACTIVE, charged. ✅ Booked (existing customer, ad still caught them).
+- **08:57 · 119s · LSA "bathroom remodeling"** — Existing job: moved a pipe install to Thursday morning. Google: ACTIVE, not charged. ✅ Existing customer scheduling, not new pipeline.
+- **10:21 · 169s · LSA "bathroom remodeling"** — Customer asking about an unbilled generator service from early December. Google: ACTIVE, not charged. ❌ Not a lead (billing).
+- **22:13 · message · LSA HVAC** — Central system under 5 years old, service request; only the after-hours auto-reply shows. Google: ACTIVE, charged. ⏳ Open.
+
+## 2026-12-16
+- **10:28 · 155s · LSA "bathroom remodeling"** — Heat pump outdoor fan running slow, on emergency heat; email already on file. Booked same afternoon. Google: ACTIVE, charged. ✅ Booked (existing customer).
+- **11:23 · 326s · LSA "bathroom remodeling"** — Existing quote for attic duct insulation, booked that afternoon. Google: ACTIVE, not charged. ✅ Booked (existing estimate).
+- **13:52 · 374s · LSA "bathroom remodeling"** — Wants an estimate to replace the whole heat pump system; free estimate booked with the HVAC department head. Google: ACTIVE, charged. ✅ Booked (replacement estimate).
+- **15:19 · 63s · LSA plumber** — Realtor asking the price of a sewer scope ($200 first hour). Google: ACTIVE, charged. ⏳ Open (became the 12-17 11:06 booking).
+
+## 2026-12-17
+- **08:24 · 464s + 08:36 · 47s · LSA plumber** — Leaky toilet + 2 clogged toilets, tech later that morning; caller rang back 12 minutes later to cancel "for now". Google: ACTIVE, charged. ⏳ Open (cancelled).
+- **10:41 · 246s · LSA "bathroom remodeling"** — Commercial site, about 240 ft of natural gas + oxygen piping to run; techs who already know the site sent that afternoon / next morning for a quote. Google: ACTIVE, not charged. ✅ Booked (estimate).
+- **11:06 · 497s · LSA "bathroom remodeling"** — Same realtor as 12-16 15:19, option period, sewer scope booked same day. Google: ACTIVE, charged. ✅ Booked (same job charged twice).
+- **14:26 · message · LSA plumber (unclog drain)** — "today if possible", also messaged other businesses. No reply visible. Google: NEW, charged. ⏳ Open.
+- **17:03 · 66s · LSA "bathroom remodeling"** — After-hours answering service, line breaking up, unintelligible. Google: ACTIVE, not charged. ⚠️ No usable contact.
+
+## 2026-12-18
+- **09:59 · message · LSA HVAC** — Ductless mini-split under 5 years old, quote request. No reply visible. Google: NEW, charged. ⏳ Open.
+- **13:05 · 170s · LSA "bathroom remodeling"** — Commercial customer's mailed payment came back, asked for the PO box. Google: ACTIVE, not charged. ❌ Not a lead (billing).
+
+## 2026-12-19
+- **12:12 · 3s + 12:15 · 229s · LSA plumber** — Commercial building needs an estimate for a half-inch copper line repair behind tile (shopping 5 companies); weekend answering service took details for a technician. Google: ACTIVE, not charged. ⏳ Open.
+
+## Running tally (week 12-14..12-20)
+| Outcome | Count | Detail |
+|---|---|---|
+| ✅ Booked, charged | 5 | 12-14 new heating repair, 12-16 heat pump replacement estimate, 12-17 sewer scope (realtor), 2 existing customers |
+| ⏳ Open, charged | 5 | 3 messages (2 with no visible reply), 12-16 price check (= the 12-17 booking), 12-17 cancelled toilets |
+| ✅ Booked/scheduling, free | 3 | existing customers / existing estimates |
+| ⏳ / ❌ / ⚠️ free | 4 | commercial copper estimate open, 2 billing calls, 1 unintelligible |
+
+**Flag for Edu:** $727.99 / 10 charged = 9 distinct leads, 5 booked (~$146 per booked charged lead), 0 junk. Same sewer scope job charged twice (12-16 + 12-17) and the 12-17 cancelled booking are the items to rate (fu-161). 2 charged messages (12-17 drain, 12-18 mini-split) show no reply. "Bathroom remodeling" is a catch-all label here: this week it held plumbing, HVAC, billing and commercial piping calls.
