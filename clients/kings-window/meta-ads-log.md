@@ -114,3 +114,15 @@ Read-only, nothing changed in Meta by this pass.
 **Staged, not applied:** backup static for the control; lead campaign to CBO + same-day DCT (carried); fresh creative test if lead CPL stays >$40 next week; Keller 3x/wk needs ~$66/d or tighter fence (Edu/AM, client OK); ask AM how December form leads turned out.
 
 Task (completed): [7-Day Meta](https://app.agencytitan.com/tasks/instance/a502f6ed-6bed-401c-a7b9-fbfd2d9e2254). KPI - Meta 2adb96a3 (Health Mixed; cost per result = lead ad set CPL).
+
+## 2026-12-29 — AT tasks (Gui, via Claude)
+
+Read-only, nothing changed in Meta. Christmas week.
+
+**7d 12-22..12-28 vs 12-15..12-21:** $514.56 / 12 leads / $42.88 per lead on all spend, CPM $6.13, CTR 0.39%, reach 42,045, freq 2.00 (prior $531.64 / 5). Lead ad set Richlandtx_Broad_18.65_M.F: $212.56 / 12 / **$17.71 CPL** (prior $41.99), CTR 1.97% (up), freq 2.13, control only. Keller ($44/d, ZIP 76248, Reach, cap 4/7d): $302.00, reach 38,128, freq 2.02, CPM $3.92. Activity log: nothing since 12-19.
+**30d 11-29..12-28 vs 10-30..11-28:** account $2,114.91 / 42 leads (prior $928.58 / 25). Lead ad set $910.27 / 42 / $21.67 (prior $629.60 / 25 / $25.18), CTR 1.72%. Keller $1,168.61, reach 83,299, freq 3.16/30d (~2/wk), CPM $4.44, hook 14.10%, retention 8.24% (prior TX_Broad 14.60% / 6.96%); statics V1 $674.94 (58%), videos SB01 $222.95 / SB05 $50.20 / SB03 $31.00 = 26%. No ARL campaign.
+**Dec 1-28 Meta:** $2,017.02 (lead $833.84 / 35 = $23.82; awareness $1,183.18).
+
+**Staged, not applied:** backup creative for the 7-week-old control; lead campaign to CBO + same-day DCT (carried); push Keller toward the KingsStory videos (SB01); Keller 3x/wk needs ~$66/d or a tighter fence (Edu/AM, client OK). Lead outcomes not verified.
+
+Tasks (completed): [7-Day Meta](https://app.agencytitan.com/tasks/instance/5ffed408-b366-476d-9cbe-a20c1a574fb3) + [30-Day Meta](https://app.agencytitan.com/tasks/instance/e194132b-fca2-4f19-b66e-b0f43debeb6c). One KPI - Meta row 0ce9ca70 with 30-day keys (hook 14.1, retention 8.24, reach 83,299, freq 3.16, ARL blank; cost per result = lead ad set CPL).

@@ -2,6 +2,21 @@
 
 Account `381256660973192` ("Zen Air - Third Ad account ( Active Account)").
 
+## 2026-12-29 — AT tasks (Gui, via Claude)
+
+7-day + 30-day Meta. Read-only, nothing changed. 7d 12-22..12-28 vs 12-15..12-21 (Christmas week); 30d 11-29..12-28 vs 10-30..11-28.
+
+**7d account $1,545.45**, CPM $13.20, CTR 0.62%, reach 52,110. KPI 23 form leads / $67.19 on total spend (prior 28 / $53.94); 106 Now Hiring pixel leads excluded.
+- Winter Ready (only live lead ad set): $1,066.10 / 23 / **$46.35** (prior $1,007.32 / 28 / $35.98), CPM $75.38 (prior $98.92; eased to $48-73 on 12-26..28), CTR 2.84%, freq 1.74. Daily freq ~1.2 = auction cost, not fatigue.
+- **✅ Meta→HighLevel sync RESTORED:** live FB contacts resumed 12-21 15:05 UTC; HighLevel 12-22..12-28 = 23 FB contacts = Meta's 23. On 12-28 13:32-14:07 UTC, 36 contacts tagged 'meta backfill dec 9-21' were added by hand (who = unknown). Opportunities all open in stage 1. City: 13 of 23 in area (Atlanta 9, Snellville, Grayson, Cumming, Union City), 10 outside (~$119 per in-area lead on total spend). Answers: Something else 11 / tune-up 7 / estimate 3 / no heat 2.
+- Awareness (FENCE-2MI, $65/d, REACH + cap 4/7): $445.40, reach 38,914, 2.42/wk, CPM $4.73, hook 7.83%, ThruPlay/3s 9.71%. Under 3x.
+- Now Hiring ($5/d): $33.95 / 106 pixel leads.
+- Activity log since 12-20: billing only ($900 12-20, 12-24, 12-28; $0.54 12-24).
+- **30d:** account $6,660.46 (prior $6,355.52). Winter Ready $4,557.89 / 103 / $44.25 (prior lead CBO $4,498.78 / 205 / $21.95), CPM $76.58 vs $19.72. Awareness $1,952.51, reach 61,934, freq 5.77, hook 7.58% (15.79% at the 11-25 read), retention 10.26%. Now Hiring $150.06 / 456.
+- **December 1-28 Meta $6,158.57** (lead $4,203.62 / 92, awareness $1,818.38, hire $136.57) vs $2k approved. All platforms $6,487.90 vs $8k. Lead Quality **Mixed** (leads reach the CRM again, ~half in area).
+**Staged, not applied:** confirm who restored the sync and that the office works the 36 back-loaded leads (up to 3 weeks old); people-living-in / trim ZIPs on Winter Ready; second instant form with a ZIP question as a new ad (CN211593, no price unless client OKs); refresh if CPM >$80; ARL rebuild no cap + August library videos (fu-188); Now Hiring approval; Meta budget approval vs $2k (AM).
+AT tasks: 7-Day https://app.agencytitan.com/tasks/instance/83b6f426-930f-49cd-b5e3-a5f314d4918e, 30-Day https://app.agencytitan.com/tasks/instance/a56b4dd0-705d-4caf-80f7-dbbc7fd0eb73 (both completed). KPI - Meta `56b44c23` (new 12-29 row, weekly + 30-day keys, ARL blank). UI toggles left for Gui.
+
 ## 2026-12-21 — AT tasks (Gui, via Claude)
 
 7-day Meta, AT task https://app.agencytitan.com/tasks/instance/3ac4962c-8d7b-4d8b-a35b-7d40abae058e (completed). Read-only, nothing changed. Week 12-14..12-20 vs 12-07..12-13.

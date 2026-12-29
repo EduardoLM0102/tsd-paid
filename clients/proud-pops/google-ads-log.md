@@ -2,6 +2,24 @@
 
 ---
 
+## 2026-12-29 — AT tasks (Gui, via Claude)
+
+Read-only, nothing applied. Week 12-22..12-28 vs 12-15..12-21 (Christmas week); 30 days 11-29..12-28 vs 10-30..11-28. Extra pulls: scratchpad `r1229/pp_x1229*.py`, digests `pp_xdig1229.txt`, `pp_g30_digest.txt`. All 7 stages completed.
+- **Changes since the 12-21 pass (Edu via API):** 12-28 06:07 paused 'electrical repair' PHRASE and 'electrical work near me' PHRASE in Electrical (both staged 12-21). Budgets and tCPA $200 unchanged. Nothing on the 2 LSA-only accounts.
+- **December 1-28 (3 Google accts): $21,017.30** = Search $12,192.97 (Electrical $10,805.85, Branded $1,387.12) + LSA $3,287.41 + YouTube $5,536.91. At last week's ~$650/day it lands **near $23k vs the $25k cap** (estimate). Electrical has ~$594 left under its December limit (30.4 x $375), Google is pacing it down. January split for the $25k cap still to set.
+
+**7-Day Google (https://app.agencytitan.com/tasks/instance/6b10daea-ff5e-43f2-8bd9-02f5bcdd4b45), completed.** Search $2,430.94 / 88 clk / 9 leads / $270.10 CPL / $27.62 CPC / 10.2% (prior $3,182.89 / 118 / 21.6 / $147.36). Electrical $2,109.14 / 58 / 5 = $421.83 (IS 37.7%, budget-lost 46.1%, rank-lost 16.2%; $301/day vs $375 cap; 0 counted leads on 12-23/24/26/28). Branded $321.80 / 30 / 4 = $80.45, IS 97.1%. 6 ad calls in call_view, not transcribed here (PP CallRail key on Edu's machine). Competitor terms 'alamo electric san antonio' $60 + 'voltron electric san antonio' $11, 0 leads. New Google action 'AI-qualified call leads' (secondary, kept out of the count). **No KPI row created: Edu logged KPI Google `ae9799c6` on 12-28 himself** (window 12-21..12-27, $2,552 / 11 / $232, Mixed; his CallRail check of Elec First Time calls = 4 booked, 1 out of area). Staged: Elec PHRASE negs 'alamo electric' + 'voltron electric'; pause old AG3 RSA 809490671193; Branded form goal; Edu's 01-04 watch items ('electrical repairs', 'electrician san antonio tx' PHRASE).
+
+**30-Day Google (https://app.agencytitan.com/tasks/instance/79887255-4b27-4894-afb2-3d7c34f72241), completed (8 of 9 ticked, session recordings unticked).** Search $13,151.29 / 75.6 leads / $173.89 (prior $15,113.14 / 70.0 / $216). Electrical $11,706.26 / 55 = $212.89, Branded $1,445.03 / 20.6 = $70.01. Search 100% in targeted geo (the $2,268 outside = LSA). Old AG3 RSA 809490671193 $1,510.85 / 3 vs new 827482059116 $2,173.89 / 11. Expected CTR still the weak QS component on AG1/AG2 (headline test staged). Optional: remove dead legacy primary actions.
+
+**LSA 7-Day (https://app.agencytitan.com/tasks/instance/7c0629eb-5865-4dbf-b9c6-f6a1a975c685) + 30-Day (https://app.agencytitan.com/tasks/instance/b7efcfd1-97ff-463f-9562-8d29065a1755), completed.** Week 3 profiles $805.94 (main $535.22, elec $107.22, HVAC $163.50) / 10 leads / 7 charged (3 calls, 4 msgs) = $115.13 (prior $1,028.92 / 10 = $102.89); impr 698, top 98.2%. 3 new jobs booked (dryer vent, electrical service wire, duct cleaning), 2 existing customers + 1 contractor not charged; 3 of 4 charged messages have no business reply. 30 days $3,287.41 / 39 leads / 32 charged = $102.73 (prior $76.56); 12-18 Charlotte TX credit still PENDING, 0 credited, 0 BOOKED statuses. Staged: remove propane patio heaters from the HVAC profile if listed; rate under fu-161. No PPL-PMax migration. KPI LSA row `2a32f7ae` (7 charged, $115.13, Underspending, top 98.2). Detail in lsa-call-wins-log.md.
+
+**YouTube 7-Day (https://app.agencytitan.com/tasks/instance/574a24d4-7b2c-4ba9-bac2-f763e2aff11e), completed (all 7 ticked).** SA $656.88 / 81,119 impr / 55,520 views / CPV $0.0118 / completion 67.0%; NB $659.89 / 58,942 / 39,483 / $0.0167 / 66.1% (prior SA $691.70 / $0.0139 / 65.1%, NB $691.87 / $0.0186 / 66.1%). CTV 84-85% of spend. La Casa de Alofoke 3 live stream $80.48. Breaker Tripping best (72-75%), Repair vs Replace worst again (18.6-22.1%, $53.90). Staged: pause Repair vs Replace; exclude Spanish-language live streams; CTV decision open.
+
+**Meta 7-Day + 30-Day:** N/A, see meta-ads-log.md (KPI Meta row `15db6051`).
+
+---
+
 ## 2026-12-21 — AT tasks (Gui, via Claude)
 
 Read-only, nothing applied. Week 12-14..12-20 vs 12-07..12-13; 14 days 12-07..12-20 vs 11-23..12-06. Extra pulls: scratchpad `r1221/pp_x1221*.py`, digests `pp_xdig1221.txt`, `pp_g14_digest.txt`. All 5 stages completed.

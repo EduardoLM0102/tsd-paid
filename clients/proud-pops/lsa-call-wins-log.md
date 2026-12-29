@@ -126,3 +126,20 @@ Pulled with pull_lsa.py (main 1051843378, HVAC 6621969129, electrician 726166824
 - **Dec 19 12:50 · HVAC call 495s · clean ducts/vents · ACTIVE, charged** — New customer found Proud Pops online by reviews; $97 dryer vent cleaning special (also offered the $697 duct cleaning package), booked Tuesday 12-22, 12-2 window. ✅ Booked (new customer).
 
 **Week tally 12-14..12-20 (13 leads, 12 charged):** 1 new customer booked, 8 open real requests, 3 not leads (spam, patio heaters, out of area), 1 hold-only hang-up. Rate under fu-161: 12-16 patio heaters, 12-18 out of area, 12-18 hold-only.
+
+## 2026-12-29 — Weekly pass (AT 7-Day LSA, week 12-22..12-28), 6 calls + 4 messages
+
+Pulled with pull_lsa.py (main 1051843378, HVAC 6621969129, electrician 7261668241); all 6 recordings transcribed locally (faster-whisper). Christmas week: main profile $0 on 12-24, 12-25 and 12-27.
+
+- **Dec 22 · main call · clean ducts/vents · charged** — Dryer vent cleaning; booked a $0 Pop-In for 12-23. ✅ Booked.
+- **Dec 22 · electrician call · charged** — New service wire to the panel at a rental house; booked a $0 Pop-In for 12-23. ✅ Booked.
+- **Dec 23 · main message · charged** — Duct and dryer vent cleaning quote. ⏳ Open (no business reply).
+- **Dec 26 · HVAC call · charged** — First-time customer, duct cleaning estimate; booked 12-28, 12 to 4. ✅ Booked (new customer).
+- **Dec 26 · main message · plumber · charged** — Toilet won't flush, wants it done today. ⏳ Open (no business reply).
+- **Dec 26 · main message · plumber · charged** — Bathtub and toilet backing up. ⏳ Open (no business reply).
+- **Dec 28 · main message · plumber (water heater) · charged** — Upstairs water heater leaking, needs replacement. ⏳ Open (only the automatic 'Thanks for reaching out' greeting, 16:08).
+- **Dec 28 · main call · not charged** — Existing member confirming the 12-29 flush and AC check. ✅ Existing customer.
+- **Dec 28 · main call · not charged** — Existing customer cancelling that day's visit, will call back to rebook. ⏳ Existing customer, open.
+- **Dec 28 · main call · not charged** — Above All Air (another HVAC contractor) asking for the owner. ❌ Not a lead.
+
+**Week tally (10 leads, 7 charged):** 3 new jobs booked, 2 existing customers (not charged), 4 open message requests (3 with no business reply), 1 not a lead (not charged). No charged non-leads. 12-18 Charlotte TX credit still PENDING. Rate under fu-161.

@@ -8,6 +8,7 @@ metadata:
   modified: 2026-10-01T14:23:13.198Z
 ---
 
+⚑ 12-29 7/14/30-Day (Gui): NB +$100 step data for Edu's 12-30 read: 12-16..12-28 $4,692 ($361/d of $505, only ~$19/d more than before, rank-lost 41→53%) / 18 real calls (13 new booked) + 9 forms = ~$261 calls-only / ~$174 incl forms / ~$361 per new booked, Xmas wk ~$186/$146; no verdict given; Dec 1-28 Google $24,877 vs $29.9k; LSA wk $58.57/charged, 8 non-leads listed for fu-161; Meta $89 CPL, ARL 2.0x/wk; KPI d53367fc / 8eba42b6 / 31942c02.
 ⚑ 12-21 7-Day Google/LSA/Meta (Gui): NB $505 wk 1 early read (no verdict): real CPL ~$163 incl. forms / ~$294 calls only, 6 new booked, extra $100/d now limited by Ad Rank (budget-lost 0, rank-lost 50-58%); Dec 1-20 Google $18,900, ~$29.3k pace vs $29.9k plan; LSA $64.85/charged, 11 of 29 charged calls not leads (fu-161); Meta $83.97 CPL, ARL 1.99x/wk; KPI 7d810730 / df7112dc / cfaa65ee; formal read 12-30.
 ⚑ 2026-12-17: Edu wrote + submitted the Nov Review d167c796 himself (now Host Review Call, AM): $29,994 / 327 / $91.72; budget $29,900/mo = plan + $100/d NB step Allen approved, LIVE 12-16 (NB $505/d, acct $565/d), read 12-30, back to $405 if added leads > $250 each.
 

@@ -7,6 +7,10 @@ in C&S's GTM container (`GTM-P2MR2T2`) is the placeholder `123456789` (09-07 tra
 
 ---
 
+## 2026-12-29 — AT tasks (Gui, via Claude): 30-Day Meta, still nothing to review
+
+All 3 pages of accessible Meta ad accounts checked 12-29: no C&S account. 30-Day (https://app.agencytitan.com/tasks/instance/29eda448-3a55-420e-bedb-10283322fe54) completed as N/A (Lead Quality Unclear, notes + Winning Angles N/A + Blocker Details build-or-switch-off, all 4 checklist items). KPI - Meta 12-24 row 5f4bec52 left as is, 30-day keys empty (11-27 precedent). Toggle (UI): Blockers to Escalate = Yes if Edu wants the recurring task switched off.
+
 ## 2026-12-24 — AT tasks (Gui, via Claude): 7-Day Meta, still nothing to review
 
 All 3 pages of accessible Meta ad accounts checked 12-24: no C&S account. 7-Day (https://app.agencytitan.com/tasks/instance/8441512c-37d3-4ed7-890f-17edf57e3567) completed as N/A (Lead Quality Unclear, notes + Blocker Details build-or-switch-off, all 4 checklist items). KPI - Meta 12-24 row 5f4bec52 = $0 / 0 leads / Unclear (Edu logged a $0 row himself 12-15). Toggle (UI): Blockers to Escalate = Yes if Edu wants the recurring task switched off.

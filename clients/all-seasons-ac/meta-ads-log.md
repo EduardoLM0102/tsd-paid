@@ -8,6 +8,12 @@ ACTIVE, USD). Readable through the Meta Ads MCP.
 
 ---
 
+## 2026-12-29 — AT tasks (Gui, via Claude)
+
+**7-Day Meta (https://app.agencytitan.com/tasks/instance/9eaf4bbe-5152-4215-8d01-2793b3f5a390), completed as N/A.** 12-22..12-28 (and all of 12-01..12-28): all 15 campaigns PAUSED, $0 / 0 impressions (read-only query 12-29). KPI - Meta `345261c4-2962-4b27-b6f3-cc107f164e81` ($0 / 0 / Unclear). Checklist ticked (reviewed, nothing applicable). December all platforms 12-01..12-28 $3,134.58 (PPC $912.20 + LSA $2,222.38 + Meta $0), $634.58 over the $2,500 cap. Staged: keep off; relaunch ARL 120250742056430607 only with written approval of a Meta line inside a revised total.
+
+---
+
 ## 2026-12-24 — AT tasks (Gui, via Claude)
 
 **30-Day Meta (https://app.agencytitan.com/tasks/instance/daa66d62-8491-40ea-89cb-70bee63af5d1), completed as N/A.** 11-24..12-23: all 15 campaigns PAUSED, $0 / 0 impressions / 0 leads (read-only query 12-24); only activity = Meta's own spending-limit reset 12-01. Quarter (09-25..12-23) Meta $417.81 (ARL $120.03 + old Reach $297.78), all before 10-16. KPI - Meta `ba89aa58-453c-4066-8ed3-5e4d400ea0ff` (12-21 row) got reach in service area 0 + frequency 0 for the 30 days; hook/retention/ARL ratios left empty (no delivery). December all platforms 12-01..12-23 $2,680.18 vs the $2,500 cap. Staged: keep off; relaunch ARL 120250742056430607 only with written approval of a Meta line inside a revised total.

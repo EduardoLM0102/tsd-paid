@@ -334,3 +334,11 @@ Rule: gclid or a Google Ads source in CallRail. 12-21 calls were all GMB/organic
 - 12-24 10:21 · 1s · source "Google Ads" but no gclid (CallRail tags it Organic/GMB), missed. ⚠️
 
 Tally 12-21 → 12-24: 0 real leads from ads, 1 weak inquiry, 1 call into the holiday closure. Flag for Edu: pause PPC while the office is closed (staged in the 12-24 google-ads-log entry).
+
+
+## 2026-12-22 → 12-28 (AT pass 12-29, local faster-whisper small.en: CallRail still returns no transcripts, 12 of 12)
+
+Rule: gclid or a Google Ads source in CallRail. 12-23 08:23 (weak parts inquiry), 12-24 08:30 (closed-for-Christmas message) and 12-24 10:21 (1s missed) are in the 12-21 → 12-24 section above. New:
+- **12-28 08:07 · 3m59 · Paid Search (gclid, Branded 'all seasons air conditioning', homepage) · Westbury** : a plumber from another company (knows the owner's family) referring a job in Rockville Centre: steam system ripped out, new boiler installed, homeowner needs AC with hydronic coils and ductwork; gave the homeowner's name and number to the owner, who will call him. ⏳ Real new job opportunity (referral), open. Not imported as a conversion yet.
+
+Tally 12-22 → 12-28 (PPC $187.47): 1 real new opportunity (referral) + 1 weak inquiry; 1 call into the holiday closure, 1 missed. MiniSplit ($162.69) produced no calls for the 3rd week ($520.18 since 12-08). Flag for Edu: 01-01 holiday pause, MiniSplit winter decision.

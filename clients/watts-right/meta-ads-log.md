@@ -5,6 +5,17 @@ Google Ads, LSA and GTM history lives in `google-ads-log.md` in this folder.
 
 ---
 
+## 2026-12-29 — AT tasks (Gui, via Claude)
+
+**Scope:** TSD does NOT manage WR Meta except ARL; numbers only. Read-only.
+**7d 12-22..12-28 (vs 12-15..12-21):** $2,054.61 / 23 leads / $89.33 (prior $2,131.75 / 24 / $88.82). CPM $29.69 ($35.54), CTR 4.31%, reach 37,431, freq 1.85. TOF $934.28 / 9 / $103.81 (Broad-2 $410.92 / 5 / $82.18, Broad-10 $240.54 / 3, LP TOF videos $282.82 / 1), MOF $446.54 / 8 / $55.82 (Broad-5 $264.46 / 7 / $37.78 best, Broad-9 $47.54 / 0, LP MOF videos $134.54 / 1), BOF $138.30 / 3 / $46.10, FourMode 01-MAIN $317.30 / 3 / $105.77. Hiring campaigns (non-TSD) $150.29 / 0 applications. Max lead ad-set freq ~1.6.
+**30d 11-29..12-28 (vs 10-30..11-28):** $8,933.04 / 103 / $86.73 (prior $8,257.17 / 114 / $72.43), CPM $36.90, CTR 4.80%, reach 86,535, freq 2.80. Best: Broad-2 $1,820.18 / 31 / $58.72, Broad-5 $1,206.40 / 23 / $52.45, FourMode $1,385.03 / 19 / $72.90, Broad-10 $1,143.22 / 15 / $76.21. Weak: LP TOF videos $1,165.42 / 3 ($388.47), LP MOF videos $575.04 / 3 ($191.68). Video (all incl. ARL): hook 25.17%, retention 29.68%; lead video ad sets only 34.25% / 32.87%.
+**ARL (TSD):** 7d $67.90, reach 7,690, freq 2.02/wk (under 3x), 250 recallers ($0.27). 30d $299.67, reach 15,088, freq 3.86, 320 recallers, lift 2.12%. Reaching 3x/wk = Edu's call (budget needs client OK).
+**Activity log 12-20..12-29:** billing normal (charges 12-22, 12-25, 12-28), Meta auto-updated custom audiences 12-23, no human budget/status edits.
+KPI - Meta row 2026-12-29 = 31942c02 (created; 30-day keys on the same row). Tasks completed: https://app.agencytitan.com/tasks/instance/58e991c5-b73a-47eb-b95d-8221571753b8 (7-day), https://app.agencytitan.com/tasks/instance/ff565c8c-af5a-4106-931a-b4efcb94f978 (30-day)
+
+---
+
 ## 2026-12-21 — AT tasks (Gui, via Claude)
 
 **Scope:** TSD does NOT manage WR Meta except ARL; numbers only. Read-only.

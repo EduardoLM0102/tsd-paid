@@ -8,6 +8,21 @@
 
 ---
 
+## 2026-12-29 — AT tasks (Gui, via Claude)
+
+**Scope:** read-only (Meta MCP + activity log + GHL contacts via AT HighLevel), no account changes. 7-Day + 30-Day Meta tasks completed.
+
+- **Week 12-22..12-28 vs 12-15..12-21 (2671066020034494; old 79203382 $0):** $709.67, 19,828 impr, reach 8,157, freq 2.43, CPM $35.79, CTR 1.43%, 186 link clicks, **10 form leads, CPL $70.97** (prior $716.89 / 10 / $71.69, CPM $50.37, CTR 1.74%). Christmas delivered: 12-24 $89.34 / 1, 12-25 $97.22 / 3.
+- **By campaign:** TuneUp ($25/d) $170.22 / 5 / **$34.04**, freq 1.93 (prior $202.01 / 4 / $50.50); Replacement ($75/d) $539.11 / 5 / **$107.82**, freq 2.23, 148 clicks (prior $514.88 / 6 / $85.81); Retargeting paused. Ad sets: 40 km home-only around Bullhead/Kingman/Havasu/Parker/Needles, Advantage+ audience on.
+- **30d 11-29..12-28 vs 10-30..11-28:** $3,073.63 / 36 / $85.38, reach 16,317, freq 4.09, CPM $46.06, CTR 1.60% (prior $1,303.51 / 12 / $108.63). TuneUp $1,030.30 / 14 / $73.59 (freq 3.63), Replacement $2,043.04 / 22 / $92.87 (freq 3.23). One ad per campaign since 11-11, statics only → hook/retention N/A; no ARL since 10-30 → 30-day ARL/reach/frequency keys empty.
+- No changes since Edu's 12-16 4:40 AM split. Billing: $250 charges 12-22, 12-24, 12-27, no failures.
+- ✅ **GHL intake back:** contacts_search (location LKdfe0eLSyzvXvMTI3aZ, dateAdded 12-01..12-29) = 20 contacts; gap 12-08 19:55 UTC → 12-22 14:37 UTC (website Contact Us form), first FB contact back 12-22 21:11 UTC. 9 of the week's 10 Meta leads in GHL (TuneUp 5/5, Replacement 4/5), still no fb-ma tags. 3 of 9 with out-of-area ZIPs (WA 98532, UT 84341, Rialto CA 92376; maybe winter residents), 1 Blythe 92225 (edge). December: 19 of 36 Meta leads reached GHL → ~16 leads from 12-09..12-21 only in Leads Center (not backfilled).
+- **December 1-28:** $2,839.26 / 36 leads ($78.87); at $100/d lands ~$3,140; still no written December OK from Brian.
+- **Staged, not applied:** Leads Center export of the 12-09..12-21 leads to the office + root cause of the GHL outage (AM/Mo); fb-ma tags/opps missing since 11-25; December + January budget in writing; hold the 12-16 split; creative refresh (7 weeks, 30d freq 3.2-3.6) with Hector's winter statics + Financing $125/mo static; ST dataset; ARL restart only with Brian's OK.
+- KPI - Meta row 44cbb60a ($709.67 / 10 / $70.97 / CPM 35.79 / CTR 1.43 / Mixed; 30-day keys empty: no video, no ARL). Tasks: https://app.agencytitan.com/tasks/instance/86cdb36f-b364-4e3a-a1db-38b191cd4242 · https://app.agencytitan.com/tasks/instance/22c3d5c2-c288-46ff-b18a-3bd9ed17c2a9
+
+---
+
 ## 2026-12-21 — AT tasks (Gui, via Claude)
 
 **Scope:** read-only (Meta MCP + activity log + GHL contacts via AT), no account changes. 7-Day Meta task completed.

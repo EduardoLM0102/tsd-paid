@@ -1048,3 +1048,24 @@ Read-only on all accounts; everything below is staged. 7-Day Google + 7-Day LSA 
 
 Revisit 2026-12-28: Branded calls/IS, December total vs plan, LSA messages answered.
 Tasks: [7d Google](https://app.agencytitan.com/tasks/instance/224690bc-9d54-43ca-99ed-03de52ef58dc) · [7d LSA](https://app.agencytitan.com/tasks/instance/4d68dd6e-24cd-429f-bc9a-bba8b1ac99fc). Meta in meta-ads-log.md.
+
+## 2026-12-29 — AT tasks (Gui, via Claude)
+
+Read-only on all accounts; everything below is staged. 7 tasks completed (7-Day Google/LSA/Meta, 14-Day Google, 30-Day Google/LSA/Meta), notes in the task fields + KPI rows dated 2026-12-29: Google bd5e4660 (Unclear), LSA ac8d260c, Meta 6751bc9f. Scripts/data in run scratchpad r1229 (`napps_extra_1229.py`, `napps_extra2_1229.py`, `napps_deep_digest.py`, CallRail json). Christmas week (office closed 12-24 noon + 12-25).
+
+**Changes since 12-21 entry (change_event 12-15..12-29):** none after Edu's 12-15 06:10 UTC pause of the 3 Nonbranded campaigns. LSA account: no change_event since 11-30.
+
+**7-day Google (12-22..12-28 vs 12-15..12-21):** Branded only, $9.54 / 1 clk ('napps longview', 12-26) / 0 primary conv / Search IS 100% on 17 impr (prior $35.48 / 5 / 0 / IS 76.9%). 1 secondary Click to call tap 12-26, 0 call_view calls (last ad call 12-11, 180s, existing customer). CallRail 12 calls = 11 GMB + 1 LSA, 0 on 903-289-7073 → 0 PPC leads. Branded primary status LIMITED (bidding strategy), Target IS $10 ceiling, $60/d; AT bid_strategy_health set "On Target" since the IS goal was met (judgment call).
+
+**14-day (12-15..12-28 vs 12-01..12-14):** $45.02 / 6 clk / 0 primary (5 taps), all Branded (IS 81%, CPC $7.50) vs $959.23 / 57 / 1 (Plumbing $493.31, Heating $298.48, Tyler $91.47, Branded $75.97). Geo all in target (Longview $28.08 / 3, Kilgore $16.94 / 3). 12 open auto recommendations (Search partners x4, Display expansion x2, PMax opt-in, Max Conv on paused Plumbing, lead form asset x2, RSA x2). 14-Day checklist item "Update Ads until Good QS" left unticked (no ad work done).
+
+**30-day (11-29..12-28 vs 10-30..11-28):** $1,113.85 / 70 clk / 1 primary conv vs $2,527.99 / 132 / 3. GHL Form Fill (primary) 0 since 08-25, TSD - Lead form 0 in 30d. 0 spend outside targeted locations. All ads approved; RSA asset labels all NOT_APPLICABLE; Branded LP experience BELOW AVERAGE (homepage, QS 6-7). 30-Day item "session recordings" unticked (no access).
+
+**December 1-28:** Google $1,004.25 (Plumbing $493.31, Heating $298.48, Branded $120.99, Tyler $91.47) + LSA $2,613.67 + Meta $138.49 = **$3,756.41**. Nov review 54fc3f18 is complete (call 12-22), rec ~$3,500/mo.
+
+**LSA 9239407401 (7d, classic):** $428.71 / 6 charged (3 calls + 3 msgs) = $71.45 (prior $732.46 / 10 / $73.25), 6 more uncharged, top 97.86%, 662 impr, 40% of 7 x $154.29 (lead-limited holiday week, AT pacing Underspending). All 8 recordings transcribed locally (`_pessoal/call-wins/napps-napps-lsa-1229/`, details in lsa-call-wins-log.md): 10 qualified requests (~$43 each), 5 booked/approved on the call, 0 junk charged; 3 charged messages (12-24, 12-26, 12-28) show only the after-hours auto-reply. **30d:** $2,776.21, 59 leads, 40 charged = $69.41 (prior $66.85), 0 credits, top 97.71%, 0 leads marked BOOKED (56 ACTIVE, 3 NEW). Lead statuses not maintained; TSD will rate/mark under fu-161 (duplicate 12-16/12-17 sewer scope charge still to rate).
+
+- **Staged, not applied:** hold (Nonbranded stays off, Edu's call); 'napps specials' BROAD → PHRASE; reject the 12 auto recs in the UI; GHL Form Fill tracking task before any Nonbranded relaunch; no promotion asset until the $89 vs $79 offer is settled; LSA job-type check vs 65/35 split (already with Angela); no LSA budget change (not budget-limited).
+
+Revisit 2026-01-05: Branded/LSA weekly, January plan vs ~$3,500/mo, LSA messages answered.
+Tasks: [7d Google](https://app.agencytitan.com/tasks/instance/fbfe5145-8320-41ee-ac06-79d34ae1f9a0) · [14d Google](https://app.agencytitan.com/tasks/instance/c3f352e1-ab7f-4aea-b2e1-ea852af378b5) · [30d Google](https://app.agencytitan.com/tasks/instance/23fec1b3-b5ae-434b-8100-45e9168baa0c) · [7d LSA](https://app.agencytitan.com/tasks/instance/9abb63a8-6b64-4ed6-bf17-d82dab760d2c) · [30d LSA](https://app.agencytitan.com/tasks/instance/58cf430a-8a2a-446d-af8c-58bd0cf277f9). Meta in meta-ads-log.md.

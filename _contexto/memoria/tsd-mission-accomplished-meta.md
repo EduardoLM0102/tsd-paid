@@ -8,6 +8,7 @@ metadata:
   modified: 2026-09-29T15:52:46.763Z
 ---
 
+⚑ 12-29 7/14/30-Day (Gui): GHL intake BACK 12-22 14:37 UTC (gap 12-08..12-22), ~16 Dec Meta leads (12-09..21) only in Meta Leads Center, never backfilled → AM/Mo export; still no fb-ma tags; Meta wk $710 / 10 / $71 (TuneUp $34, Replacement $108), 30d $85; LSA PPL tCPA $310 (new fact), wk $249 / 3 ($83), 30d 13 real / $87.50, Blythe replacement visit 01-13; PPC N/A; Dec 1-28 $3,916, no written OK from Brian; KPI 3839d08d / 4c93b800 / 44cbb60a.
 ⚑ 12-21 7-Day (Gui): ⚠ GHL has NO contact of ANY source since 12-08 19:55 UTC (0 of 10 Meta leads this wk) = intake stalled (Zen broke same day, Meta→GHL); Meta $741 / 10 / $74 (TuneUp $55 at $25/d, Replacement $87 at $75/d, Edu's 12-16 split); LSA PPL $182 / 3 charged ($61); PPC $0; Dec 1-20 $2,862, still no written OK from Brian; KPI c49c0306 / ccb351e6 / 20210065; revisit GHL 12-23.
 ⚑ 2026-12-17: Nov Review e7b88ae9 row 79545dfe ($3,788 / 32 / $118; Meta 20 GHL-verified $134, LSA 12/17 $92) + notes to Angela, NOT submitted (call was 12-14); LSA moved to Pay-per-lead PMax 24618661423 ~12-08; ⚠ Meta→GHL dead since 12-08 (10 leads only in Leads Center) + no fb-ma tags/opps since 11-25 (Mo via Angela); Edu 12-16 TuneUp $25 / Replacement $75; Brian added 6 sitelinks 12-12; Dec $100/d still no written OK; 14-Day Google N/A ($0).
 

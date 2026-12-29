@@ -9,6 +9,20 @@
 
 ---
 
+## 2026-12-29 — AT tasks (Gui, via Claude)
+
+Read-only pass, nothing changed in any account. Window 7d 12-22..12-28 vs 12-15..12-21 (Christmas week: office closed 12-24 + 12-25, reopened Mon 12-28). No account changes since Edu's 12-08 renames (PPC change_event through 12-29; LSA only the 12-04 budget change). None of the 12-17 / 12-21 / 12-24 staged items were applied (no holiday pause, MiniSplit still on).
+- **7-Day Google (https://app.agencytitan.com/tasks/instance/4d7f0c86-7886-4de8-901f-b4cee774303e), completed.** PPC $187.47 / 52 clk / 2 conv / $93.73 CPL / $3.61 CPC / CVR 3.85% (prev $201.73 / 59 / 1). Branded $24.78 / 4 clk / 2 conv (IS 71.0%, was 91.4%, rank-lost 22.6%); MiniSplit $162.69 / 48 clk / 0 conv (IS 10.7%), 90% of it on BROAD 'mini split heating system' $86.77 + 'ductless ac installation' $59.55 buying research/DIY (thermostat settings, filter cleaning, wall heaters, window units, solar). **MiniSplit since 12-08: $520.18 / 142 clk / 0 conv.** $90.59 ran on 12-24/12-25 while the office was closed. Ad calls (detail in `call-wins-log.md` 12-22 → 12-28): 12-23 weak parts inquiry (= 12-23 conv), 12-24 closed message (= 12-24 conv, not a lead), **12-28 08:07 plumber referral of a real AC job in Rockville Centre (hydronic coils + ductwork)**, not imported yet. 1 real lead + 1 weak inquiry. Branded split fixed by hand again. KPI - Google Search `c56f70af-888c-4428-abaf-272519cddbb3` (Mixed). Task fields filled (numbers as strings); toggles left for the UI.
+- **LSA 7-Day (https://app.agencytitan.com/tasks/instance/69c88adc-cc23-4f7a-8c8a-902b787e327c), completed:** $331.51 / 8 leads (6 calls + 2 msgs) / 4 charged / $41.44 per lead / $82.88 per charged (prev $375.71 / 4, all charged) / 535 impr / 98.23% top. On Pace (74% of $448). $0 12-22..12-25, $285.48 on 12-28 (3 charged). 5 real new (0 booked yet, Huntington filter case near booked; Lindenhurst Fujitsu 3-head no heat comparing prices; 2 heat messages with no reply recorded), 2 closed-office calls + 1 business call not charged. Credits 355847928 + 356308521 still PENDING (since 12-15). KPI - LSA `31c82321-bb68-487f-9577-4d7eafd2ae2e` (On Pace, Good, top 98.23).
+- **Meta 7-Day:** see meta-ads-log 12-29 (N/A, $0, KPI `345261c4`).
+- **⚠ December all platforms 12-01..12-28:** PPC $912.20 (MiniSplit $639.96, Branded $178.53, LeadGen $93.71) + LSA $2,222.38 + Meta $0 = **$3,134.58, $634.58 over the $2,500 cap**, 3 days left. LSA did NOT stop at the ~$1,946 monthly estimate ($64 x 30.4) and is still serving. Edu paused nothing over the holidays.
+- **Staged, not applied (Edu's go):** 01-01 (Fri) holiday: MiniSplit is scheduled Mon-Fri 8-18 and Branded runs every day, so pause PPC (at least MiniSplit) 12-31 evening to 01-03 unless the office is open; MiniSplit winter pause or the BROAD pauses + PHRASE negs (window, wall heater, ptac, btu, what is hvac, thermostat, filters, how to clean, solar, gradient, u shaped, mr slim price; add PHRASE 'ductless mini split' if 'mini split heating system' goes); January PPC vs LSA split before 01-01 (LSA alone charged $2,222 in Dec); 4 Branded sitelinks.
+- **Open:** CallRail Conversation Intelligence still returns no transcripts (12 of 12 calls 12-22..12-28). 2 LSA messages (12-26, 12-28) show no advertiser reply in the LSA inbox.
+- Scripts (scratch, r1229): as_extra_1229.py, as_xdig_1229.py, as_cr_1229.py, as_cr_audio_1229.py, as_dupe.py, as_atres.py. Audio/transcripts `_pessoal/call-wins/as-1229` + `as-lsa-1229`.
+- ⚑ Next: ~01-04 December final vs the cap, January budget split in place, 01-01 holiday spend.
+
+---
+
 ## 2026-12-24 — AT tasks (Gui, via Claude)
 
 Read-only pass, nothing changed in any account. Windows 30d 11-24..12-23 vs 10-25..11-23, 90d 09-25..12-23 vs 06-27..09-24, December 12-01..12-23. No account changes since Edu's 12-08 renames (PPC change_event through 12-24; LSA only the 12-04 budget change). None of the 12-08 / 12-17 / 12-21 staged items were applied.

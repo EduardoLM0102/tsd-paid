@@ -1790,3 +1790,39 @@ Read-only, nothing changed. Week 12-14..12-20 vs 12-07..12-13 = first week of th
 KPI rows 2026-12-21: Google 7d810730 (Good), LSA df7112dc (On Pace, top impression blank), Meta cfaa65ee. Tasks completed:
 https://app.agencytitan.com/tasks/instance/eb3a80e3-c031-4b61-a840-7c5718f52352 (7-day Google),
 https://app.agencytitan.com/tasks/instance/8cc14fc0-1b7f-48c0-b47a-8df851786a21 (7-day LSA).
+
+## 2026-12-29 — AT tasks (Gui, via Claude)
+
+Read-only, nothing changed. Week 12-22..12-28 vs 12-15..12-21 (Christmas week, office closed 12-24/25); 14d 12-15..12-28 vs 12-01..12-14; 30d 11-29..12-28 vs 10-30..11-28. Calls checked with CallRail's own transcripts (WR acct 537241053, 306/341 calls 12-16..12-28 transcribed; Call Extension PPC matched to call_view by timestamp, website calls by utm_campaign); pull kept in session scratch only (PII). GMB-tagged calls not counted in NB.
+
+**7-day Google (PPC only, '[LSA]' PPL 24425981973 excluded; branded split fixed by hand again, weekly_kpi.py counts the renamed BRANDSEARCH campaign as unbranded):** $2,236.07 / 164 clk / 25 conv / $89.44, CPC $13.63, CVR 15.24%, Search IS 43.49% (prior $3,144.82 / 34 / $92.49).
+- Branded: $186.74 / 36 clk / 8 / $23.34, IS 98%. Transcribed: 5 new booked (smart devices, garage/greenhouse outlets same day, 2 Osage Nation generator bids, Sapulpa garage-to-bedroom) + 1 existing customer with new work booked (dimming lights); 1 job seeker not counted.
+- NB: $2,049.33 / 128 clk / 17 / $120.55, CPC $16.01, IS 42%, budget-lost 0, rank-lost 58%, ~$293/d of $505. Ad groups: General $983.67 / 8, Emergency $368.89 / 4, EV $329.80 / 3, Panel $188.56 / 2, Generator $170.88 / 0, Surge $7.53. Calls: 11 real (7 new booked, 1 rescheduled prior lead, 3 open); not leads: Tesla service wrong number, PSO wrong company, electric-bill payer, 6 no conversation. 2 TopServ test calls 12-28 (website pool) not counted. **Real CPL ~$146 incl. 3 forms / ~$186 calls only.**
+- Waste terms: handyman near me $81.72, murray electrical $74.85 (competitor), tesla service center $35.58, authorized generac dealers $32.03, jet 5 electric $28.64, generac generator price $28.06, low cost electrician $23.97, leviton breakers $13.21, electrical shop $9.57, electric supply houses $8.89, quantum electric $6.58.
+- change_event: Edu 12-22 06:37 8 NB PHRASE negs (ideal, right way, extreme, elite, dave's electrical, mobile charging service, tesla broken arrow, all electric car). Still not applied from the 12-21 staged list: ico tulsa, outlaw electric, electric car company, aep, handyman; 'electrical contractor' ceiling/pause; 'electrical repair' QS3.
+- Ads all approved; AVERAGE = Panel 826560998579, EV 826560998582, General 830598421847.
+
+**NB budget step read for Edu (12-16..12-28, NB $505/d since 12-16 05:54 UTC):**
+- Spend $4,692.26 / 13 d = $360.94/d (71% of $505), 290 clk, 42 Google conv (24 Calls from ads + 9 Phone Call + 9 forms).
+- Real by transcript: 18 calls = 13 new booked + 1 rescheduled prior lead + 4 open; plus 9 unverified forms (may overlap calls).
+- CPL: ~$261 calls only, ~$174 incl. forms, ~$361 per new booked.
+- Split: 12-16..12-21 $2,642.93 ($440/d) / 7 real calls + 6 forms = ~$378 / ~$203; 12-22..12-28 $2,049.33 ($293/d) / 11 real + 3 forms = ~$186 / ~$146.
+- Pre-step 12-03..12-15: $4,440.56 ($341.58/d), IS 39.0%, budget-lost 19.6%, rank-lost 41.4%. Step: IS 42.3%, budget-lost 4.7%, rank-lost 53.0%. Average spend only ~$19/d (~$253 total) above pre-step: the extra $100/d was mostly unspent (Ad Rank + holiday), so incremental leads can't be isolated. Earlier same-method reads: 12-08..12-14 ~$153 / ~$255 (Edu), 11-30..12-06 ~$259 / ~$324.
+
+**14-day:** Branded $384.62 / 16 (IS 96%) vs $360.85 / 21; NB $4,996.27 / 312 clk / 43 (IS 42%, budget-lost 4.5%, rank-lost 53%) vs $5,042.59 / 37; LSA $5,127.97 / 83 vs $8,964.64 / 127. High CPC: local electrician EXACT $67.80 (QS3), tulsa electrician $58.03, electricians near me $48.63, electrician tulsa $39.72, electrician near me $37.96. QS3: electrical repair ($530.33 / 4), local electrician. Generator group $365.87 / 41 clk / 0 conv; whole-home-generators LP 0 conv on $363.93. Geo: Search 100% in target. No audiences. Auto recs: 83 KEYWORD + search partners, budget, marginal ROI budget, tCPA, RSA, dynamic image; none applied.
+
+**30-day:** Branded $781.30 / 39 (IS 95%) vs $1,142.34 / 70; NB $10,595.62 / 620 clk / 85 (IS 38%, budget-lost 18%, rank-lost 44%) vs $10,578.63 / 93; PMax paused (prior $1,111.84 / 135, taps). Top kws: electrical contractor $1,519.76 / 10 (QS5, CPC $25.33), electrical repair $1,466.32 / 12 (QS3), emergency electrician $1,416.47 / 10, electrical panel box for home $827.81 / 7, electrician tulsa $804.63 / 10 (CPC $40.23), electrician near me $719.28 / 7 (CPC $42.31), generator installer $425.26 / 1, home standby generator $199.14 / 0. LPs: tulsa-ok $2,507.58 / 16, ev-charger $1,109.48 / 10, emergency-electric $1,052.60 / 6, whole-home-generators $711.86 / 87 clk / 0, panel-upgrades $666 / 4, homepage $549.11 / 16. Best RSA lines by CTR = EV/panel specifics; worst = generic emergency, 'Price Up Front', 'Home Standby Generator Tulsa'. Tracking: 'Form Submission [Landing Page]' 7520838635 (upload, primary) 0 conv in 30d; YouTube subs/follow-on views + Directions still primary. All 30d changes by Edu (12-01, 12-08, 12-15, 12-16, 12-22).
+
+**Dec 1-28 Google:** $24,876.94 (Branded $745.47, NB $10,038.86, LSA $14,092.61) vs $29,900 plan → ~$27.5k straight line, ~$26.8k at the last-7d rate.
+
+**7-day LSA ('[LSA]' PPL 24425981973):** $2,167.05, impr 2,560, 41 leads (29 call / 12 msg), 37 charged (25 / 12) = $58.57 (prior $2,960.92 / 46 / $64.37); ~$310/d vs $1,714/d API budget (demand-limited); 12-25 $11.29. No credits this week; 358752061 (12-21) pending. Statuses not maintained; TSD rates under fu-161. For the fu-161 list (CT): commercial 12-23 11:28 + 11:39; out of area (Broken Bow) 12-24 17:00; roofer without homeowner 12-28 15:24; no conversation 12-24 10:57, 12-28 15:20; duplicate (booking already made via PPC) 12-26 14:45; same consumer charged twice 12-23 08:02 msg + 08:06 call.
+**30-day LSA:** $15,567.53, impr 14,244, 283 leads / 235 charged (183 / 52) = $66.24 (prior $14,205.18 / 233 / $60.97). Credits: 3 CREDITED (11-30), 3 PENDING (2 from 12-01, 358752061 12-21). True CPL $67.10 (15,567.53 / 232). No BOOKED status in 30d (prior 52) → booking rate blank.
+
+**Staged, not applied:** hold NB $505 for Edu's 12-30 read; NB PHRASE negs ico tulsa, outlaw electric, electric car company, aep, handyman, murray electrical, jet 5 electric, quantum electric, tesla service center, authorized generac dealers, generac generator price, leviton, electric supply, electrical shop; 'electrical contractor' CPC ceiling/pause; 'electrical repair' + 'local electrician' QS fix; Generator group/LP review; 'Form Submission [Landing Page]' + YouTube + Directions → secondary; refresh AVERAGE RSAs (General/Panel/EV); observation audiences on NB; dismiss search partners/budget/tCPA auto recs.
+
+KPI rows 2026-12-29 (created): Google d53367fc (Good), LSA 8eba42b6 (On Pace, top impression blank, 30-day keys on the same row), Meta 31942c02 (see meta-ads-log.md). Tasks completed:
+https://app.agencytitan.com/tasks/instance/14a2cf62-631a-4074-a7a8-69235d358593 (7-day Google),
+https://app.agencytitan.com/tasks/instance/76c50bef-d8f0-478a-b442-12404dddf8ea (14-day Google),
+https://app.agencytitan.com/tasks/instance/4336d1cd-7b06-414d-ab5c-c28bd6ac705c (30-day Google),
+https://app.agencytitan.com/tasks/instance/8cd80850-fd83-4d78-a086-62a3f08efdd7 (7-day LSA),
+https://app.agencytitan.com/tasks/instance/e9e7432f-c3cd-40d1-9906-acaba308c1a9 (30-day LSA).

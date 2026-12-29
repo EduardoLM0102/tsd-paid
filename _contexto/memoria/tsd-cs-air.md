@@ -8,6 +8,7 @@ metadata:
   modified: 2026-09-08T01:44:18.707Z
 ---
 
+⚑ 12-29 30-Day (Gui): Branded 30d $634 / 4 real leads ($159; 3 existing + 1 new plan switch), no real service lead since 12-07; LSA 30d $111/charged, 8 real ($97), 12-27 new Alvarado heat-pump lead; 353050671 still no credit state; Meta N/A (switch task off?); Dec Google $1,313 vs $5,500 record; 30-day keys on 12-24 row f9d15a3d.
 ⚑ 12-24 7-Day (Gui): Branded $119 / 2 taps, 0 ad calls → 0 verified service leads 2nd week; 'c&s air products' 25% of spend ('products' neg staged since 10-27); LSA $158 / 1 charged (capacitor price shopper, open), 41% of budget; Dec 1-23 Google $1,092 vs $5,500/mo on AT; 353050671 still no credit state; Meta N/A (no C&S acct shared, task switch-off for Edu); KPI f063b046 / f9d15a3d / 5f4bec52.
 ⚑ 2026-12-17 7-Day (Gui): Branded $213 / 5 conv but 0 real service leads (12-11 driver complaint about a C&S truck + negative-review threat → AM, job seeker, GC job logistics); LSA $168 / 1 charged (ductwork quote, open), 44% of budget; Dec 1-16 Google $815; 353050671 still no credit state; CallRail transcription empty this week (local whisper); KPI 55e2b0d1 / 48651d09.
 

@@ -8,6 +8,7 @@ metadata:
   modified: 2026-09-03T15:07:15.545Z
 ---
 
+⚑ 12-29 AT pass (Gui): Dec 1-28 $21,017 (Search $12,193 / LSA $3,287 / YT $5,537), lands ~$23k vs $25k; Christmas wk Search $2,431 / 9 / $270, Elec $422/lead and ~$594 left under its Dec limit (throttled to 12-31); 30d Search $174/lead (prior $216); Edu 12-28 paused 'electrical repair' + 'electrical work near me' PHRASE and logged KPI G ae9799c6 himself (reused); LSA wk $115/charged, 3 booked, 3 of 4 charged msgs no reply; Jan split for $25k not set; KPI LSA 2a32f7ae / Meta 15db6051 (N/A).
 ⚑ 12-21 AT pass (Gui): Dec 1-20 $15,790 (Search $9,284 / LSA $2,481 / YT $4,025), straight line ~$24.5k vs $25k cap, no room for raises; Elec $216/lead wk (over tCPA $200, 2x daily cap 12-14/15), $187 over 14d; Branded IS 96.5% after Edu's $50→$75 (12-14); Edu 12-21 06:20 6 Elec negs; LSA $103/charged, electrician profile 1st charged lead, still no inbox replies; 14-Day: expected CTR is the weak QS part (LP fine); KPI G 3e4866cf / LSA f2442bfb / Meta c9778b40.
 ⚑ 2026-12-17 (Gui): Dec 1-16 $12,886 (Search $7,589 / LSA $2,060 / YT $3,236), straight line ~$25k (no room for raises); Edu 12-14 Branded $50→$75 + 10 Elec negs; LSA wk $1,002 / 10 charged $100, 9 msgs with NO inbox reply (12-10 leak lost), Electrician insurance FAILED 10-26, re-PASSED 12-16; YT CTV 78-83%, Spanish reality live streams ~12%; KPI LSA 5492c3a7 / Meta abb69727 (N/A).
 

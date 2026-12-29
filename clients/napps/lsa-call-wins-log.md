@@ -123,3 +123,43 @@ Scope: Google Local Services Ads leads only. These calls don't go through CallRa
 | ⏳ / ❌ / ⚠️ free | 4 | commercial copper estimate open, 2 billing calls, 1 unintelligible |
 
 **Flag for Edu:** $727.99 / 10 charged = 9 distinct leads, 5 booked (~$146 per booked charged lead), 0 junk. Same sewer scope job charged twice (12-16 + 12-17) and the 12-17 cancelled booking are the items to rate (fu-161). 2 charged messages (12-17 drain, 12-18 mini-split) show no reply. "Bathroom remodeling" is a catch-all label here: this week it held plumbing, HVAC, billing and commercial piping calls.
+
+# Week 12-22..12-28 (Christmas week, pulled 2026-12-29 by Gui via Claude)
+
+8 recorded LSA calls + 4 messages from `pull_lsa.py` (9239407401), transcribed locally (faster-whisper small.en). Names/streets may be mis-transcribed. Office closed 12-24 noon + 12-25 (answering service). Category = Google's label, not the job.
+
+## 2026-12-22
+- **13:30 · 135s · LSA HVAC** — Quote for a dryer vent run through the wall (fabrication); callback promised. Google: ACTIVE, charged. ⏳ Open.
+
+## 2026-12-23
+- **12:41 · 158s · LSA "bathroom remodeling"** — Existing customer, hospital walk-in refrigerator not cooling; tech same afternoon. Google: ACTIVE, not charged. ✅ Booked (existing customer, ad still caught them).
+
+## 2026-12-24
+- **03:28 · message · LSA plumber** — Outside faucet leaking; only the after-hours auto-reply shows. Google: ACTIVE, charged. ⏳ Open.
+- **11:58 · 93s · LSA "bathroom remodeling"** — Personal call to staff. Google: ACTIVE, not charged. ❌ Not a lead.
+
+## 2026-12-25
+- **09:00 · 136s · LSA plumber · Kilgore** — Commercial: motel washer drain backing up; answering service, plumber to call back. Google: ACTIVE, charged. ⏳ Open.
+
+## 2026-12-26
+- **21:04 · message · LSA plumber** — Kitchen sink not draining; only the auto-reply shows. Google: ACTIVE, charged. ⏳ Open.
+
+## 2026-12-27
+- **15:27 · 104s · LSA "bathroom remodeling" · Longview** — Mall store AC out (earlier 06:08 attempt, no recording); service booked for the next morning. Google: ACTIVE, not charged. ✅ Booked (new, commercial).
+
+## 2026-12-28
+- **07:28 · message · LSA plumber** — Commercial cast iron line replacement quote; only the auto-reply shows. Google: ACTIVE, charged. ⏳ Open.
+- **08:21 · 64s · LSA "bathroom remodeling"** — Existing customer, washer drain stopped up again; tech sent. Google: ACTIVE, not charged. ✅ Booked (existing customer).
+- **08:33 · 265s · LSA plumber · Waskom** — New customer, clogged sink; booked same afternoon ($139 trip fee quoted). Google: ACTIVE, charged. ✅ Booked (new).
+- **13:48 · message · LSA "bathroom remodeling"** — Review-posting spam. Google: NEW, not charged. ❌ Not a lead.
+- **16:31 · 253s · LSA "bathroom remodeling"** — Existing customer approved a heat kit quote. Google: ACTIVE, not charged. ✅ Approved (existing customer).
+
+## Running tally (week 12-22..12-28)
+| Outcome | Count | Detail |
+|---|---|---|
+| ✅ Booked, charged | 1 | 12-28 Waskom sink clog (new) |
+| ⏳ Open, charged | 5 | 12-22 dryer vent quote, 12-25 Kilgore motel drain, 3 messages with auto-reply only |
+| ✅ Booked/approved, free | 4 | 3 existing customers (hospital fridge, washer drain, heat kit) + 1 new commercial (mall store AC) |
+| ❌ Not a lead, free | 2 | personal call, review spam message |
+
+**Flag for Edu:** $428.71 / 6 charged = 6 real requests (no junk charged), 10 qualified incl. free leads (~$43 each), 5 booked/approved on the call. 3 charged messages (12-24, 12-26, 12-28) show only the auto-reply, and the 12-17/12-18 messages are still NEW: callback ask already with Angela. Still to rate under fu-161: the 12-16/12-17 duplicate sewer scope charge.

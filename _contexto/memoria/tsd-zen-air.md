@@ -8,6 +8,7 @@ metadata:
   modified: 2026-09-15T09:02:59.874Z
 ---
 
+⚑ 12-29 7/14/30-Day (Gui): ✅ Meta→GHL sync RESTORED 12-21 15:05 UTC (GHL 23 = Meta 23 for 12-22..28) + 36 leads tagged 'meta backfill dec 9-21' added by hand 12-28 (who? office must work them, some 3 wks old); Winter Ready wk $46.35/lead, 30d $44.25 (CPM $20→$77 = auction, not fatigue); Dec 1-28 Meta $6,159 vs $2k approved (all-in $6,488 vs $8k); LSA PPL wk 2 charged ($52, new maintenance member + heat pump msg open), 30d true CPL $55.41; Branded $33/0 (holiday); KPI 600a1d9a / 51a32018 / 56b44c23; revisit 01-05.
 ⚑ 12-21 7-Day (Gui): ⚠ Meta→HighLevel sync DEAD since 12-08 20:49 UTC (0 FB contacts 12-09..12-20 vs ~35 Meta form leads, same break as MA), leads only in Meta Leads Center; Winter Ready $42.50/lead, CPM $99; Dec 1-20 Meta $4,373 (~$6.8k/mo vs $2k approved), all platforms $4,561; LSA PPL woke after Edu's $150 tCPA (2 real calls, 1 charged $62.40; 12-16 furnace caller left voicemail to schedule, needs callback); Branded 1 real form lead; KPI 22a1a92a / ff8f2e9d / 528f8e11.
 ⚑ 2026-12-11 7-Day (Gui): LSA Pay-per-lead PMax 24587610603 0 leads since 11-19, 32 impr/wk, Edu set tCPA $150 on 12-10 (read 12-17); Branded IS 88.9% ($8 ceiling holds), campaign renamed by Edu 12-08; Meta Winter Ready $46.45/lead, CPM up to $95, ~6 of 18 GHL FB contacts in-area (Poor), Dec 1-10 Meta $2,219 (~$6.9k/mo vs $2k); Now Hiring still live; KPI 84002f12 (Google) / 9f7aaaba (Meta) / c9392bdb (LSA).
 

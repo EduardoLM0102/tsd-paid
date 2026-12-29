@@ -8,6 +8,7 @@ metadata:
   modified: 2026-08-31T14:24:52.151Z
 ---
 
+⚑ 12-29 7/14/30-Day (Gui): PPC wk $341 / ~7 real (~$49, Christmas; auto-glass leak 'passenger side', negs staged); 30d ~47 real ~$34; NB IS 22.7%, 62% rank-lost; LSA wk 2 charged ($123, none 12-17..27), 30d $100/charged, 0 credits, $498 (25%) out-of-area (Irving/Dallas, rate first under fu-161); Meta lead $17.71 wk (recovered from $42) / $21.67 30d, Keller 2x/wk; Dec 1-28 all-in $5,317; KPI 7cac8c64 / 76b4a1ea / 0ce9ca70; revisit 01-04.
 ⚑ 12-21 7-Day (Gui): PPC $457 / ~15 real (~$30), taps still double count, no new brand leak, Sun/after-hours $94 / 0 leads; LSA PPL $366 / 4 charged ($92), 12-17..20 dry (Mon-Fri schedule); Meta lead CPL $26→$42 (single control ad since 11-10), Edu added 9 KingsStory videos to Keller 12-11; Dec 1-20 all-in $4,068; KPI 40fccc41 / 91b7a5bd / 2adb96a3; revisit 12-28.
 ⚑ 2026-12-17 7-Day (Gui): PPC $379 / 25.2 counted / ~15 real (~$25, prior ~$49), first forms since 11-29 (2 on 12-15), taps double-counting again (9.1), brand leak in NB still open, Branded split fixed by hand after Edu's 12-08 renames; LSA PPL PMax $739 / 8 charged / $92 (Mon-Fri schedule is the limit); Dec 1-16 all-in $3,583; KPI c5283bef / 3c1f7632.
 

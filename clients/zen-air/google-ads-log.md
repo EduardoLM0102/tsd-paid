@@ -1005,3 +1005,22 @@ AT tasks completed: 7-Day Google https://app.agencytitan.com/tasks/instance/2e68
 - Dec 1-20 all platforms: $4,560.98 (Meta $4,373.20 + PPC $125.38 + LSA $62.40) vs $8k/mo approved ($6k Google + $2k Meta); Meta alone ~$6.8k/mo pace (see meta-ads-log 12-21: Meta→HighLevel sync dead since 12-08).
 
 AT tasks completed: 7-Day Google https://app.agencytitan.com/tasks/instance/cd318ff2-a491-4636-92d9-70d00e2655a6 (KPI - Google `22a1a92a`), 7-Day LSA https://app.agencytitan.com/tasks/instance/216747d8-155c-43df-b49b-6f1c93014be6 (KPI - LSA `528f8e11`, top impression rate blank). Scripts: zen_extra_1221.py, zen_fast_tx.py in the session scratchpad r1221.
+
+## 2026-12-29 — AT tasks (Gui, via Claude)
+
+7/14/30-day Google Search + 7/30-day LSA. 7d 12-22..12-28 vs 12-15..12-21 (Christmas week, office closed 12-24/25); 14d 12-15..12-28 vs 12-01..12-14; 30d 11-29..12-28 vs 10-30..11-28. Read-only, nothing changed in the accounts.
+
+**PPC 4360840956 (LSA excluded), Branded only:**
+- 7d: $32.63 / 49 impr / 10 clk / 0 conv, CPC $3.26, CTR 20.4%, IS 93.55% (6.5% rank-lost, 0 budget-lost), top 87.1% / abs-top 58.1%. Prior $54.22 / 1 conv (the real 12-17 form). 12-24..12-27 = $0-1.89/day. 1 Peach AI Booked Call 12-22 (secondary, not counted), 0 call_view calls, HighLevel 12-28 'Landing Page form' = "test, please ignore". weekly_kpi.py again counted the renamed Branded as unbranded: fixed by hand (branded = all $32.63). Health Mixed.
+- 14d: $86.85 / 105 / 20 clk / 1 conv (12-17 Cumming furnace replacement form), IS 94.1%. Geo 100% in target. 3 open recs (search partners, RSA, lead form asset): reject partners + lead form. All 10 auto-apply subs PAUSED. QS: 'zen air hvac' 7 (expected CTR below avg), brand exacts 8.
+- 30d: $163.10 / 229 / 36 clk / 1 conv, IS 87.1%; prior $180.26 / 31 / 6. Assets: 6 campaign sitelinks, 13 callouts, logo, call asset 678-606-8817 (pages show 678-853-7440). 9 account sitelinks still point to old city pages. RSA EXCELLENT, asset labels NOT_APPLICABLE.
+- No PPC changes since Edu's 12-08 rename. NB 24100030790 still paused (client, 10-29).
+- Staged, not applied: hold $8 ceiling; unify call asset vs pages number (client's choice); fix/remove the 9 old account sitelinks; YouTube / Local actions / GA4 ghl_service_area + book_now (category Purchase) → Secondary; CN211593 on any new RSA line.
+
+**LSA (Pay-per-lead PMax 24587610603):**
+- 7d: $103.83 / 2 leads (1 call + 1 message), both charged ($62.40 + $41.43), CPL $51.92, 39 impr. 12-22 call = NEW customer (Alpharetta, neighbor referral), maintenance membership booked, first visit 12-28. 12-28 message = Lawrenceville Lennox heat pump shutting down, quote asked, integration reply 3 min later: open. 12-28 13:37 call = the 12-15 commercial customer paying an invoice (existing, service call). Details in lsa-call-wins-log.md.
+- 30d: $166.23 / 4 leads (3 calls, 1 msg) / 3 charged / 0 credits, CPL $41.56, true CPL $55.41, 221 impr; 4 of 4 real (2 booked, 2 open). Prior 30 $124.80 / 9 leads / 2 charged / 414 impr. Leads every week since Edu's 12-10 tCPA $150 (only change since migration). Google shows all 4 ACTIVE, none BOOKED: booking rate left blank. Lead statuses not maintained; TSD will rate/mark under fu-161.
+- Staged, not applied: hold tCPA $150; confirm the 12-16 furnace control board caller and the 12-28 heat pump message were booked; Sunday + Flowery Branch / Hoschton / Peachtree Corners need client OK.
+- Dec 1-28 all platforms: $6,487.90 (Meta $6,158.57 + PPC $163.10 + LSA $166.23) vs $8k/mo approved ($6k Google + $2k Meta); Meta alone $4,158.57 over its $2k.
+
+AT tasks completed: 7-Day Google https://app.agencytitan.com/tasks/instance/e16b3abf-3317-43fa-9944-f9399a56180b, 14-Day Google https://app.agencytitan.com/tasks/instance/ed4dcc39-890b-48ae-887b-9503abaa1881, 30-Day Google https://app.agencytitan.com/tasks/instance/9bfca401-98a3-4065-8d65-91269b0df712 (KPI - Google `600a1d9a`), 7-Day LSA https://app.agencytitan.com/tasks/instance/bf81cceb-f9eb-4052-bb77-ccb7556f4350, 30-Day LSA https://app.agencytitan.com/tasks/instance/9fe3c87f-a60f-40c4-bea5-e89ddcc6e99e (KPI - LSA `51a32018`, weekly + 30-day keys, booking + top impression blank). Scripts: zen_extra_1229.py, zen_recs_1229.py, zen_tx_1229.py in the session scratchpad r1229.

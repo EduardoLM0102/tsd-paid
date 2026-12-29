@@ -8,6 +8,7 @@ metadata:
   modified: 2026-09-25T13:38:39.834Z
 ---
 
+⚑ 12-29 30-Day (Gui): Branded 8 real, all existing ($72), 0 new; PPL LSA 30d $121/charged, 21/25 real, 3 non-fits to rate (fu-161), 5 msgs NEW; Meta fence cost/recaller $0.28→$0.85 (reach halved by the 1-mile fence); Dec $3,746 vs ~$2,700 plan; ⚠ AM owes church quote, Irving repair quote, NRH no-heat rebook, 12-26 duct msg; 30-day keys on 12-24 rows d613518a / 8c800fc7.
 ⚑ 12-24 7-Day (Gui): Branded $71 / 2 calls = 2 existing customers, 0 new; PPL LSA $248 / 2 charged ($124: ductwork estimate + Nest thermostat msg, open), 22% of budget (holiday); ⚠ Dallas church commercial maintenance quote (12-10 lead) still unsent after follow-up calls 12-17/12-18 + Irving repair quote owed → AM; Meta fence 1.97x/wk, $0.35/recaller; Dec 1-23 all-in $2,937; KPI 2f12d5f4 / d613518a / 8c800fc7.
 ⚑ 2026-12-17 7-Day (Gui): Branded $139 / 6 conv = 4 calls + 2 Directions, 1 real (Coppell plan customer booked), 3 calls = one job applicant; PPL LSA $647 / 5 charged ($129), 56% of budget (lead supply, not cap), 2 booked + 1 VAV not-a-fit (rate under fu-161); Dec 1-16 Google $1,709; KPI d1c6eaa2 / 7c9a0809.
 

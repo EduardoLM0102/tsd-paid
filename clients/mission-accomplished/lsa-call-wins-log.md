@@ -126,3 +126,40 @@ Spend: $1,107.20 ($941.18 classic LSA + $166.02 pay-per-lead PMax), 15 charged l
 - Every call answered by a person (or reaching one) that had a real need got booked the same day; the open pile is the messages, where the AI scheduler asks for a phone and nobody follows up by hand. 5 of 6 message requests went nowhere.
 - AI phone receptionist now answers first (12-07): one caller fought it for a price before booking, another hung up. Told Angela as FYI.
 - Charged non-leads for fu-161: 11-30 refrigeration, 12-07 hang-up, 11-24 duplicate call.
+
+---
+
+# Addendum 2026-12-29 (Gui, via Claude): leads 2026-12-12 to 2026-12-28
+
+Pulled with `pull_lsa.py` (4904262993, now Pay-per-lead PMax 24618661423), 7 recordings transcribed locally (faster-whisper small.en). Same rules as above; names and streets left out.
+
+## 2026-12-15
+- **16:26 · 311s · LSA call · Bullhead City**: heat pump blows cool air only, system about 5 years old, thermostat batteries already changed. Booked next day 11 to 2. ✅ Booked. Google: ACTIVE, charged.
+
+## 2026-12-16
+- **09:01 · 57s + 12-23 11:15 · 51s · LSA calls**: freight driver with a compressor delivery, then a second delivery a week later. ❌ Not a lead. Google: ACTIVE, not charged.
+
+## 2026-12-17
+- **14:05 · 725s · LSA call · Blythe CA**: 20-year 5-ton unit, compressor out, insurance claim; the insurer's contractor wants ~$1,000 to $1,500 extra for piping and refuses a new unit, she wants her own replacement quote. Brian booked a visit for Wed 01-13 9 AM and asked for the claim paperwork. ✅ Booked (replacement opportunity). Reads like the same homeowner as the 12-02 Blythe "second opinion" call. Google: ACTIVE, charged.
+
+## 2026-12-18
+- **13:27 · 53s · LSA call**: heating problem, asked for a free diagnostic; told $99, waived if repairs are approved; caller declined. ⏳ Lost on price (real need, not booked). Google: ACTIVE, charged.
+
+## 2026-12-24
+- **10:49 · 298s · LSA call · Fort Mohave**: owner calling from California, tenants (older couple) with no heat on Christmas Eve, 2.5-year-old heat pump. Jose sent around 2 PM same day. ✅ Booked. Google: ACTIVE, charged.
+
+## 2026-12-28
+- **LSA message · Needles CA**: central AC 5 to 10 years old shuts off and only sometimes comes back, new thermostat already installed, several techs already looked at it. Auto-reply, then a human text 2 h later asking for name, address and time. ⏳ Open. Google: ACTIVE, charged.
+- **16:03 · 227s · LSA call · Lake Havasu**: loud compressor hum in heat and cool, system likely original to a 2001 house. Booked next morning 8 to 9. ✅ Booked (replacement candidate). Google: ACTIVE, charged.
+
+## Running tally addendum (2026-12-13 to 2026-12-28)
+
+| Outcome | Count | Detail |
+|---|---|---|
+| ✅ Booked | 4 | 12-15 Bullhead City, 12-17 Blythe replacement quote (01-13), 12-24 Fort Mohave, 12-28 Havasu |
+| ⏳ Open / lost | 2 | 12-18 price shopper (lost), 12-28 Needles message |
+| ❌ Not a lead | 1 | 12-16/12-23 freight delivery (not charged) |
+
+Spend 12-13..12-28 (PPL PMax): $431.21, 6 charged leads, 6 real = $71.87 each. 30 days 11-29..12-28: $1,137.47, 16 leads, 13 real ($87.50), 7 booked on the call.
+
+**Flag for Edu:** every real caller reached Brian and booked, including Christmas Eve; the 12-17 Blythe insurance replacement (01-13) is the biggest open ticket. Messages still lag (12-28 got a human text after 2 h, better than before). No new charged non-leads this stretch.

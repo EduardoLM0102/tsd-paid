@@ -109,6 +109,18 @@ Conta 1854100356 nunca tinha sido checada (sem pasta, sem task 7-day no AT, 0 mu
 - [x] **(10-14 aplicado; recheck ~10-21, fu-050) Hawkins:** aprovar PMax $18→$23 / NB $75→$70 + correção da marca (negativa 'hawkins' na NB + Branded em Manual CPC ~$5). fu-044.
 - [ ] **Resto (fu-045):** Lilypad $3/d NB→Branded; Napps (Branded com teto, AC Summer → aquecimento, negativas); C&S negativas 'airlines'/'car' (feito 10-20); Spencer Meta rebuild ARL/CBO.
 
+## Tasks AT — rodada de 2026-12-29 (Gui; 51 de 51 rotinas completas: Zen/King's/PP/WR/MA/Napps 7 cada, C&S+Spencer 30-Day 6, AS 7-Day 3)
+- [ ] ⚠ All Seasons: Dez 1-28 $3,134.58 ($634.58 acima do teto de $2,500), nada pausado no Natal → Edu: pausa de 01-01 (PPC + LSA) e split de janeiro ANTES de 01-01; MiniSplit $520 / 0 conv desde 12-08
+- [ ] Watt's Right 12-30: Edu lê o degrau de +$100/d do NB (dados no log de 12-29: $361/d de $505, ~$261 só ligações / ~$174 com forms)
+- [ ] Mission Accomplished: ~16 leads Meta de 12-09..12-21 só no Leads Center (nunca entraram no GHL) → AM/Mo exportar pro escritório; tags fb-ma ainda faltando; orçamento de dez/jan por escrito do Brian
+- [ ] Zen: 36 leads 'meta backfill dec 9-21' adicionados à mão em 12-28 (quem?) → escritório precisa trabalhar; Meta dez $6.2k vs $2k aprovado (AM)
+- [ ] Proud Pops: split de janeiro para o teto de $25k antes de 01-01; Elec quase no limite de dezembro
+- [ ] Mensagens LSA cobradas sem resposta: Napps 3 (12-24/26/28), PP 3 de 4, AS 2, Spencer 12-26 → AMs
+- [ ] Spencer: AM deve orçamento da igreja, orçamento de Irving, remarcação no-heat de NRH, mensagem de duto 12-26; Dez $3,746 vs ~$2,700 do plano
+- [ ] C&S: desligar a recorrência da task Meta (Edu); 353050671 ainda sem crédito
+- [ ] fu-161 (rating LSA, TSD): King's (Irving/Dallas primeiro), WR 8 não-leads, Spencer 3 não-fits, MA 2, Napps duplicado 12-16/17, AS óleo 12-21
+- [ ] Revisitar 01-04/01-05: próxima rodada semanal de todos
+
 ## Tasks AT — rodada de 2026-12-24 (Gui; 10 de 10 rotinas completas: C&S 3, Spencer 3, All Seasons 90-Day Google + 30-Day Meta/LSA/Google)
 - [ ] ⚠ All Seasons: Dez 1-23 $2,680 ($180 acima do teto); escritório fechado 12-24/25 mas PPC rodando, MiniSplit serve 12-25 e 01-01 → Edu: pausa de feriado + split de janeiro antes de 01-01 (LSA $64 + Branded $8 deixa ~$306/mês)
 - [ ] ⚠ Spencer: orçamento de manutenção comercial da igreja de Dallas (lead 12-10) não enviado após 2 ligações de cobrança (12-17, 12-18) + orçamento de reparo do cliente de Irving → AM (Gui decide se manda pra Angela)

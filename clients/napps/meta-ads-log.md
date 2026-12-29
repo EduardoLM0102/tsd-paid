@@ -86,3 +86,16 @@ Read-only; nothing changed. 7-Day Meta task completed, KPI - Meta row f3a2b507 (
 - **Staged:** 3x/wk budget ask only with client written OK (Edu's call); heating-season video; Edu to decide on the $0 lead/giveaway campaigns. Revisit 2026-12-28.
 
 Task: [7d Meta](https://app.agencytitan.com/tasks/instance/75ed3ef1-1e1a-421d-878e-a0780f96368f)
+
+## 2026-12-29 — AT tasks (Gui, via Claude)
+
+Read-only; nothing changed. 7-Day + 30-Day Meta completed, KPI - Meta row 6751bc9f (cost_per_result = cost per ad recaller, Good).
+
+- **7d (12-22..12-28):** ARL only (`TSD_2026-06-18_AWARE_META_Brand_Longview_ARL`, 1-mile fence, $5/d): $34.22, 8,670 impr, reach 3,830, freq 2.26, CPM $3.95, CTR 0.32%, 170 recallers ($0.20), 0 leads (prior $35.74 / reach 3,313 / freq 2.29 / CPM $4.71 / 160).
+- Ads 7d: ComfortOurPromise $13.49 / 90 ($0.15, 39% of spend), HVACAwareness $7.46 / 50 (CTR 0.56%), NewSystem $6.72 / 50 (CTR 0.06%), TrustedPlumbing $6.55 / 60 ($0.11); ad freq 1.38-1.75, no fatigue.
+- **30d (11-29..12-28 vs 10-30..11-28):** $149.64, 32,416 impr, reach 6,950 (was 8,040), freq 4.66 (was 3.90), CPM $4.62, CTR 0.33%, 340 recallers ($0.44; was 440), hook 15.0% (was 14.3%), retention 10.2% (was 10.6%), ARL 4.89% of reach. Reach drop = tighter fence, not creative.
+- Sixth fence week under 3x/wk (~2.3x). Dec 1-28 Meta $138.49.
+- Activity log since 12-19: 12-28 8:56 PM Edu (shows as Jonathan Bannister, ads MCP) set ad set TX_Broad_18.65_Plumbing (TSD_04.24 lead campaign, $0) inactive. TSD_04.24 + 3 old giveaway campaigns still ACTIVE at $0.
+- **Staged:** 3x/wk budget ask only with client written OK; heating-season brand video; finish the $0 campaign cleanup (Edu). Revisit 2026-01-05.
+
+Tasks: [7d Meta](https://app.agencytitan.com/tasks/instance/99105357-6268-4262-855a-01f66c33275c) · [30d Meta](https://app.agencytitan.com/tasks/instance/4d74f7b1-e8ce-4edd-92bb-77299af71c93)

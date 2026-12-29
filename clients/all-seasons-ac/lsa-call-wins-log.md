@@ -155,3 +155,16 @@ Tally 12-14 → 12-20 ($575.09): 4 real new (0 booked yet) + 1 not offered. $143
 - **12-09 08:39 · call · ACTIVE** : new-construction heat pump quote, plans requested. ⏳ New, open.
 
 30-day tally ($2,260.76, 35 leads = 26 calls + 9 messages, 23 charged): 19 real (16 new + 3 existing), $118.99 per real lead, $141.30 per real new lead; booked on the call 4. Not leads 16: 6 oil (5 charged), 2 services not offered (fire alarm tie-in, pre-purchase inspection, both charged), 2 job seekers, 3 vendors/wrong company, 3 no contact. Google statuses: 0 BOOKED, 29 ACTIVE, 5 NEW, 1 consumer declined (statuses not maintained; TSD rates/marks under fu-161, still to rate bad: 12-17 inspection, 12-21 oil). Credits 355847928 + 356308521 still PENDING; 0 credited in the window. True CPL after credits $98.29. AT 30-Day LSA (https://app.agencytitan.com/tasks/instance/989785bf-0e51-469a-bd46-460eb755471c) completed, KPI - LSA 5f1fc095 filled with the 30-day keys.
+
+
+## 2026-12-22 → 12-28 (AT pass 2026-12-29, 8 leads, 4 charged, 8 recordings transcribed locally small.en, messages read)
+
+- **12-24 16:54 · call · ACTIVE, not charged (repair_heating_system)** and **12-24 17:16 · call · ACTIVE, not charged** : both reached the closed-for-Christmas message. ⚠️ No contact.
+- **12-26 15:34 · call · ACTIVE, not charged (repair_hvac)** : voicemail on the emergency line, Deer Park, mother's gas furnace thermocouple, pilot won't stay lit, no heat, asked for a callback. ⏳ New, open.
+- **12-26 15:42 · MESSAGE · NEW, charged (hvac_maintenance)** : "Heat won't turn on. I have a gas furnace", also messaged other businesses. ⏳ New, no advertiser reply recorded in the LSA inbox. Possibly the same household as the 15:34 voicemail (not confirmed).
+- **12-28 11:37 · call + 11:45 callback · ACTIVE, charged (hvac_maintenance)** : Huntington, Lennox gas furnace needs filters (16x25x1); case of 12 $139.20 + $195 service call = $334.20 plus tax, being set up as a customer (not found in the current system), card on file to reserve a visit later in the week, caller said he'd call back. ⏳ New, near booked.
+- **12-28 12:31 · call · ACTIVE, not charged (hvac_maintenance)** : a local business owner calling the office, not a service request. ❌ Not a lead.
+- **12-28 17:13 · call · ACTIVE, charged (ductless_heating_and_ac_services)** : Lindenhurst, Fujitsu mini split, 3 indoor heads on one outdoor unit lost heat; quoted $195 + $240/h, first call 8-10 next morning offered; caller shopping around ("you are the highest but the only one who can come that quick"), will call back or leave a message. ⏳ New, open.
+- **12-28 17:27 · MESSAGE · NEW, charged (heating_maintenance)** : Burnham gas boiler not providing heat, locks out on Err 32, asked the price to come tomorrow. ⏳ New, no advertiser reply recorded in the LSA inbox.
+
+Tally 12-22 → 12-28 ($331.51): 5 real new (0 booked yet, 1 near booked), all 4 charged leads real; 2 closed-office calls + 1 business call, none charged. $66.30 per real lead, $82.88 per charged. Credits 355847928 + 356308521 still PENDING (last update 12-15). Google statuses: 0 BOOKED in December (statuses not maintained; TSD rates/marks under fu-161, still to rate: 12-21 oil message). AT 7-Day LSA (https://app.agencytitan.com/tasks/instance/69c88adc-cc23-4f7a-8c8a-902b787e327c) completed, KPI - LSA 31c82321.
