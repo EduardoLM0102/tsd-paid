@@ -119,6 +119,7 @@ Conta 1854100356 nunca tinha sido checada (sem pasta, sem task 7-day no AT, 0 mu
 - [ ] Spencer: AM deve orçamento da igreja, orçamento de Irving, remarcação no-heat de NRH, mensagem de duto 12-26; Dez $3,746 vs ~$2,700 do plano
 - [ ] C&S: desligar a recorrência da task Meta (Edu); 353050671 ainda sem crédito
 - [ ] fu-161 (rating LSA, TSD): King's (Irving/Dallas primeiro), WR 8 não-leads, Spencer 3 não-fits, MA 2, Napps duplicado 12-16/17, AS óleo 12-21
+- [ ] (tarde) +8 tasks C&S/Spencer 7-Day + 14-Day feitas: C&S Branded 0 lead real pela 3ª semana; Spencer LSA 6 cobrados, aquecedor de água 12-28 pra avaliar como não-fit (fu-161), mensagem de duto 12-26 sem resposta (AM)
 - [ ] Revisitar 01-04/01-05: próxima rodada semanal de todos
 
 ## Tasks AT — rodada de 2026-12-24 (Gui; 10 de 10 rotinas completas: C&S 3, Spencer 3, All Seasons 90-Day Google + 30-Day Meta/LSA/Google)
